@@ -87,7 +87,8 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
             Models
           </a>
-          <a class="btn" href="https://github.com/AsaHIXx/sglang/tree/asahi/ubtree">
+          <a class="btn" href="https://github.com/inclusionAI/ubtree">Code</a>
+          <a class="btn" href="https://github.com/AsaHIXx/sglang/tree/xiaoqiu/ubtree_qwen38_recent">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17l6-6-6-6M12 19h8"/></svg>
             SGLang
           </a>
@@ -188,150 +189,84 @@
     <div class="sec-head">
       <span class="sec-no">02 · Quick start</span>
       <h2>Serve UBTree with SGLang<a class="anchor" href="#quickstart">#</a></h2>
-      <p class="lede">The draft checkpoints run next to their Ling-3.0 target model. You only need to change the speculative-decoding flags at launch.</p>
+      <p class="lede">Run a UBTree draft alongside its matching Ling-3.0 or Qwen3.8 target. The code project includes training and native SGLang inference.</p>
     </div>
-
     <div class="callout">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
-      <div>UBTree currently runs from the <a href="https://github.com/AsaHIXx/sglang/tree/asahi/ubtree"><code>asahi/ubtree</code></a> SGLang branch. Upstream integration is in progress in <a href="https://github.com/sgl-project/sglang/pull/44050">sgl-project/sglang#44050</a>.</div>
+      <div>Use the <a href="https://github.com/inclusionAI/ubtree">UBTree code project</a>, which bundles the <a href="https://github.com/AsaHIXx/sglang/tree/xiaoqiu/ubtree_qwen38_recent"><code>xiaoqiu/ubtree_qwen38_recent</code></a> inference branch at <code>329c30b659</code>. Model weights are distributed separately.</div>
     </div>
-
+    <div class="step-row">
+      <span class="step-n">1</span>
+      <div>
+        <h4>Install inference</h4>
+        <p>Linux, Python 3.11+, compatible NVIDIA/CUDA build tools, and Rust are required. The source pins Torch 2.14.1 and Transformers 5.19.0.</p>
+        <div class="code"><div class="code-bar"><span>bash</span><button class="copy" type="button">Copy</button></div><pre><code>git clone https://github.com/inclusionAI/ubtree.git
+cd ubtree
+python3.12 -m venv .venv-inference
+source .venv-inference/bin/activate
+python -m pip install --upgrade pip
+python scripts/install.py inference</code></pre></div>
+      </div>
+    </div>
     <div class="tabs" role="tablist" aria-label="Target model">
       <button class="tab" role="tab" id="tab-flash" aria-controls="panel-flash" aria-selected="true">Ling-3.0-flash <span class="pill">4 GPU · TP4</span></button>
       <button class="tab" role="tab" id="tab-tiny" aria-controls="panel-tiny" aria-selected="false" tabindex="-1">Ling-3.0-tiny <span class="pill">1 GPU</span></button>
+      <button class="tab" role="tab" id="tab-qwen" aria-controls="panel-qwen" aria-selected="false" tabindex="-1">Qwen3.8-27B <span class="pill">8 GPU · TP8</span></button>
     </div>
-
-    <!-- Commands below are copied from the Hugging Face model cards. Keep them in sync. -->
     <div class="tabpanel" role="tabpanel" id="panel-flash" aria-labelledby="tab-flash">
-      <div class="step-row">
-        <span class="step-n">1</span>
-        <div>
-          <h4>Install the SGLang branch</h4>
-          <p>Requires Python 3.11+ and a CUDA environment.</p>
-          <div class="code"><div class="code-bar"><span>bash</span><button class="copy" type="button">Copy</button></div><pre><code>git clone -b asahi/ubtree https://github.com/AsaHIXx/sglang.git
-cd sglang
-pip install --upgrade pip
-pip install -e "python"</code></pre></div>
-        </div>
-      </div>
       <div class="step-row">
         <span class="step-n">2</span>
         <div>
-          <h4>Download target + draft</h4>
-          <div class="code"><div class="code-bar"><span>bash</span><button class="copy" type="button">Copy</button></div><pre><code>hf download inclusionAI/Ling-3.0-flash        --local-dir /path/to/ling3-flash
-hf download inclusionAI/Ling-3.0-flash-UBTree --local-dir /path/to/ling3-flash-ubtree</code></pre></div>
+          <h4>Download and launch</h4>
+          <p>The B16 draft uses a 32-node verification tree and full decode CUDA Graphs. Target and draft use FA3. The launcher downloads the matching target if it is not cached.</p>
+          <div class="code"><div class="code-bar"><span>bash</span><button class="copy" type="button">Copy</button></div><pre><code>python scripts/download_checkpoints.py ling3-flash
+CUDA_VISIBLE_DEVICES=0,1,2,3 python scripts/serve.py ling3-flash</code></pre></div>
         </div>
       </div>
       <div class="step-row">
         <span class="step-n">3</span>
         <div>
-          <h4>Launch the server</h4>
-          <p>This is the batch-size-1 benchmark configuration from the model card. <code>--speculative-num-draft-tokens</code> sets the verification-tree size.</p>
-          <div class="code tall"><div class="code-bar"><span>bash · launch_ling3_flash_ubtree.sh</span><button class="copy" type="button">Copy</button></div><pre><code>CUDA_VISIBLE_DEVICES=0,1,2,3 \
-SGLANG_OPT_FA3_VERIFY_METADATA_IN_GRAPH=1 \
-SGLANG_OPT_UBTREE_FA3_TREE_ONLY_MASK=1 \
-python -m sglang.launch_server \
-  --model-path /path/to/ling3-flash \
-  --served-model-name ling3-flash \
-  --tp-size 4 \
-  --host 0.0.0.0 \
-  --port 30000 \
-  --attention-backend fa3 \
-  --page-size 1 \
-  --context-length 4096 \
-  --max-total-tokens 4096 \
-  --max-running-requests 1 \
-  --mem-fraction-static 0.80 \
-  --max-prefill-tokens 4096 \
-  --chunked-prefill-size 4096 \
-  --disable-radix-cache \
-  --mamba-backend triton \
-  --linear-attn-backend triton \
-  --linear-attn-verify-backend triton \
-  --mamba-ssm-dtype float32 \
-  --cuda-graph-backend-prefill disabled \
-  --cuda-graph-backend-decode full \
-  --cuda-graph-bs-decode 1 \
-  --disable-cuda-graph-padding \
-  --tool-call-parser ling3 \
-  --reasoning-parser ling3 \
-  --trust-remote-code \
-  <span class="c-key">--speculative-algorithm UBTREE</span> \
-  <span class="c-key">--speculative-draft-model-path /path/to/ling3-flash-ubtree</span> \
-  <span class="c-key">--speculative-num-draft-tokens 32</span></code></pre></div>
-        </div>
-      </div>
-      <div class="step-row">
-        <span class="step-n">4</span>
-        <div>
-          <h4>Send a request</h4>
-          <div class="code"><div class="code-bar"><span>bash · OpenAI-compatible API</span><button class="copy" type="button">Copy</button></div><pre><code>curl http://localhost:30000/v1/chat/completions \
-  -H "Content-Type: application/json" \
-  -d '{
-    "model": "ling3-flash",
-    "messages": [{"role": "user", "content": "Prove that the square root of 2 is irrational."}],
-    "max_tokens": 1024,
-    "temperature": 0
-  }'</code></pre></div>
+          <h4>Send a text request</h4>
+          <div class="code"><div class="code-bar"><span>bash · another terminal</span><button class="copy" type="button">Copy</button></div><pre><code>python examples/chat.py ling3-flash --prompt "What is 17 times 23?"</code></pre></div>
         </div>
       </div>
     </div>
-
     <div class="tabpanel" role="tabpanel" id="panel-tiny" aria-labelledby="tab-tiny" hidden>
-      <div class="step-row">
-        <span class="step-n">1</span>
-        <div>
-          <h4>Install &amp; download</h4>
-          <div class="code"><div class="code-bar"><span>bash</span><button class="copy" type="button">Copy</button></div><pre><code>git clone -b asahi/ubtree https://github.com/AsaHIXx/sglang.git
-cd sglang
-pip install --upgrade pip
-pip install -e "python"
-
-hf download inclusionAI/Ling-3.0-tiny        --local-dir /path/to/ling3-tiny
-hf download inclusionAI/Ling-3.0-tiny-UBTree --local-dir /path/to/ling3-tiny-ubtree</code></pre></div>
-        </div>
-      </div>
       <div class="step-row">
         <span class="step-n">2</span>
         <div>
-          <h4>Launch on a single GPU</h4>
-          <p>Same flags as the flash model, with <code>--tp-size 1</code> and a 49-node verification tree.</p>
-          <div class="code tall"><div class="code-bar"><span>bash · launch_ling3_tiny_ubtree.sh</span><button class="copy" type="button">Copy</button></div><pre><code>CUDA_VISIBLE_DEVICES=0 \
-SGLANG_OPT_FA3_VERIFY_METADATA_IN_GRAPH=1 \
-SGLANG_OPT_UBTREE_FA3_TREE_ONLY_MASK=1 \
-python -m sglang.launch_server \
-  --model-path /path/to/ling3-tiny \
-  --served-model-name ling3-tiny \
-  --tp-size 1 \
-  --host 0.0.0.0 \
-  --port 30000 \
-  --attention-backend fa3 \
-  --page-size 1 \
-  --context-length 4096 \
-  --max-total-tokens 4096 \
-  --max-running-requests 1 \
-  --mem-fraction-static 0.80 \
-  --max-prefill-tokens 4096 \
-  --chunked-prefill-size 4096 \
-  --disable-radix-cache \
-  --mamba-backend triton \
-  --linear-attn-backend triton \
-  --linear-attn-verify-backend triton \
-  --mamba-ssm-dtype float32 \
-  --cuda-graph-backend-prefill disabled \
-  --cuda-graph-backend-decode full \
-  --cuda-graph-bs-decode 1 \
-  --disable-cuda-graph-padding \
-  --tool-call-parser ling3 \
-  --reasoning-parser ling3 \
-  --trust-remote-code \
-  <span class="c-key">--speculative-algorithm UBTREE</span> \
-  <span class="c-key">--speculative-draft-model-path /path/to/ling3-tiny-ubtree</span> \
-  <span class="c-key">--speculative-num-draft-tokens 49</span></code></pre></div>
+          <h4>Download and launch</h4>
+          <p>The B16 draft uses a 49-node verification tree and full decode CUDA Graphs. Target and draft use FA3. The launcher downloads the matching target if it is not cached.</p>
+          <div class="code"><div class="code-bar"><span>bash</span><button class="copy" type="button">Copy</button></div><pre><code>python scripts/download_checkpoints.py ling3-tiny
+CUDA_VISIBLE_DEVICES=0 python scripts/serve.py ling3-tiny</code></pre></div>
+        </div>
+      </div>
+      <div class="step-row">
+        <span class="step-n">3</span>
+        <div>
+          <h4>Send a text request</h4>
+          <div class="code"><div class="code-bar"><span>bash · another terminal</span><button class="copy" type="button">Copy</button></div><pre><code>python examples/chat.py ling3-tiny --prompt "What is 17 times 23?"</code></pre></div>
         </div>
       </div>
     </div>
-
+    <div class="tabpanel" role="tabpanel" id="panel-qwen" aria-labelledby="tab-qwen" hidden>
+      <div class="step-row">
+        <span class="step-n">2</span>
+        <div>
+          <h4>Download and launch</h4>
+          <p>Download the <a href="https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree">Qwen3.8-27B UBTree draft</a> from Hugging Face. The launcher loads its matching target if it is not cached. The BF16 TP8 profile enables the documented GDN and tree optimizations.</p>
+          <div class="code"><div class="code-bar"><span>bash</span><button class="copy" type="button">Copy</button></div><pre><code>python scripts/download_checkpoints.py qwen38-27b
+CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7 python scripts/serve.py qwen38-27b</code></pre></div>
+        </div>
+      </div>
+      <div class="step-row">
+        <span class="step-n">3</span>
+        <div>
+          <h4>Send a text request</h4>
+          <div class="code"><div class="code-bar"><span>bash · another terminal</span><button class="copy" type="button">Copy</button></div><pre><code>python examples/chat.py qwen38-27b --prompt "What is 17 times 23?"</code></pre></div>
+        </div>
+      </div>
+    </div>
+    <p class="small muted">The launchers bind to localhost by default. Use <code>--target-model-path</code>, <code>--host</code>, and <code>--port</code> as needed. See the repository README for source identity, checkpoint hashes, and validation scope. These quick-start profiles do not change the historical results below.</p>
   </div>
 </section>
 
@@ -591,7 +526,7 @@ python -m sglang.launch_server \
     <div class="sec-head">
       <span class="sec-no">06 · Models</span>
       <h2>Released checkpoints<a class="anchor" href="#models">#</a></h2>
-      <p class="lede">Draft models for the Ling-3.0 family, on Hugging Face under the MIT license. Each one shares token embeddings and the LM head with its target.</p>
+      <p class="lede">Draft models for Ling-3.0 and Qwen3.8-27B, on Hugging Face under the MIT license. Each one shares token embeddings and the LM head with its target.</p>
     </div>
     <div class="models">
       <a class="model" href="https://huggingface.co/inclusionAI/Ling-3.0-flash-UBTree">
@@ -614,6 +549,17 @@ python -m sglang.launch_server \
           <div><b>183M</b><span>draft params</span></div>
           <div><b>5</b><span>backbone layers</span></div>
           <div><b>3.17×</b><span>avg. speedup*</span></div>
+        </div>
+      </a>
+      <a class="model" href="https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree">
+        <div class="model-top">
+          <div><div class="model-name">inclusionAI/Qwen3.8-27B-UBTree</div><div class="model-for">Draft for Qwen3.8-27B · TP8</div></div>
+          <span class="badge">B16</span>
+        </div>
+        <div class="kv">
+          <div><b>1.842B</b><span>draft params</span></div>
+          <div><b>5</b><span>backbone layers</span></div>
+          <div><b>32</b><span>verification nodes</span></div>
         </div>
       </a>
     </div>

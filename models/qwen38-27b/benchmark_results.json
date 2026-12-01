@@ -1,0 +1,377 @@
+{
+  "evaluation_date": "2026-11-10",
+  "scope": "Historical same-round serving measurements for these exact weights; no new benchmark at packaging",
+  "checkpoint_step": 12314,
+  "weights_sha256": "e99c84ca72249032ab608029cecb3b1b5366a9566a522453cf058cbf84fb6d3d",
+  "runtime_commit": "9d48abf299d5a72a5f91e80f8f5c428530683484",
+  "runtime_versions": {
+    "torch": "2.13.0",
+    "sglang-kernel": "0.4.7",
+    "transformers": "5.12.1",
+    "triton": "3.7.1",
+    "flashinfer-python": "0.6.12",
+    "psutil": "7.2.2",
+    "cuda-python": "13.2.0"
+  },
+  "protocol": {
+    "tp_size": 1,
+    "concurrency": 1,
+    "independent_gpu_shards": 8,
+    "repetitions": 2,
+    "seed": 0,
+    "thinking": "xhigh",
+    "temperature": 0,
+    "top_p": 1,
+    "top_k": 1,
+    "context_length": 16384,
+    "max_total_tokens": 32768,
+    "max_new_tokens": 4096,
+    "aime25_max_new_tokens": 8192,
+    "natural_eos": true,
+    "target_and_draft_dtype": "bfloat16",
+    "attention_backend": "fa3",
+    "decode_cuda_graph": "full",
+    "verify_nodes_including_root": 65,
+    "macro_decode_tps": "1 / mean(legacy_decode_s / returned_output_tokens)",
+    "decode_speedup": "mean(AR TPOT) / mean(UBTree TPOT)",
+    "macro_al": "mean(per-request mean(native acceptance_lengths)); root included, before EOS clipping",
+    "macro_e2e_tps": "1 / mean(client_wall_s / returned_output_tokens)",
+    "macro_e2e_speedup": "AR mean(client_wall_s / returned_output_tokens) / UBTree mean(client_wall_s / returned_output_tokens)",
+    "decode_timing": "AR starts after prefill; UBTree starts after the first draft and before the first verify; later drafts included",
+    "full_seven_task_requests_per_method": 1988
+  },
+  "per_dataset": {
+    "ar": {
+      "gsm8k": {
+        "requests": 256,
+        "legacy_macro_tokens_per_s": 66.63647738845803,
+        "macro_acceptance_length": 1.0,
+        "macro_client_e2e_tokens_per_s": 65.37644703925348,
+        "speedup_vs_ar": 1.0,
+        "macro_e2e_speedup_vs_ar": 1.0,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 6,
+          "repeat_pairs": 128,
+          "repeat_output_exact_count": 128,
+          "repeat_acceptance_exact_count": 128,
+          "target_token_exact_count": 256,
+          "target_token_exact_fraction": 1.0
+        }
+      },
+      "math500": {
+        "requests": 256,
+        "legacy_macro_tokens_per_s": 67.09298690486088,
+        "macro_acceptance_length": 1.0,
+        "macro_client_e2e_tokens_per_s": 66.42106254155996,
+        "speedup_vs_ar": 1.0,
+        "macro_e2e_speedup_vs_ar": 1.0,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 42,
+          "repeat_pairs": 128,
+          "repeat_output_exact_count": 128,
+          "repeat_acceptance_exact_count": 128,
+          "target_token_exact_count": 256,
+          "target_token_exact_fraction": 1.0
+        }
+      },
+      "aime25": {
+        "requests": 60,
+        "legacy_macro_tokens_per_s": 66.86823643993897,
+        "macro_acceptance_length": 1.0,
+        "macro_client_e2e_tokens_per_s": 66.76733151157786,
+        "speedup_vs_ar": 1.0,
+        "macro_e2e_speedup_vs_ar": 1.0,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 30,
+          "repeat_pairs": 30,
+          "repeat_output_exact_count": 30,
+          "repeat_acceptance_exact_count": 30,
+          "target_token_exact_count": 60,
+          "target_token_exact_fraction": 1.0
+        }
+      },
+      "humaneval": {
+        "requests": 328,
+        "legacy_macro_tokens_per_s": 67.26068254827491,
+        "macro_acceptance_length": 1.0,
+        "macro_client_e2e_tokens_per_s": 66.88015611927175,
+        "speedup_vs_ar": 1.0,
+        "macro_e2e_speedup_vs_ar": 1.0,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 82,
+          "repeat_pairs": 164,
+          "repeat_output_exact_count": 164,
+          "repeat_acceptance_exact_count": 164,
+          "target_token_exact_count": 328,
+          "target_token_exact_fraction": 1.0
+        }
+      },
+      "mbpp": {
+        "requests": 512,
+        "legacy_macro_tokens_per_s": 67.46686434607821,
+        "macro_acceptance_length": 1.0,
+        "macro_client_e2e_tokens_per_s": 66.3006277540298,
+        "speedup_vs_ar": 1.0,
+        "macro_e2e_speedup_vs_ar": 1.0,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 68,
+          "repeat_pairs": 256,
+          "repeat_output_exact_count": 256,
+          "repeat_acceptance_exact_count": 256,
+          "target_token_exact_count": 512,
+          "target_token_exact_fraction": 1.0
+        }
+      },
+      "livecodebench": {
+        "requests": 256,
+        "legacy_macro_tokens_per_s": 67.34655510181658,
+        "macro_acceptance_length": 1.0,
+        "macro_client_e2e_tokens_per_s": 66.85534702885815,
+        "speedup_vs_ar": 1.0,
+        "macro_e2e_speedup_vs_ar": 1.0,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 118,
+          "repeat_pairs": 128,
+          "repeat_output_exact_count": 128,
+          "repeat_acceptance_exact_count": 128,
+          "target_token_exact_count": 256,
+          "target_token_exact_fraction": 1.0
+        }
+      },
+      "mt-bench": {
+        "requests": 320,
+        "legacy_macro_tokens_per_s": 67.43873975327753,
+        "macro_acceptance_length": 1.0,
+        "macro_client_e2e_tokens_per_s": 66.51456765685136,
+        "speedup_vs_ar": 1.0,
+        "macro_e2e_speedup_vs_ar": 1.0,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 70,
+          "repeat_pairs": 160,
+          "repeat_output_exact_count": 160,
+          "repeat_acceptance_exact_count": 160,
+          "target_token_exact_count": 320,
+          "target_token_exact_fraction": 1.0
+        }
+      }
+    },
+    "ubtree_ling3": {
+      "gsm8k": {
+        "requests": 256,
+        "legacy_macro_tokens_per_s": 369.15426680334537,
+        "macro_acceptance_length": 9.81835512929586,
+        "macro_client_e2e_tokens_per_s": 332.26715372248543,
+        "speedup_vs_ar": 5.539822650758635,
+        "macro_e2e_speedup_vs_ar": 5.082367867482685,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 10,
+          "repeat_pairs": 128,
+          "repeat_output_exact_count": 128,
+          "repeat_acceptance_exact_count": 128,
+          "target_token_exact_count": 110,
+          "target_token_exact_fraction": 0.4296875
+        }
+      },
+      "math500": {
+        "requests": 256,
+        "legacy_macro_tokens_per_s": 338.2204533078068,
+        "macro_acceptance_length": 9.174192312185593,
+        "macro_client_e2e_tokens_per_s": 320.35475440406884,
+        "speedup_vs_ar": 5.041070146234655,
+        "macro_e2e_speedup_vs_ar": 4.823089877606541,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 36,
+          "repeat_pairs": 128,
+          "repeat_output_exact_count": 128,
+          "repeat_acceptance_exact_count": 128,
+          "target_token_exact_count": 56,
+          "target_token_exact_fraction": 0.21875
+        }
+      },
+      "aime25": {
+        "requests": 60,
+        "legacy_macro_tokens_per_s": 273.75526217070063,
+        "macro_acceptance_length": 7.354979266982869,
+        "macro_client_e2e_tokens_per_s": 271.70203229928086,
+        "speedup_vs_ar": 4.093950681899433,
+        "macro_e2e_speedup_vs_ar": 4.069385823097724,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 32,
+          "repeat_pairs": 30,
+          "repeat_output_exact_count": 30,
+          "repeat_acceptance_exact_count": 30,
+          "target_token_exact_count": 0,
+          "target_token_exact_fraction": 0.0
+        }
+      },
+      "humaneval": {
+        "requests": 328,
+        "legacy_macro_tokens_per_s": 275.752087687198,
+        "macro_acceptance_length": 7.384924598693317,
+        "macro_client_e2e_tokens_per_s": 269.1634756520459,
+        "speedup_vs_ar": 4.0997515523171035,
+        "macro_e2e_speedup_vs_ar": 4.024564104964544,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 70,
+          "repeat_pairs": 164,
+          "repeat_output_exact_count": 164,
+          "repeat_acceptance_exact_count": 164,
+          "target_token_exact_count": 16,
+          "target_token_exact_fraction": 0.04878048780487805
+        }
+      },
+      "mbpp": {
+        "requests": 512,
+        "legacy_macro_tokens_per_s": 266.73149021533476,
+        "macro_acceptance_length": 7.16280263898842,
+        "macro_client_e2e_tokens_per_s": 247.79748036780705,
+        "speedup_vs_ar": 3.953518409379576,
+        "macro_e2e_speedup_vs_ar": 3.7374831696483555,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 68,
+          "repeat_pairs": 256,
+          "repeat_output_exact_count": 256,
+          "repeat_acceptance_exact_count": 256,
+          "target_token_exact_count": 134,
+          "target_token_exact_fraction": 0.26171875
+        }
+      },
+      "livecodebench": {
+        "requests": 256,
+        "legacy_macro_tokens_per_s": 232.96827224331096,
+        "macro_acceptance_length": 6.364425510566932,
+        "macro_client_e2e_tokens_per_s": 226.8334883518823,
+        "speedup_vs_ar": 3.4592455678111884,
+        "macro_e2e_speedup_vs_ar": 3.392899722051693,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 130,
+          "repeat_pairs": 128,
+          "repeat_output_exact_count": 128,
+          "repeat_acceptance_exact_count": 128,
+          "target_token_exact_count": 28,
+          "target_token_exact_fraction": 0.109375
+        }
+      },
+      "mt-bench": {
+        "requests": 320,
+        "legacy_macro_tokens_per_s": 236.11399210867614,
+        "macro_acceptance_length": 6.557968355839416,
+        "macro_client_e2e_tokens_per_s": 225.14869391429673,
+        "speedup_vs_ar": 3.501162580624899,
+        "macro_e2e_speedup_vs_ar": 3.3849531290023385,
+        "all_rounds_cuda_graph": true,
+        "audit": {
+          "cap_count": 74,
+          "repeat_pairs": 160,
+          "repeat_output_exact_count": 160,
+          "repeat_acceptance_exact_count": 160,
+          "target_token_exact_count": 38,
+          "target_token_exact_fraction": 0.11875
+        }
+      }
+    }
+  },
+  "quality": {
+    "ar": {
+      "gsm8k": {
+        "accuracy": 0.9453125,
+        "correct": 121,
+        "total": 128,
+        "metric": "exact_match"
+      },
+      "math500": {
+        "accuracy": 0.90625,
+        "correct": 116,
+        "total": 128,
+        "metric": "math_verify_equivalence"
+      },
+      "aime25": {
+        "accuracy": 0.6333333333333333,
+        "correct": 19,
+        "total": 30,
+        "metric": "integer_exact_match"
+      },
+      "humaneval": {
+        "accuracy": 0.24390243902439024,
+        "correct": 40,
+        "total": 164,
+        "metric": "pass@1"
+      },
+      "mbpp": {
+        "total": 256,
+        "metric": "pass@1",
+        "status": "invalid_prompt_protocol",
+        "reason": "The evaluated MBPP prompts omit the public tests/function name; pass@1 would mostly measure arbitrary function naming."
+      },
+      "livecodebench": {
+        "total": 128,
+        "status": "official_code_harness_required"
+      },
+      "mt-bench": {
+        "status": "judge_required",
+        "reason": "No configured MT-Bench judge"
+      }
+    },
+    "ubtree_ling3": {
+      "gsm8k": {
+        "accuracy": 0.96875,
+        "correct": 124,
+        "total": 128,
+        "metric": "exact_match"
+      },
+      "math500": {
+        "accuracy": 0.9140625,
+        "correct": 117,
+        "total": 128,
+        "metric": "math_verify_equivalence"
+      },
+      "aime25": {
+        "accuracy": 0.5,
+        "correct": 15,
+        "total": 30,
+        "metric": "integer_exact_match"
+      },
+      "humaneval": {
+        "accuracy": 0.22560975609756098,
+        "correct": 37,
+        "total": 164,
+        "metric": "pass@1"
+      },
+      "mbpp": {
+        "total": 256,
+        "metric": "pass@1",
+        "status": "invalid_prompt_protocol",
+        "reason": "The evaluated MBPP prompts omit the public tests/function name; pass@1 would mostly measure arbitrary function naming."
+      },
+      "livecodebench": {
+        "total": 128,
+        "status": "official_code_harness_required"
+      },
+      "mt-bench": {
+        "status": "judge_required",
+        "reason": "No configured MT-Bench judge"
+      }
+    }
+  },
+  "strict_token_lossless": false,
+  "full_seven_quality_scores_available": false,
+  "notes": [
+    "Single-request latency on independent TP1/C1 replicas; not aggregate eight-GPU throughput.",
+    "Some requests reach the output cap; see per-dataset audit.",
+    "MBPP quality unavailable because the prompts omit the function contract; LiveCodeBench needs an official harness; MT-Bench needs a judge.",
+    "Quality is evaluated under finite output caps; serving speed does not imply quality improvement."
+  ]
+}

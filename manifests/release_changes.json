@@ -1,0 +1,209 @@
+{
+  "scope": "Public export only. Original branches, training algorithms, runtime computations, and checkpoint weights are unchanged.",
+  "files": [
+    {
+      "component": "training",
+      "path": "docs/sections/benchmarks/ubtree.md",
+      "action": "edit",
+      "upstream_git_blob": "4060f62ecc9978bba1a5c7c42e41eefc73e439a1",
+      "release_git_blob": "d057104722e544a7663d506a57f2a80eb1ad9a00",
+      "reason": "Portable training documentation."
+    },
+    {
+      "component": "training",
+      "path": "jobs/__init__.py",
+      "action": "omit",
+      "upstream_git_blob": "11c0d0dcb34dad7bb74b9242a42f6eedb3d985a3",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/README.md",
+      "action": "omit",
+      "upstream_git_blob": "17ebd741ad35994ec38b0e9cf1d3a87696fe08d4",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/__init__.py",
+      "action": "omit",
+      "upstream_git_blob": "e41653b9ea05d10aabbd94c9e34f8f90671b560a",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/config.example.json",
+      "action": "omit",
+      "upstream_git_blob": "06980cd43417d27a4c9d6d3aa5d2d413b474d04f",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/distributed.py",
+      "action": "omit",
+      "upstream_git_blob": "cae14f69269aa4726bf45d08f773f79b70be9727",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/evaluate_qwen3-4b-instruct_t0.sh",
+      "action": "omit",
+      "upstream_git_blob": "195ef9fb43e23199452f41b31423515b3270f52a",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/evaluate_qwen3-4b-instruct_t1.sh",
+      "action": "omit",
+      "upstream_git_blob": "df760ff1eba98fab6b87abcf35f7596a8ed1b937",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/evaluate_qwen3-4b-reasoning_t0.sh",
+      "action": "omit",
+      "upstream_git_blob": "c15f5ca6878c0ee2fc5b240c3874f02bbf4b124a",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/evaluate_qwen3-4b-reasoning_t1.sh",
+      "action": "omit",
+      "upstream_git_blob": "c7d496b6a8c5ef9b6bef5ff6e474de920d172f37",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/evaluate_qwen3-8b-instruct_t0.sh",
+      "action": "omit",
+      "upstream_git_blob": "5c045518a431290a7f1f1badd2a8cb5fda06a21a",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/evaluate_qwen3-8b-instruct_t1.sh",
+      "action": "omit",
+      "upstream_git_blob": "f8a8487868d7e8c53a0a08b15ef74758fe00112e",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/run.sh",
+      "action": "omit",
+      "upstream_git_blob": "0877c2ff106d837d77f651175377f781e904859a",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/tasks.py",
+      "action": "omit",
+      "upstream_git_blob": "57c1c92e329b7cd064afbc20f7e75a0996a767bc",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/train_qwen3-4b-instruct.sh",
+      "action": "omit",
+      "upstream_git_blob": "94355dac47e31d24cf9de0533468c158bc6a5429",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/train_qwen3-4b-reasoning.sh",
+      "action": "omit",
+      "upstream_git_blob": "0f5dfb57f4031420c3e9cfeba9899b3e72a5192d",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "jobs/ubtree/train_qwen3-8b-instruct.sh",
+      "action": "omit",
+      "upstream_git_blob": "43780bbaba07d60c0a6319336df9a28adfa4ad2e",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "submit.py",
+      "action": "omit",
+      "upstream_git_blob": "8f861d1092b7e6c287ca980332b7bd8c97430137",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "tests/test_jobs/__init__.py",
+      "action": "omit",
+      "upstream_git_blob": "965dfdfa05b2ae3e8f603f2d121152c50b3b5b86",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "tests/test_jobs/test_distributed.py",
+      "action": "omit",
+      "upstream_git_blob": "71f157ab281a3f670c51464c0c1cefcdf76add4d",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "training",
+      "path": "tests/test_jobs/test_ubtree.py",
+      "action": "omit",
+      "upstream_git_blob": "1f11019ebf15888054ccaaf7bbf67b123ef57159",
+      "reason": "Exclude deployment-specific adapters and their dedicated tests from the portable release."
+    },
+    {
+      "component": "inference",
+      "path": "python/sglang/kernels/ops/attention/linear/seg_la.py",
+      "action": "edit",
+      "upstream_git_blob": "fd7bf95886802c9c50dad3d4ddb1c3e4711c558f",
+      "release_git_blob": "d33004a87c4c5e9820be714713e9edae00a421c4",
+      "reason": "Replace private source-link attribution with the public project; computational code unchanged."
+    },
+    {
+      "component": "inference",
+      "path": "docs/docs/hardware-platforms/ascend-npus/faq.mdx",
+      "action": "edit",
+      "upstream_git_blob": "f5fc6a0319b02bec087162ae9c134d888864c26f",
+      "release_git_blob": "5bbd11f48f351b2a8ae431853fcde41fb4f3162f",
+      "reason": "Portable paths in upstream examples, manual tests, or documentation; runtime code unchanged."
+    },
+    {
+      "component": "inference",
+      "path": "docs/docs/references/multi_node_deployment/lws_pd/lws_pd_deploy.mdx",
+      "action": "edit",
+      "upstream_git_blob": "5d4135dcce215bda8bb44a81726d04f0867c534a",
+      "release_git_blob": "16296e5d7793ba7e8214df6a756da08747ad2f22",
+      "reason": "Portable paths in upstream examples, manual tests, or documentation; runtime code unchanged."
+    },
+    {
+      "component": "inference",
+      "path": "scripts/playground/lora/lora_hf_play.py",
+      "action": "edit",
+      "upstream_git_blob": "0abddd2c13971a80a5f62043fc4b31fba304928f",
+      "release_git_blob": "b2f54be9970520208d6a9ab2236c4634514ce013",
+      "reason": "Portable paths in upstream examples, manual tests, or documentation; runtime code unchanged."
+    },
+    {
+      "component": "inference",
+      "path": "scripts/playground/lora/lora_vllm_play.py",
+      "action": "edit",
+      "upstream_git_blob": "4f77d8beab2737e25eea010fe748e15935a6953a",
+      "release_git_blob": "db861b389f554616ff579066398198df34adc122",
+      "reason": "Portable paths in upstream examples, manual tests, or documentation; runtime code unchanged."
+    },
+    {
+      "component": "inference",
+      "path": "sgl-model-gateway/bindings/golang/README.md",
+      "action": "edit",
+      "upstream_git_blob": "a5bb8e8dc5b74fba0ab66aade3520f01b1874569",
+      "release_git_blob": "ec3af3c57674a97b9b52c7cee54802ccb3e0e73e",
+      "reason": "Portable paths in upstream examples, manual tests, or documentation; runtime code unchanged."
+    },
+    {
+      "component": "inference",
+      "path": "test/manual/ascend/llm_models/test_npu_kimi_k3_modelslim_mla_fp8.py",
+      "action": "edit",
+      "upstream_git_blob": "62f454037626605d7822a064e6bb6dbdfa457039",
+      "release_git_blob": "9965fb56b0da9d2538e461b9b4470fd3c2e7a219",
+      "reason": "Portable paths in upstream examples, manual tests, or documentation; runtime code unchanged."
+    }
+  ]
+}

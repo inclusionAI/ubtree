@@ -1,0 +1,166 @@
+{
+  "target_model": "Qwen/Qwen3.8-27B",
+  "scope": "Recorded end-to-end TP8 comparison of UBTree and DFlash2; one measured run per dataset.",
+  "runtime_commit": "389ee80ca4",
+  "hardware": {
+    "gpu": "NVIDIA L20X",
+    "gpu_count": 8,
+    "architecture": "SM90"
+  },
+  "protocol": {
+    "tp_size": 8,
+    "concurrency": 1,
+    "target_and_draft_dtype": "bfloat16",
+    "ssm_dtype": "float32",
+    "attention_backend": "fa3",
+    "decode_cuda_graph": "full",
+    "thinking": "xhigh",
+    "sampling_params": {
+      "temperature": 0,
+      "top_p": 1,
+      "top_k": 1,
+      "min_p": 0,
+      "max_new_tokens": 8192,
+      "ignore_eos": false
+    },
+    "same_runtime_dependencies_and_input_prompts": true,
+    "measured_passes_per_dataset": 1,
+    "requests_per_method": 670,
+    "warmup": {
+      "input_lengths": 312,
+      "full_first_prompt_of_each_dataset": true,
+      "excluded_from_measurements": true
+    },
+    "methods": {
+      "ubtree": {
+        "checkpoint_step": 12314,
+        "weights": "raw",
+        "block_size": 16,
+        "verify_nodes_including_root": 32
+      },
+      "dflash2": {
+        "block_size": 8,
+        "verify_nodes_including_root": 8
+      }
+    }
+  },
+  "metric_definitions": {
+    "tokens_per_second": "Returned output tokens / client HTTP wall time, including prefill, thinking and answer generation.",
+    "acceptance_length": "Mean over decoding rounds, including root/bonus.",
+    "tps_ratio": "UBTree tokens_per_second / DFlash2 tokens_per_second.",
+    "aggregate_tps_ratio": "Geometric mean of the six per-dataset TPS ratios, equally weighted."
+  },
+  "per_dataset": [
+    {
+      "dataset": "GSM8K",
+      "requests_per_method": 128,
+      "ubtree": {
+        "acceptance_length": 7.562,
+        "tokens_per_second": 890.98,
+        "capped_requests": 2
+      },
+      "dflash2": {
+        "acceptance_length": 4.994,
+        "tokens_per_second": 677.64,
+        "capped_requests": 0
+      },
+      "reported_tps_ratio": 1.315
+    },
+    {
+      "dataset": "MATH500",
+      "requests_per_method": 128,
+      "ubtree": {
+        "acceptance_length": 7.133,
+        "tokens_per_second": 926.78,
+        "capped_requests": 10
+      },
+      "dflash2": {
+        "acceptance_length": 4.599,
+        "tokens_per_second": 676.14,
+        "capped_requests": 7
+      },
+      "reported_tps_ratio": 1.371
+    },
+    {
+      "dataset": "AIME25",
+      "requests_per_method": 30,
+      "ubtree": {
+        "acceptance_length": 6.23,
+        "tokens_per_second": 830.4,
+        "capped_requests": 17
+      },
+      "dflash2": {
+        "acceptance_length": 4.318,
+        "tokens_per_second": 650.52,
+        "capped_requests": 16
+      },
+      "reported_tps_ratio": 1.277
+    },
+    {
+      "dataset": "HumanEval",
+      "requests_per_method": 128,
+      "ubtree": {
+        "acceptance_length": 6.666,
+        "tokens_per_second": 882.16,
+        "capped_requests": 22
+      },
+      "dflash2": {
+        "acceptance_length": 4.58,
+        "tokens_per_second": 683.21,
+        "capped_requests": 23
+      },
+      "reported_tps_ratio": 1.291
+    },
+    {
+      "dataset": "MBPP",
+      "requests_per_method": 128,
+      "ubtree": {
+        "acceptance_length": 6.175,
+        "tokens_per_second": 804.58,
+        "capped_requests": 10
+      },
+      "dflash2": {
+        "acceptance_length": 4.76,
+        "tokens_per_second": 695.92,
+        "capped_requests": 7
+      },
+      "reported_tps_ratio": 1.156
+    },
+    {
+      "dataset": "LiveCodeBench",
+      "requests_per_method": 128,
+      "ubtree": {
+        "acceptance_length": 5.523,
+        "tokens_per_second": 736.15,
+        "capped_requests": 53
+      },
+      "dflash2": {
+        "acceptance_length": 3.866,
+        "tokens_per_second": 582.52,
+        "capped_requests": 59
+      },
+      "reported_tps_ratio": 1.264
+    }
+  ],
+  "summary": {
+    "geometric_mean_tps_ratio": 1.2771709403001508,
+    "reported_geometric_mean_tps_ratio": 1.277,
+    "reported_tps_improvement_percent": 27.7
+  },
+  "validation_scope": {
+    "accuracy_evaluated": false,
+    "strict_ar_token_agreement_validated": false,
+    "same_output_token_sequences_between_methods": 127,
+    "compared_requests": 670,
+    "remeasured_on_packaged_runtime": false,
+    "notes": [
+      "The comparison uses UBTree B16/node32 and DFlash2 B8/node8.",
+      "TPS includes differences in each method's generation trajectory.",
+      "Some requests reach the output cap.",
+      "A single measured run provides no uncertainty interval.",
+      "Optimization-only gains require a separate ablation."
+    ]
+  },
+  "draft_weights_sha256": "e99c84ca72249032ab608029cecb3b1b5366a9566a522453cf058cbf84fb6d3d",
+  "draft_config_sha256": "1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9"
+}

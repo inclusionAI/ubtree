@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use UBTree, please cite the paper."
+title: "UBTree: Parallel Tree Drafting via Unigram and Bigram Models for Speculative Decoding"
+type: software
+authors:
+  - family-names: Liang
+    given-names: Chumeng
+  - family-names: Wang
+    given-names: Linxuan
+  - family-names: Peng
+    given-names: Xinyu
+  - family-names: Liu
+    given-names: Huabin
+  - family-names: Chen
+    given-names: Yuxin
+  - family-names: Liu
+    given-names: Ge
+  - family-names: Lin
+    given-names: Guang
+  - family-names: Song
+    given-names: Qifan
+  - family-names: Li
+    given-names: Jianguo
+year: 2026
+url: "https://arxiv.org/abs/2609.39972"
+repository-code: "https://github.com/inclusionAI/ubtree"
+identifiers:
+  - type: other
+    value: "arXiv:2609.39972"

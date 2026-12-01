@@ -1,0 +1,32 @@
+name: Release integration checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  source-and-launchers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install release lint tools
+        run: python -m pip install ruff==0.15.22
+      - name: Check release code style
+        run: |
+          ruff check scripts examples tests
+          ruff format --check scripts examples tests
+      - name: Verify published source snapshots
+        run: python scripts/verify.py
+      - name: Check public content
+        run: python scripts/check_public_release.py
+      - name: Check release integration
+        run: python -m unittest discover -s tests -v
+      - name: Check whitespace
+        run: git diff --check

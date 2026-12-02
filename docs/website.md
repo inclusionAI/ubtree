@@ -1,15 +1,28 @@
 # Website
 
 The existing project page is plain HTML/CSS/JavaScript and requires no build
-step. It is served from the repository root.
+step. GitHub Pages publishes a generated directory with an explicit file
+allowlist in `configs/site-files.json`.
 
 Preview locally from the project directory:
 
 ```bash
-python3 -m http.server 8000
+python scripts/build_site.py dist/site
+python3 -m http.server 8000 --directory dist/site
 ```
 
 Open `http://localhost:8000`.
+
+The builder copies only the listed page, JavaScript, CSS, images, videos, and
+paper. It checks local page references, rejects symlinks and unexpected output
+files, and scans the selected inputs and generated output for private content.
+Existing output directories are preserved; choose a fresh directory to rebuild.
+Code, training examples, model metadata, and source manifests are accessed
+through GitHub links.
+
+The `Publish website` workflow uploads only `dist/site` and deploys it through
+the `github-pages` environment. The repository's Pages source must be set to
+**GitHub Actions**. The new Pages artifact expires after one day.
 
 | File or directory | Content |
 | --- | --- |

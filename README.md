@@ -264,6 +264,9 @@ serving checkpoints use their existing native export formats; see
 | `docs/` | Installation, serving, training, validation, and release guides |
 | `index.html`, `static/` | Website, diagrams, logos, and demos |
 
+The project website is built from an explicit asset allowlist. Code, model
+metadata, and training examples are distributed through this repository.
+
 Both component sources are included as pinned snapshots. The inference
 installer registers `inference/sglang/python` as the `sglang` package, and
 the launchers select that copy. Source commits and publication-only edits

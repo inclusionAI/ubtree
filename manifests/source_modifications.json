@@ -1,0 +1,82 @@
+{
+  "description": "Documentation, example, and attribution adjustments to vendored sources.",
+  "files": [
+    {
+      "component": "training",
+      "path": "docs/sections/benchmarks/ubtree.md",
+      "upstream_git_blob": "4060f62ecc9978bba1a5c7c42e41eefc73e439a1",
+      "vendored_git_blob": "2350a987fb791244a3968d1047a077cf4d5f8af6",
+      "description": "Document native training and portable evaluation setup."
+    },
+    {
+      "component": "inference",
+      "path": "python/sglang/kernels/ops/attention/linear/seg_la.py",
+      "upstream_git_blob": "fd7bf95886802c9c50dad3d4ddb1c3e4711c558f",
+      "vendored_git_blob": "d33004a87c4c5e9820be714713e9edae00a421c4",
+      "description": "Use the public upstream attribution URL."
+    },
+    {
+      "component": "inference",
+      "path": "docs/docs/hardware-platforms/ascend-npus/faq.mdx",
+      "upstream_git_blob": "f5fc6a0319b02bec087162ae9c134d888864c26f",
+      "vendored_git_blob": "5bbd11f48f351b2a8ae431853fcde41fb4f3162f",
+      "description": "Use portable model and data paths in examples and documentation."
+    },
+    {
+      "component": "inference",
+      "path": "docs/docs/references/multi_node_deployment/lws_pd/lws_pd_deploy.mdx",
+      "upstream_git_blob": "5d4135dcce215bda8bb44a81726d04f0867c534a",
+      "vendored_git_blob": "16296e5d7793ba7e8214df6a756da08747ad2f22",
+      "description": "Use portable model and data paths in examples and documentation."
+    },
+    {
+      "component": "inference",
+      "path": "scripts/playground/lora/lora_hf_play.py",
+      "upstream_git_blob": "0abddd2c13971a80a5f62043fc4b31fba304928f",
+      "vendored_git_blob": "b2f54be9970520208d6a9ab2236c4634514ce013",
+      "description": "Use portable model and data paths in examples and documentation."
+    },
+    {
+      "component": "inference",
+      "path": "scripts/playground/lora/lora_vllm_play.py",
+      "upstream_git_blob": "4f77d8beab2737e25eea010fe748e15935a6953a",
+      "vendored_git_blob": "db861b389f554616ff579066398198df34adc122",
+      "description": "Use portable model and data paths in examples and documentation."
+    },
+    {
+      "component": "inference",
+      "path": "sgl-model-gateway/bindings/golang/README.md",
+      "upstream_git_blob": "a5bb8e8dc5b74fba0ab66aade3520f01b1874569",
+      "vendored_git_blob": "ec3af3c57674a97b9b52c7cee54802ccb3e0e73e",
+      "description": "Use portable model and data paths in examples and documentation."
+    },
+    {
+      "component": "inference",
+      "path": "test/manual/ascend/llm_models/test_npu_kimi_k3_modelslim_mla_fp8.py",
+      "upstream_git_blob": "62f454037626605d7822a064e6bb6dbdfa457039",
+      "vendored_git_blob": "9965fb56b0da9d2538e461b9b4470fd3c2e7a219",
+      "description": "Use portable model and data paths in examples and documentation."
+    },
+    {
+      "component": "training",
+      "path": "examples/configs/online/disaggregated/managed-local/qwen3.6-27b-dflash2-disaggregated.yaml",
+      "upstream_git_blob": "e8e5fd611cf6be9a6acae8be4ae47d00634335d0",
+      "vendored_git_blob": "d120c26d0da00541e79ccf725a4c57f889f41040",
+      "description": "Use portable model and data paths in examples and documentation."
+    },
+    {
+      "component": "training",
+      "path": "scripts/regenerate_train_data.py",
+      "upstream_git_blob": "f2f737fd2871e386fcb541cbfd82e6230f915158",
+      "vendored_git_blob": "78bef20682308ba15dde0df2ccfcfdb895abbaad",
+      "description": "Use portable model and data paths in examples and documentation."
+    },
+    {
+      "component": "training",
+      "path": "benchmarks/ubtree/run.py",
+      "upstream_git_blob": "23dd7e6ddbe8ffd8b78ef9466c430704ee14c136",
+      "vendored_git_blob": "4b63c7f03890ad26cc9960cba3d150b16bf94691",
+      "description": "Describe the CUDA evaluation requirement in the runtime check."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "training": {
+    "path": "training",
+    "branch": "ubtree-test",
+    "commit": "541605cc2c3d1163ae861406d906d21fc7e31a4e",
+    "git_tree": "ec7cfd3951df87f1c687ddeb6723314ce2ef27fc",
+    "file_count": 639,
+    "files_manifest": "manifests/training.files.json",
+    "snapshot": "Vendored source snapshot for the standalone UBTree project.",
+    "upstream_file_count": 668,
+    "upstream_repository": "https://github.com/sgl-project/SpecForge",
+    "snapshot_origin": "Maintainer-supplied UBTree training branch; upstream URL identifies the base project, not the snapshot commit.",
+    "modifications_manifest": "manifests/source_modifications.json"
+  },
+  "inference": {
+    "path": "inference/sglang",
+    "repository": "https://github.com/AsaHIXx/sglang",
+    "branch": "xiaoqiu/ubtree_qwen38_recent",
+    "commit": "329c30b65946a51c46c60bb197419cbf3c44ecf6",
+    "git_tree": "c8cf66ae4fead7fff03790d503136e908ef72ac8",
+    "file_count": 11776,
+    "files_manifest": "manifests/inference.files.json",
+    "snapshot": "Vendored source snapshot for the standalone UBTree project.",
+    "upstream_file_count": 11916,
+    "modifications_manifest": "manifests/source_modifications.json"
+  },
+  "project": {
+    "repository": "https://github.com/inclusionAI/ubtree"
+  }
+}

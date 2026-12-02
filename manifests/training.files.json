@@ -1,0 +1,3197 @@
+[
+  {
+    "path": ".devcontainer/Dockerfile",
+    "mode": "100644",
+    "git_blob": "8ffb0d0328f12064b311869d19aa60df32cd7484"
+  },
+  {
+    "path": ".devcontainer/devcontainer.json",
+    "mode": "100644",
+    "git_blob": "b2dbad2a745763b273af79b742640461f18b7894"
+  },
+  {
+    "path": ".editorconfig",
+    "mode": "100644",
+    "git_blob": "030a7293dcb6294d1ac26f262c761a9ac0a91052"
+  },
+  {
+    "path": ".gitignore",
+    "mode": "100644",
+    "git_blob": "87885cb5381f8e013baa0245135e6c9aba2f8648"
+  },
+  {
+    "path": ".isort.cfg",
+    "mode": "100644",
+    "git_blob": "5d625e7a135db20a2d7d6b2327e9ac3651010192"
+  },
+  {
+    "path": ".pre-commit-config.yaml",
+    "mode": "100644",
+    "git_blob": "c07045e644f57ccb24e32f4f9af780335fdc1999"
+  },
+  {
+    "path": "LICENSE",
+    "mode": "100644",
+    "git_blob": "909b8ff34ce3ff391ec5ecd1d2388d0c5b1cd4b3"
+  },
+  {
+    "path": "MANIFEST.in",
+    "mode": "100644",
+    "git_blob": "48715ba55e6ae5ec14e3fbfc9b30fec66b6cd07d"
+  },
+  {
+    "path": "README.md",
+    "mode": "100644",
+    "git_blob": "92f0560f0e9ac52b7cab1fe94d4a282e2e4e6c3b"
+  },
+  {
+    "path": "assets/acknowledgements.png",
+    "mode": "100644",
+    "git_blob": "c903f2ccc433d41569978cf51040c50909442c07"
+  },
+  {
+    "path": "assets/logo.ico",
+    "mode": "100644",
+    "git_blob": "870f088794cfd4467cd8db9000d2c87382492689"
+  },
+  {
+    "path": "assets/logo.png",
+    "mode": "100644",
+    "git_blob": "9fda9b0b66e8b3fda2a2a3445225a45210626b72"
+  },
+  {
+    "path": "assets/logo.svg",
+    "mode": "100644",
+    "git_blob": "7f619f50a0be61ade41e82599a40db2a45b3c376"
+  },
+  {
+    "path": "bench_domino_mfu.py",
+    "mode": "100644",
+    "git_blob": "07f05b6874fd4d8669aa65f7de2c8582b4a0a2c1"
+  },
+  {
+    "path": "benchmarks/.gitignore",
+    "mode": "100644",
+    "git_blob": "872c9637fd280f6298d17c8c00ba1416ea2b46ef"
+  },
+  {
+    "path": "benchmarks/README.md",
+    "mode": "100644",
+    "git_blob": "678ce7a257b8bddb2a44373a4eba1ff77595813a"
+  },
+  {
+    "path": "benchmarks/__init__.py",
+    "mode": "100644",
+    "git_blob": "dfec7eeb81271e0d07feafe767881dba5dcf4acd"
+  },
+  {
+    "path": "benchmarks/bench_eagle3.py",
+    "mode": "100755",
+    "git_blob": "988e108f5e1f8ce82e9ccbeaf1b77a5d741fa816"
+  },
+  {
+    "path": "benchmarks/benchmarker/__init__.py",
+    "mode": "100644",
+    "git_blob": "263cebb26fed05e1b6326bde74dedc8cd00b004a"
+  },
+  {
+    "path": "benchmarks/benchmarker/aime.py",
+    "mode": "100644",
+    "git_blob": "fba473c2c6d2f27397f67b424423271288cd6ae7"
+  },
+  {
+    "path": "benchmarks/benchmarker/base.py",
+    "mode": "100644",
+    "git_blob": "f8da625319cc854688521b8d9bf1a4b98ac5006b"
+  },
+  {
+    "path": "benchmarks/benchmarker/ceval.py",
+    "mode": "100644",
+    "git_blob": "e3b77ccbdb0deb5ce4d2c4522a157836cf0e6efb"
+  },
+  {
+    "path": "benchmarks/benchmarker/financeqa.py",
+    "mode": "100644",
+    "git_blob": "9323b63423ba288edc79d2ecfb6a33d0a926af7c"
+  },
+  {
+    "path": "benchmarks/benchmarker/gpqa.py",
+    "mode": "100644",
+    "git_blob": "e2add8fa835a076e51be350c9d95295e0f20bb31"
+  },
+  {
+    "path": "benchmarks/benchmarker/gsm8k.py",
+    "mode": "100644",
+    "git_blob": "10f8dbae82381cb1cc1a9e7ade454ea58a9da6c7"
+  },
+  {
+    "path": "benchmarks/benchmarker/humaneval.py",
+    "mode": "100644",
+    "git_blob": "b833963335d2b2dd752c036d370ce286785a97d0"
+  },
+  {
+    "path": "benchmarks/benchmarker/livecodebench.py",
+    "mode": "100644",
+    "git_blob": "490ba2b20349ecd68a3edc468d38ef377c6e8d05"
+  },
+  {
+    "path": "benchmarks/benchmarker/math500.py",
+    "mode": "100644",
+    "git_blob": "64ca48eb386aa6f388ef997c34de496dad4db1b7"
+  },
+  {
+    "path": "benchmarks/benchmarker/mbpp.py",
+    "mode": "100644",
+    "git_blob": "2aa4d332265822eeb3e4470fb7e269e0f0bca764"
+  },
+  {
+    "path": "benchmarks/benchmarker/mmlu.py",
+    "mode": "100644",
+    "git_blob": "407339a82e2f1d86d8829a33ededb2201f3b2ee2"
+  },
+  {
+    "path": "benchmarks/benchmarker/mmstar.py",
+    "mode": "100644",
+    "git_blob": "9ab1c44a28023a6bf18277edcacbe96794fa2c6a"
+  },
+  {
+    "path": "benchmarks/benchmarker/mtbench.py",
+    "mode": "100644",
+    "git_blob": "46f2d1d611c8065219d65b221c1c15ae9409e21f"
+  },
+  {
+    "path": "benchmarks/benchmarker/registry.py",
+    "mode": "100644",
+    "git_blob": "1d4f474fcd15bd9a891b8f8977465aaa233c9fd1"
+  },
+  {
+    "path": "benchmarks/benchmarker/simpleqa.py",
+    "mode": "100644",
+    "git_blob": "5facab00d719d6d235a8cb50d161679ebe28f6a0"
+  },
+  {
+    "path": "benchmarks/benchmarker/utils.py",
+    "mode": "100644",
+    "git_blob": "b6a6dabfb9a4ef1789b7a89a5d7131755a6e6fa8"
+  },
+  {
+    "path": "benchmarks/ubtree/__init__.py",
+    "mode": "100644",
+    "git_blob": "692f11095f272b2c991794e6147d7a2d472f4616"
+  },
+  {
+    "path": "benchmarks/ubtree/prepare.py",
+    "mode": "100644",
+    "git_blob": "045abb8bcd9a7b9b46cde85b464aedaddeeb71ff"
+  },
+  {
+    "path": "benchmarks/ubtree/protocol.py",
+    "mode": "100644",
+    "git_blob": "c7b4eb88446a8476f600f641867fe51823d26f7c"
+  },
+  {
+    "path": "benchmarks/ubtree/run.py",
+    "mode": "100644",
+    "git_blob": "4b63c7f03890ad26cc9960cba3d150b16bf94691"
+  },
+  {
+    "path": "configs/deepseek-v2-lite-eagle3.json",
+    "mode": "100644",
+    "git_blob": "da12c0fb4444a55773ac0f84f4360f3476a39d09"
+  },
+  {
+    "path": "configs/deepseek-v3-671b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "147a5fdcd32c7ccd83248eec16dc709ed34e8bce"
+  },
+  {
+    "path": "configs/deepseek-v4-flash-dspark.json",
+    "mode": "100644",
+    "git_blob": "b925553c9764e9a52cb5857caf4e26bbeab11f54"
+  },
+  {
+    "path": "configs/gemma3-1b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "7345ddb2fb9ba5878c66aa81f3b769ce259fbc3b"
+  },
+  {
+    "path": "configs/glm-5.2-dspark.json",
+    "mode": "100644",
+    "git_blob": "28d66955df2a154011858049f69561ce5ebfaa58"
+  },
+  {
+    "path": "configs/gpt-oss-120B-eagle3.json",
+    "mode": "100644",
+    "git_blob": "f4b36c7687620c95e90b4ec43ee8a53763826954"
+  },
+  {
+    "path": "configs/gpt-oss-20B-eagle3.json",
+    "mode": "100644",
+    "git_blob": "e1d4b257d9644032488a31a67aca8719ffdbe33e"
+  },
+  {
+    "path": "configs/inkling-dspark.json",
+    "mode": "100644",
+    "git_blob": "fd9a55bff8be0f11847fc8b78f26746e736d84aa"
+  },
+  {
+    "path": "configs/kimi-k3-dspark.json",
+    "mode": "100644",
+    "git_blob": "f59c98d617bfd298ae0939da1db784e7286d3c60"
+  },
+  {
+    "path": "configs/lfm2.5-1.2b-instruct-dflash.json",
+    "mode": "100755",
+    "git_blob": "71ce2942b7ca449c879a63a234c2314b5763af1a"
+  },
+  {
+    "path": "configs/ling-3.0-tiny-dspark.json",
+    "mode": "100644",
+    "git_blob": "b6c6478b83addc1a3563543afae148dc06251701"
+  },
+  {
+    "path": "configs/ling-flash-2.0-eagle3.json",
+    "mode": "100644",
+    "git_blob": "0a9bea37c06ae29010eade7cd4b70cdf4e9e0316"
+  },
+  {
+    "path": "configs/llama3-70B-ealge3.json",
+    "mode": "100644",
+    "git_blob": "20d04f4d0dc09fe2894a7a35673b3a8afdaa8e32"
+  },
+  {
+    "path": "configs/llama3-8B-eagle3.json",
+    "mode": "100644",
+    "git_blob": "775ad6afee3c43946742b823b8f4e3d48af68b3c"
+  },
+  {
+    "path": "configs/llama4-scout-17B-16E-eagle3.json",
+    "mode": "100644",
+    "git_blob": "9c2bb5a81a3b5452836b0c6dcf1ba29e4ecc64e5"
+  },
+  {
+    "path": "configs/longcat-flash-dflash.json",
+    "mode": "100644",
+    "git_blob": "66e9b33a614a15dc3c5df35d9f6cb8aabe818d61"
+  },
+  {
+    "path": "configs/longcat-flash-eagle3.json",
+    "mode": "100644",
+    "git_blob": "7b3b921a22378353f010d1ee1ba03ec44610eb75"
+  },
+  {
+    "path": "configs/phi4-eagle3.json",
+    "mode": "100644",
+    "git_blob": "05456a0d239653cdc898413860c6822d8a7cdec5"
+  },
+  {
+    "path": "configs/qwen2-5-vl-7b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "672193e3b1284badcb747356f1cbfcd402e19ccf"
+  },
+  {
+    "path": "configs/qwen2.5-0.5b-dflash.json",
+    "mode": "100644",
+    "git_blob": "b3289847b5fb3253af1c60fb7fa8f88f4182241c"
+  },
+  {
+    "path": "configs/qwen2.5-0.5b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "4aa3d912d1ef591b3aa0267c401ca1f460518544"
+  },
+  {
+    "path": "configs/qwen2.5-7b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "f16f6b8d07b120734f1eafd8c2e7881e424a57a1"
+  },
+  {
+    "path": "configs/qwen2.5-vl-32b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "76aa04cdf7cdf706443308f72f5e487cf6f510ff"
+  },
+  {
+    "path": "configs/qwen3-235B-A22B-eagle3.json",
+    "mode": "100644",
+    "git_blob": "8e28c04a18a851c968252b1691b89dcdcff598b9"
+  },
+  {
+    "path": "configs/qwen3-30B-A3B-eagle3.1.json",
+    "mode": "100644",
+    "git_blob": "ab55a9554121de2282d06d8b7b42a9c01034bafd"
+  },
+  {
+    "path": "configs/qwen3-30B-A3B-eagle3.json",
+    "mode": "100644",
+    "git_blob": "558cb18043a5bd182497536203de90a4a7672f35"
+  },
+  {
+    "path": "configs/qwen3-32b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "cf128d9fb451833207c0a4293554357f324aea8c"
+  },
+  {
+    "path": "configs/qwen3-4b-dflash.json",
+    "mode": "100644",
+    "git_blob": "50de1e3ca8705be46cf291f3283d68d8512e1e4f"
+  },
+  {
+    "path": "configs/qwen3-4b-dspark.json",
+    "mode": "100644",
+    "git_blob": "c8a96655527d23413db4be8b46de0f472a7f5ea6"
+  },
+  {
+    "path": "configs/qwen3-4b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "41ae128fdcd532f1e31c6251819d29aedfa9d3e6"
+  },
+  {
+    "path": "configs/qwen3-4b-ubtree.json",
+    "mode": "100644",
+    "git_blob": "dfa820aac742e2e9ef775c54fdc30a3485cc0f03"
+  },
+  {
+    "path": "configs/qwen3-8b-dflash.json",
+    "mode": "100644",
+    "git_blob": "518860725a65bae6674c0af60643394ef174f2d9"
+  },
+  {
+    "path": "configs/qwen3-8b-domino.json",
+    "mode": "100644",
+    "git_blob": "67d456f738b1819c65a7f2814d8f550f52383221"
+  },
+  {
+    "path": "configs/qwen3-8b-dspark.json",
+    "mode": "100644",
+    "git_blob": "798f3599b09a063531659bb0c1aed311d660f9ca"
+  },
+  {
+    "path": "configs/qwen3-8b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "b1fa44906d6decad8ccee5c8296699b1db5750f1"
+  },
+  {
+    "path": "configs/qwen3-8b-peagle.json",
+    "mode": "100644",
+    "git_blob": "b3a11dd56d674733b90490676f3c6c40d4a21e0b"
+  },
+  {
+    "path": "configs/qwen3-8b-ubtree.json",
+    "mode": "100644",
+    "git_blob": "779751e1d9e38ac78b829bb7b9c79c4b92e23369"
+  },
+  {
+    "path": "configs/qwen3-coder-30B-A3B-instruct-eagle3.json",
+    "mode": "100644",
+    "git_blob": "f296c237973a83f40f4540a97bbc193e2593bb44"
+  },
+  {
+    "path": "configs/qwen3-coder-480B-A35B-instruct-eagle3.json",
+    "mode": "100644",
+    "git_blob": "2f27c80cc017e811f8846f2161a977725e669086"
+  },
+  {
+    "path": "configs/qwen3-coder-next-eagle3.json",
+    "mode": "100644",
+    "git_blob": "32d0e7f04d13273a9f3e654b88998fb0060f1143"
+  },
+  {
+    "path": "configs/qwen3-next-80b-a3b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "e94a2ea3407d784ee9fbd4b6a15b96cd7cadfec8"
+  },
+  {
+    "path": "configs/qwen3.5-35b-a3b-dflash.json",
+    "mode": "100644",
+    "git_blob": "853722ff3526de36ccacd515b40c6b645c2dff07"
+  },
+  {
+    "path": "configs/qwen3.5-35b-a3b-eagle3.json",
+    "mode": "100644",
+    "git_blob": "803962836d1145d40350b4e3c552446e5f3e81c6"
+  },
+  {
+    "path": "configs/qwen3.5-4b-dflash.json",
+    "mode": "100644",
+    "git_blob": "1acd248fe8481400533994b7f45c21b03c629bc5"
+  },
+  {
+    "path": "configs/qwen3.5-4b-dflash2.json",
+    "mode": "100644",
+    "git_blob": "55ce58c08896449342a3245803085b1c7be29e89"
+  },
+  {
+    "path": "configs/qwen3.5-4b-domino.json",
+    "mode": "100644",
+    "git_blob": "49a8870426852971355c07eebf5cbe0351819939"
+  },
+  {
+    "path": "configs/qwen3.5-4b-mtp.json",
+    "mode": "100644",
+    "git_blob": "29a3858db3e919af882c6bdfcb82a944a44c127a"
+  },
+  {
+    "path": "configs/qwen3.6-27b-dflash.json",
+    "mode": "100644",
+    "git_blob": "62997b5730909e211693733619498605e36c5729"
+  },
+  {
+    "path": "configs/qwen3.6-27b-dflash2.json",
+    "mode": "100644",
+    "git_blob": "91fa4d50b7882612a62d755ce4eab2a02f41e699"
+  },
+  {
+    "path": "configs/qwen3.6-27b-domino-full-attention.json",
+    "mode": "100644",
+    "git_blob": "fc5536b17204c985578159830de63b6d0959fbb6"
+  },
+  {
+    "path": "configs/qwen3.6-27b-dspark.json",
+    "mode": "100644",
+    "git_blob": "8ba7ced605c5b793df456896c895ed2835c55d5d"
+  },
+  {
+    "path": "configs/qwen3.8-27b-dflash2.json",
+    "mode": "100644",
+    "git_blob": "44c1b9eb000276369955a9f68b81428654328741"
+  },
+  {
+    "path": "configs/qwq-32B-eagle3.json",
+    "mode": "100644",
+    "git_blob": "8f7d7908d5433c886a1725c1ec456f032ba80202"
+  },
+  {
+    "path": "datasets/README.md",
+    "mode": "100644",
+    "git_blob": "8ddbef6d72d759dc06d8e59c15ef73c0ec29c204"
+  },
+  {
+    "path": "datasets/download_laion.sh",
+    "mode": "100755",
+    "git_blob": "a64d061ebb5de06b2e87cfc3bcd2b38508b7009e"
+  },
+  {
+    "path": "docs/README.md",
+    "mode": "100644",
+    "git_blob": "6d170fd0b573462d0a51eae6ae0b1e67da03b062"
+  },
+  {
+    "path": "docs/data/specbundle_benchmarks.json",
+    "mode": "100644",
+    "git_blob": "f923184be9f11a0be51daa926e7b94ff1821007b"
+  },
+  {
+    "path": "docs/data/specbundle_models.json",
+    "mode": "100644",
+    "git_blob": "1be6e71cec8977e16c88369b390533ff227efd68"
+  },
+  {
+    "path": "docs/recipes/deepseek-v4-flash-dspark-disaggregated.md",
+    "mode": "100644",
+    "git_blob": "e62b4e01365a52cda5b90c0ce7382701758fa1cb"
+  },
+  {
+    "path": "docs/recipes/index.md",
+    "mode": "100644",
+    "git_blob": "d688b481075714a505aff2164e1f8b0409c7874b"
+  },
+  {
+    "path": "docs/recipes/kimi-k3-dspark-disaggregated.md",
+    "mode": "100644",
+    "git_blob": "a68869c89f1622dbdc72d7f88c551b9f578e7407"
+  },
+  {
+    "path": "docs/recipes/qwen3.8-27b-dflash2-disaggregated.md",
+    "mode": "100644",
+    "git_blob": "7ed189446a1b2a19ceb0d9a411040760d75e5777"
+  },
+  {
+    "path": "docs/sections/advanced_features/customization.md",
+    "mode": "100644",
+    "git_blob": "c7b58f870d2dfb90d3c98de506ec31d06c372575"
+  },
+  {
+    "path": "docs/sections/basic_usage/AMD/amd_rocm.md",
+    "mode": "100644",
+    "git_blob": "c2139a3c0bfb6cbaacc7f80715b5e9de04dd9b2a"
+  },
+  {
+    "path": "docs/sections/basic_usage/AMD/imgs/mi300x_qwen35_4b_dflash_acc.png",
+    "mode": "100644",
+    "git_blob": "5937cae291dd78e7cdd11559f4d07f916e79044f"
+  },
+  {
+    "path": "docs/sections/basic_usage/AMD/imgs/mi300x_qwen35_4b_dflash_loss.png",
+    "mode": "100644",
+    "git_blob": "d93c01a900658b711a59c571348ed1e66f6d416d"
+  },
+  {
+    "path": "docs/sections/basic_usage/AMD/imgs/mi355x_qwen35_4b_dflash_acc.png",
+    "mode": "100644",
+    "git_blob": "cd5a2007d6a05e39e40a50ff8e5ff8ee923ec767"
+  },
+  {
+    "path": "docs/sections/basic_usage/AMD/imgs/mi355x_qwen35_4b_dflash_loss.png",
+    "mode": "100644",
+    "git_blob": "e6be59c79afb063117c85a2e4ef0bfc447db6620"
+  },
+  {
+    "path": "docs/sections/basic_usage/Ascend/ascend_npu.md",
+    "mode": "100644",
+    "git_blob": "73db8aad197847be843f8272f9ac372c6de6b169"
+  },
+  {
+    "path": "docs/sections/basic_usage/data_preparation.md",
+    "mode": "100644",
+    "git_blob": "968b5aaa4e889da44315169ed7946c7e4e6cdbbb"
+  },
+  {
+    "path": "docs/sections/basic_usage/disaggregated_training.md",
+    "mode": "100644",
+    "git_blob": "51e3e9a646bf66ba2dddfaf2f57eac9061f64026"
+  },
+  {
+    "path": "docs/sections/basic_usage/training.md",
+    "mode": "100644",
+    "git_blob": "5081a9a2615d6e0f2732b97b0879ca8dafa07ce8"
+  },
+  {
+    "path": "docs/sections/benchmarks/benchmark.md",
+    "mode": "100644",
+    "git_blob": "fe856b4ed4f7d0baf528fbc0620416cd8f7add51"
+  },
+  {
+    "path": "docs/sections/benchmarks/domino-disaggregated-performance.md",
+    "mode": "100644",
+    "git_blob": "1baa4af9c04e1a38a191a633f8105811759b3d67"
+  },
+  {
+    "path": "docs/sections/benchmarks/eagle3-disaggregated-parity.md",
+    "mode": "100644",
+    "git_blob": "64a5f104828ad62b9eac76b8eb96031a1601e563"
+  },
+  {
+    "path": "docs/sections/benchmarks/ubtree.md",
+    "mode": "100644",
+    "git_blob": "2350a987fb791244a3968d1047a077cf4d5f8af6"
+  },
+  {
+    "path": "docs/sections/concepts/DFlash2.md",
+    "mode": "100644",
+    "git_blob": "339320edab6cf7d7e0a72ef32b7ec9845fb68142"
+  },
+  {
+    "path": "docs/sections/concepts/EAGLE3.md",
+    "mode": "100644",
+    "git_blob": "55c883067256de3d4c4aa68d158a859507f6e06f"
+  },
+  {
+    "path": "docs/sections/concepts/speculative_decoding.md",
+    "mode": "100644",
+    "git_blob": "a3597a3f735520c9f9237e2c5595e5c9f768296d"
+  },
+  {
+    "path": "docs/sections/examples/llama3-eagle3-offline.md",
+    "mode": "100644",
+    "git_blob": "febd8c99e49a6d664d7ab300bfa8c5a195a784bb"
+  },
+  {
+    "path": "docs/sections/examples/llama3-eagle3-online.md",
+    "mode": "100644",
+    "git_blob": "7bc562c5666e32f9f1d637dceb5f914b826a6019"
+  },
+  {
+    "path": "docs/sections/get_started/about.md",
+    "mode": "100644",
+    "git_blob": "3b21cb0c49e251a1809feb8d0fe21aca61e6f0fb"
+  },
+  {
+    "path": "docs/sections/get_started/installation.md",
+    "mode": "100644",
+    "git_blob": "b612c3311dcb9b5b2c97e5a9d913a90c37235566"
+  },
+  {
+    "path": "docs/web/.vitepress/config.mts",
+    "mode": "100644",
+    "git_blob": "5aa1f14f73fa530a3da650c09c043e90c11678be"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/InstallSelector.vue",
+    "mode": "100644",
+    "git_blob": "57bb38c0ae2cecac4c0c2b022be8436b474b2f05"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/Landing.vue",
+    "mode": "100644",
+    "git_blob": "ea8f213c220b886299a24014b066a65a306b4877"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/ModelGallery.vue",
+    "mode": "100644",
+    "git_blob": "5c19134ab78b703dc63f4abf84e7797413d14bbc"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/RecipeIndex.vue",
+    "mode": "100644",
+    "git_blob": "e434f492ef149eddf4bc987df7f1c2f90d63ac65"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/dashboard/BenchmarkChart.vue",
+    "mode": "100644",
+    "git_blob": "7d7c766138fb83e17dae70eed182f771579b53f0"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/dashboard/BenchmarkDashboard.vue",
+    "mode": "100644",
+    "git_blob": "a1fa901f3f0aba7d2a7922114b5d66740424a31c"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/dashboard/BenchmarkTable.vue",
+    "mode": "100644",
+    "git_blob": "c33ed300a9f27ac87d1c36c7e905c0bcfaeccdf2"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/dashboard/FilterControls.vue",
+    "mode": "100644",
+    "git_blob": "6badddbe0823986733fbc41bbcdabcab7fb11b2a"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/components/dashboard/data.ts",
+    "mode": "100644",
+    "git_blob": "a15ebc508e4d55d94cd3ccb4f2558770020baf27"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/custom.css",
+    "mode": "100644",
+    "git_blob": "af99db43d737f44991d84532aee225f65cadb3c7"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/index.ts",
+    "mode": "100644",
+    "git_blob": "88afa211107c44d5003b9f0e0630311acde6c3ca"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/recipes.data.ts",
+    "mode": "100644",
+    "git_blob": "8756147868c9fd97acc5c95b9eb7c3d650a7dee9"
+  },
+  {
+    "path": "docs/web/.vitepress/theme/smooth-anchors.ts",
+    "mode": "100644",
+    "git_blob": "e580df7dd84bfc3c5b230e53b228891117ee551c"
+  },
+  {
+    "path": "docs/web/data",
+    "mode": "120000",
+    "git_blob": "4909e06efb479a01e44e67265074c726796f4959"
+  },
+  {
+    "path": "docs/web/index.md",
+    "mode": "100644",
+    "git_blob": "b55bffaac07f40b253ad3489a8b78b888a092199"
+  },
+  {
+    "path": "docs/web/package-lock.json",
+    "mode": "100644",
+    "git_blob": "f0d99fc5b5313cb31d4468458d98d1711128f635"
+  },
+  {
+    "path": "docs/web/package.json",
+    "mode": "100644",
+    "git_blob": "2d5bd4fe81293352395447d0b5f72a2b04e53826"
+  },
+  {
+    "path": "docs/web/public/logo-icon.png",
+    "mode": "100644",
+    "git_blob": "6fb1e8763b5712bfb8f38d2b471974cd6bf06d9d"
+  },
+  {
+    "path": "docs/web/public/logo-mark.png",
+    "mode": "100644",
+    "git_blob": "b91a970ef3cf5dd0dd7f0aa2d47f3356aafe1baf"
+  },
+  {
+    "path": "docs/web/public/logo.ico",
+    "mode": "100644",
+    "git_blob": "870f088794cfd4467cd8db9000d2c87382492689"
+  },
+  {
+    "path": "docs/web/public/logo.png",
+    "mode": "100644",
+    "git_blob": "9fda9b0b66e8b3fda2a2a3445225a45210626b72"
+  },
+  {
+    "path": "docs/web/public/specbundle-logo.png",
+    "mode": "100644",
+    "git_blob": "90e3399be2eb4a5d64dd4d5acf63f70cad30179e"
+  },
+  {
+    "path": "docs/web/scripts/update_specbundle.py",
+    "mode": "100755",
+    "git_blob": "888c1c73598c95c8af58222b0f74a84108c73bec"
+  },
+  {
+    "path": "docs/web/specbundle.md",
+    "mode": "100644",
+    "git_blob": "e33bf2d74b71a14a4387bbf3caa5092e79bfa75c"
+  },
+  {
+    "path": "examples/README.md",
+    "mode": "100644",
+    "git_blob": "ca23611c28541285479f192414face0f39cfc73e"
+  },
+  {
+    "path": "examples/assets/qwen2.5-0.5b-dflash-vs-main.png",
+    "mode": "100644",
+    "git_blob": "3bc1a7df49f1e658531f19c6f74620f8ecc05156"
+  },
+  {
+    "path": "examples/assets/qwen2.5-0.5b-eagle3-vs-main.png",
+    "mode": "100644",
+    "git_blob": "2658fda9e5a29aead1e931f83423191f9e92dd3b"
+  },
+  {
+    "path": "examples/assets/qwen36-27b-dflash-nemotron-6ep.png",
+    "mode": "100644",
+    "git_blob": "d5da8fb79efff86efaa88f45d8b3ed3a698d41d0"
+  },
+  {
+    "path": "examples/configs/README.md",
+    "mode": "100644",
+    "git_blob": "49a60343fc17fc029f50f16635240751961c55de"
+  },
+  {
+    "path": "examples/configs/offline/colocated/deepseek-v3-671b-eagle3-offline.yaml",
+    "mode": "100644",
+    "git_blob": "797748d6de8bcdfe04b4aafdfb24b99f64dfb010"
+  },
+  {
+    "path": "examples/configs/offline/colocated/ling-3.0-tiny-dspark-offline.yaml",
+    "mode": "100644",
+    "git_blob": "41b631448078e57addac09d3e1d3f704e6cea83d"
+  },
+  {
+    "path": "examples/configs/offline/colocated/ling-flash-2.0-eagle3-offline.yaml",
+    "mode": "100644",
+    "git_blob": "9b9fd09789f04984463a6f8ca9aa008e9e4aa509"
+  },
+  {
+    "path": "examples/configs/offline/colocated/llama3.1-8b-eagle3-offline.yaml",
+    "mode": "100644",
+    "git_blob": "f73f35cf4666f286d0e99018947351d7ce21c6ff"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen2.5-7b-eagle3-offline.yaml",
+    "mode": "100644",
+    "git_blob": "99b4ca7988661ed25fb9aa357ceeeef690f9a4fc"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen3-4b-dspark-offline.yaml",
+    "mode": "100644",
+    "git_blob": "50da59284c4fed41a750e67d2fab9b65924b76d4"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen3-8b-dflash-offline.yaml",
+    "mode": "100644",
+    "git_blob": "ce41892952986d2cae78188ae073f35fc62e07e2"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen3-8b-domino-offline.yaml",
+    "mode": "100644",
+    "git_blob": "e8fd203a4bcb27e993b9c4d642f69b561febd84d"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen3-8b-dspark-offline.yaml",
+    "mode": "100644",
+    "git_blob": "113ecf1697dadd3737a2ca4afd1bb6f1a4fdbd4a"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen3-8b-eagle3-offline.yaml",
+    "mode": "100644",
+    "git_blob": "92ca73389ab66cbda740d6b64bbbce4b150b2a7c"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen3-coder-480b-a35b-eagle3-offline.yaml",
+    "mode": "100644",
+    "git_blob": "e8b4aacb76f20c2328144dfc07740eab0dc33533"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen3.5-35b-a3b-eagle3-offline.yaml",
+    "mode": "100644",
+    "git_blob": "e8bf77ff5e94c7ffd258b66d9b08c4e40383a083"
+  },
+  {
+    "path": "examples/configs/offline/colocated/qwen3.5-4b-dflash-offline-amd.yaml",
+    "mode": "100644",
+    "git_blob": "8633c56c446ebc67b677c135d6cd3c4276354665"
+  },
+  {
+    "path": "examples/configs/offline/disaggregated/qwen2.5-7b-eagle3-offline-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "4f2e406a09f65ac030f3059d49dbea200075c855"
+  },
+  {
+    "path": "examples/configs/offline/disaggregated/qwen3-8b-eagle3-offline-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "846443729c6e2cf24c540f4759d68a86b8663220"
+  },
+  {
+    "path": "examples/configs/online/colocated/README.md",
+    "mode": "100644",
+    "git_blob": "506c54208c9a742ff439a1c2fe848bffa4e328c3"
+  },
+  {
+    "path": "examples/configs/online/colocated/qwen3-4b-dflash-proposer-instruct.yaml",
+    "mode": "100644",
+    "git_blob": "a4864f8c213e3fb7b5e3c1cb10a39c821a0226b5"
+  },
+  {
+    "path": "examples/configs/online/colocated/qwen3-4b-dflash-proposer-reasoning.yaml",
+    "mode": "100644",
+    "git_blob": "808e1a1d37b33c04753eb5c09e2759f433b857bc"
+  },
+  {
+    "path": "examples/configs/online/colocated/qwen3-4b-ubtree-instruct.yaml",
+    "mode": "100644",
+    "git_blob": "71a1ef8d0dec81789950e6eed4df5b2e35356497"
+  },
+  {
+    "path": "examples/configs/online/colocated/qwen3-4b-ubtree-reasoning.yaml",
+    "mode": "100644",
+    "git_blob": "96fae2b99ee050456ceafc60e65e9d3067208e3e"
+  },
+  {
+    "path": "examples/configs/online/colocated/qwen3-8b-dflash-proposer-instruct.yaml",
+    "mode": "100644",
+    "git_blob": "5ff6826eb72fcc76c10767b1d4cda48f59a18777"
+  },
+  {
+    "path": "examples/configs/online/colocated/qwen3-8b-ubtree-instruct.yaml",
+    "mode": "100644",
+    "git_blob": "76971eac5dcdcc0e7b4fb484b593b6c642442e1b"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/deepseek-v2-lite-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "df3c42b72b6c9bb9a4152b8dd39c520414f0c98d"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/deepseek-v3-671b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "2fd72e21ce6873b5648c0403a6e86b59fd6b74dc"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/deepseek-v4-flash-dspark-disaggregated-amd.yaml",
+    "mode": "100644",
+    "git_blob": "077cf9aa99f35ddb5bfe6c6f6fa66985b9bffc20"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/deepseek-v4-flash-dspark-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "8d67ccac0ddcb3432c7ed5ee7a06fc193abd99d6"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/gemma3-1b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "19812774fedd65d18cf430ca368e1d2a0a10ecfc"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/glm-5.2-dspark-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "7cfca7e739f288edee66a129e2dba1ba06eae80c"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/gpt-oss-120b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "2963b93a6c8535b69f15234ab83dac760ed893f7"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/gpt-oss-20b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "f6ae4fb0355fda71f02020a6ed2d9defe3286243"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/inkling-dspark-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "46e18e8ddd330d7ab6533deb320ba1eaa5f141f8"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/kimi-k3-dspark-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "5f453c1f2b91532ae441834edc2ed847230aef16"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/lfm2.5-1.2b-instruct-dflash-online.yaml",
+    "mode": "100644",
+    "git_blob": "105d8f160002d72ad1970508f5f08ad8f72a02aa"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/ling-flash-2.0-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "3bff12fc6e17a28e3787749c33cb04e74240d364"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/llama3.1-8b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "35b082b4c53b65a194a7b7b306153f97a902d2b9"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/llama3.3-70b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "a4de13c4f0499f05f6d3a668ead99666ca53c449"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/llama4-scout-17b-16e-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "22da1427e38b12eff48e07f7282150b79f63e5a3"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/longcat-flash-dflash-online.yaml",
+    "mode": "100644",
+    "git_blob": "a2660277189a8b3fd86b0420fd2c9df6e97a819f"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/longcat-flash-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "fe4420851811bde90fc57e6e23ce411aa1fa398f"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/phi4-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "f7768863ca5a3d75a5c5960d65e756607e18c4fe"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen2.5-0.5b-dflash-online.yaml",
+    "mode": "100644",
+    "git_blob": "2dc276377f8c93d4f33b947df3fe353cb0d8f090"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen2.5-0.5b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "4d133e4fb7f02d4c295b29fafe158c0f3f15138c"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-235b-a22b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "9bbad8096ef713be082494eab98d7e2ff80e674e"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-30b-a3b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "552992387d61af22d30b7e25c9ad77838fbe8e76"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-30b-a3b-eagle3.1-online.yaml",
+    "mode": "100644",
+    "git_blob": "6e31ff0151a039acb4dc38e5daf6538a382d17aa"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-32b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "e5dd1c428bed3fb65b341e7d1d89994a6dd95b87"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-4b-dflash-online.yaml",
+    "mode": "100644",
+    "git_blob": "f32c83379194d877cf3da9f3e1edf739be46006b"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-4b-dspark-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "962d9c41f0759e26eb09b31b826657003c969a58"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-4b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "76ce00e7ab30ec934149ec6d78c70a202eb96cea"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-8b-dflash-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "1f39c7ab3442a7183f714ddf3ba5dff069dc7074"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-8b-dflash-online.yaml",
+    "mode": "100644",
+    "git_blob": "7a7690e1c6f97612a6f265563a8daa1983d08484"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-8b-domino-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "bddc9313c4d5ed5e8567ebb47e57bcdd2461e2ea"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-8b-domino-online.yaml",
+    "mode": "100644",
+    "git_blob": "fd762a27fcc90d779b30a36a7885c4885604868c"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-8b-dpace-online.yaml",
+    "mode": "100644",
+    "git_blob": "47ed3714bb1f8386c69e0a2378fbbedf1182cd91"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-8b-dspark-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "ba03ddbd831788140fd0ca80daa7e78cd5ad82b3"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-8b-eagle3-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "b40be30f00c5c4f42a712f973c133bec18a23b92"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-8b-peagle-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "8457f045e185120524722799822b59f5e29817da"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-coder-30b-a3b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "5f9810466a8f9a2112ce8d77917d48077ab46474"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-coder-480b-a35b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "6ad2b9e2f81d119d1a0e4c3e72de1b468fe10dea"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-coder-next-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "13472e25c36dd3a446f696f65ce315b219bed9b8"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3-next-80b-a3b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "a9f6eb51aca6802578171b42ec8b94ec126a61a4"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.5-35b-a3b-dflash-online.yaml",
+    "mode": "100644",
+    "git_blob": "534a08e8fbf7c1ceba6d3ecbb0b53d67a5c331d6"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.5-35b-a3b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "3940c2fed9b7f9b70f14831053198b3cd90f2975"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.5-4b-dflash-online-amd.yaml",
+    "mode": "100644",
+    "git_blob": "0aa0dc45ba0e56e4744445fbaefde926f14a200b"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.5-4b-dflash-online-npu.yaml",
+    "mode": "100644",
+    "git_blob": "78b399ee25d33fc072912b96b123f5ee6d379942"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.5-4b-dflash2-online-npu.yaml",
+    "mode": "100644",
+    "git_blob": "31ada03dbabc99091709413b91429b66ec989169"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.5-4b-domino-online-npu.yaml",
+    "mode": "100644",
+    "git_blob": "1acf082109d5403bcf9ef1f170ea8c955c504685"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.6-27b-dflash-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "0913186d690c78702f76bc6a8d263fadedadc5ce"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.6-27b-dflash-online.yaml",
+    "mode": "100644",
+    "git_blob": "fb46c6cd1b1fc60965f7cc48c9a51be02c7c0cda"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.6-27b-domino-online.yaml",
+    "mode": "100644",
+    "git_blob": "6bdc70e0b8bebca54fbc9b8f4c72724e721c74d1"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.6-27b-dspark-online.yaml",
+    "mode": "100644",
+    "git_blob": "98045ec91a971d219eb99770e590124c4e3a81d7"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwen3.8-27b-dflash2-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "620d29140c73eb24247499cb013c35614b06cd94"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/external/qwq-32b-eagle3-online.yaml",
+    "mode": "100644",
+    "git_blob": "6335db852d123ec33b2ae4334bc12c1b46cfabb9"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3-8b-dflash-1server-dp7-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "45d084d14aa59afc2758564c75f08deec30eedb4"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3-8b-domino-1server-dp7-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "ba6577c7a0942635eff1d99a8f82787049c04f65"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3-8b-domino-multiserver-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "ae37aaa9d5f2b1497ca93ef0b1c3bd2a78f1d69b"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3.5-4b-dflash-disaggregated-npu.yaml",
+    "mode": "100644",
+    "git_blob": "6617a8da7182321e18555edf97b2c7b794269628"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3.5-4b-mtp-disaggregated-npu.yaml",
+    "mode": "100644",
+    "git_blob": "8b22ab4242856f607f9a2ddc0daf992d9305416c"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3.6-27b-dflash-1server-dp2-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "098a5550c673f678c9a8a1a96bb1dd2dd9e471ed"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3.6-27b-dflash-multiserver-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "2ffb1b1f3b9451ee278f363ed033c66ae1c091e3"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3.6-27b-dflash2-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "d120c26d0da00541e79ccf725a4c57f889f41040"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3.6-27b-dspark-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "962e898adf87955f05dd2d42f974c71d66ccf0cb"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3.8-27b-dflash2-4server-dp4-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "769853b0cd8e1e42ece3ec5bc1ac4b0838a713fb"
+  },
+  {
+    "path": "examples/configs/online/disaggregated/managed-local/qwen3.8-27b-dflash2-h200-5server-dp3-disaggregated.yaml",
+    "mode": "100644",
+    "git_blob": "9a7d87070c479df2ec7b3a08a92354a41a97e257"
+  },
+  {
+    "path": "examples/data_regeneration/run_qwen3_8b_sharegpt_non_reasoning.sh",
+    "mode": "100755",
+    "git_blob": "11b156d27a60a12bf8f3efb2e843738579c85dc3"
+  },
+  {
+    "path": "examples/data_regeneration/run_qwen_sharegpt_regeneration.sh",
+    "mode": "100755",
+    "git_blob": "4d1c39d31ccb514412e99929be01b7c147fedcea"
+  },
+  {
+    "path": "examples/disagg/README.md",
+    "mode": "100644",
+    "git_blob": "a780daaf6ae48b166b19f3923124455eeeec9889"
+  },
+  {
+    "path": "examples/disagg/assets/qwen36-27b-dflash-nemotron-disagg.png",
+    "mode": "100644",
+    "git_blob": "bc20b314655b69220d07d8b30743fb983ea08fad"
+  },
+  {
+    "path": "examples/disagg/run_inkling_dspark_disagg_2node.sh",
+    "mode": "100755",
+    "git_blob": "f9d44e2cf2b6bbf92b46ae8053711107c87e8c60"
+  },
+  {
+    "path": "examples/disagg/run_offline.sh",
+    "mode": "100755",
+    "git_blob": "74e8fe78c70c111ad84bb2f02971bdf13bf217c8"
+  },
+  {
+    "path": "examples/disagg/run_offline_2node.sh",
+    "mode": "100755",
+    "git_blob": "ac43aac28284521e60d7ba99b2ff87b820ce5415"
+  },
+  {
+    "path": "examples/disagg/run_online.sh",
+    "mode": "100755",
+    "git_blob": "f510da1b73b95f6a5581da691e200b690d4f0e67"
+  },
+  {
+    "path": "examples/disagg/run_qwen3.6-27b-domino.sh",
+    "mode": "100644",
+    "git_blob": "bf6f55bd138f1ef1e96b0f578a97ecfa3ff95205"
+  },
+  {
+    "path": "examples/disagg/run_qwen3.8_27b_dflash2_disagg_2node.sh",
+    "mode": "100755",
+    "git_blob": "bbe364ac39f8c914a972ecc178fa3e5dd187f36d"
+  },
+  {
+    "path": "examples/disagg/run_qwen3_8b_dflash_disagg_2node.sh",
+    "mode": "100755",
+    "git_blob": "bec20cfa15b0aaa208f952f0369b4369de0f2c80"
+  },
+  {
+    "path": "examples/disagg/sync_distributed_checkpoints.py",
+    "mode": "100755",
+    "git_blob": "88fbc0373d0683603366b0149009ac676dc362b9"
+  },
+  {
+    "path": "patches/sglang/kimi-k3-f8493a4/spec-capture.patch",
+    "mode": "100644",
+    "git_blob": "dcb3c4870d906d04395f47640db29b822cdcce4b"
+  },
+  {
+    "path": "patches/sglang/v0.5.18/spec-capture-ascend-mount.patch",
+    "mode": "100644",
+    "git_blob": "6c9cb0f4a4f7df9ee003f6988ea212d930cecc79"
+  },
+  {
+    "path": "patches/sglang/v0.5.18/spec-capture.patch",
+    "mode": "100644",
+    "git_blob": "b488f3c6d43a306f40e486a37463b3848c1997b7"
+  },
+  {
+    "path": "pyproject.toml",
+    "mode": "100644",
+    "git_blob": "56ce6887922ff622d71677d23632c5252291615b"
+  },
+  {
+    "path": "pyproject_xpu.toml",
+    "mode": "100644",
+    "git_blob": "e4ba440cffba3ea1eb83a4d7591c537a0b72c633"
+  },
+  {
+    "path": "requirements-rocm.txt",
+    "mode": "100644",
+    "git_blob": "b2143ab3e335a271aafab3255b3acece07cbe764"
+  },
+  {
+    "path": "scripts/apply_sglang_spec_capture_patch.sh",
+    "mode": "100755",
+    "git_blob": "3ee600b3c1fc978e3f1d1078804000fc3d9e7204"
+  },
+  {
+    "path": "scripts/conversation_validation.py",
+    "mode": "100644",
+    "git_blob": "bde5550c7f60c103cf9f3207bc45cee4f315acf5"
+  },
+  {
+    "path": "scripts/expand_reasoning_conversations.py",
+    "mode": "100644",
+    "git_blob": "8d3bdcea661201d8a55a0056e7651e4a75eba2e4"
+  },
+  {
+    "path": "scripts/gates/README.md",
+    "mode": "100644",
+    "git_blob": "7a1465589d4304cab663929fa9e750bb3edb57f3"
+  },
+  {
+    "path": "scripts/gates/_e2e_common.sh",
+    "mode": "100755",
+    "git_blob": "04e894dc3fbc3819b357b11882d67d4e95892373"
+  },
+  {
+    "path": "scripts/gates/normalize_dflash_export.py",
+    "mode": "100644",
+    "git_blob": "6daef86dc5e5f71b06646cbe949d75aadea25863"
+  },
+  {
+    "path": "scripts/gates/run_dflash_chat_serving_gate.py",
+    "mode": "100644",
+    "git_blob": "21566a0c623aaf0f0f95baf8f8b5b82f041f7b0f"
+  },
+  {
+    "path": "scripts/merge_mtp_to_base.py",
+    "mode": "100755",
+    "git_blob": "ca695b9c2175fec6f82a1bb8e8dcf131cb8714d3"
+  },
+  {
+    "path": "scripts/prepare_data.py",
+    "mode": "100644",
+    "git_blob": "8e8e20b8aa740172e8fef25254a7ba0937f920c8"
+  },
+  {
+    "path": "scripts/prepare_hidden_states.py",
+    "mode": "100644",
+    "git_blob": "da6a5ee8a5da5df8d712a2c900692b381e9ba742"
+  },
+  {
+    "path": "scripts/regenerate_train_data.py",
+    "mode": "100644",
+    "git_blob": "78bef20682308ba15dde0df2ccfcfdb895abbaad"
+  },
+  {
+    "path": "scripts/validate_regenerated_data.py",
+    "mode": "100755",
+    "git_blob": "ea8d065d8f113e665dc12a79fb58887a58991a2f"
+  },
+  {
+    "path": "specforge/__init__.py",
+    "mode": "100644",
+    "git_blob": "8e75d720c292e5686cb648fcd3dd5c98302e24c4"
+  },
+  {
+    "path": "specforge/algorithms/__init__.py",
+    "mode": "100644",
+    "git_blob": "ccbc8af97bec04b0084bbdfe17b2d642d29b3bc6"
+  },
+  {
+    "path": "specforge/algorithms/builtin.py",
+    "mode": "100644",
+    "git_blob": "4622fad6cfb933ad6946a46fbac9336337b90af2"
+  },
+  {
+    "path": "specforge/algorithms/common/__init__.py",
+    "mode": "100644",
+    "git_blob": "21ee0ed263be5ba3bae7b3ef5923f50ffcfe70f2"
+  },
+  {
+    "path": "specforge/algorithms/common/collation.py",
+    "mode": "100644",
+    "git_blob": "44f506225d34cbd416c23fae7d7791afddcd984d"
+  },
+  {
+    "path": "specforge/algorithms/common/defaults.py",
+    "mode": "100644",
+    "git_blob": "ec201ac178b8974ab875a866a45a630f7def4eb3"
+  },
+  {
+    "path": "specforge/algorithms/common/dflash_family_model.py",
+    "mode": "100644",
+    "git_blob": "719b12232d4c9ee36a9fea45d19bf9fe6a5a691d"
+  },
+  {
+    "path": "specforge/algorithms/common/dflash_metrics.py",
+    "mode": "100644",
+    "git_blob": "8af93e1c5abb326b6aa075e7075110fa471137b6"
+  },
+  {
+    "path": "specforge/algorithms/common/hidden_states_data.py",
+    "mode": "100644",
+    "git_blob": "82d7fd63d045e99792339420f0075801f1e8bc16"
+  },
+  {
+    "path": "specforge/algorithms/common/providers.py",
+    "mode": "100644",
+    "git_blob": "f4a524c6d335f3cf900cf3e32a951793c58759e9"
+  },
+  {
+    "path": "specforge/algorithms/contracts.py",
+    "mode": "100644",
+    "git_blob": "4d323a128806eb0ce25ce3cb8faa8d6103c90cdc"
+  },
+  {
+    "path": "specforge/algorithms/dflash/__init__.py",
+    "mode": "100644",
+    "git_blob": "216beeb93ee71e9dc1016ead0db9375d110d9ba1"
+  },
+  {
+    "path": "specforge/algorithms/dflash/providers.py",
+    "mode": "100644",
+    "git_blob": "ba7064de7bf11e529a547694f33caf1686001fa6"
+  },
+  {
+    "path": "specforge/algorithms/domino/__init__.py",
+    "mode": "100644",
+    "git_blob": "1cd87b334b4c236e4adb18443203f9fc21619f58"
+  },
+  {
+    "path": "specforge/algorithms/domino/providers.py",
+    "mode": "100644",
+    "git_blob": "16dfcca1b300d0f58fc7e35dba889ee965ec33f2"
+  },
+  {
+    "path": "specforge/algorithms/dspark/__init__.py",
+    "mode": "100644",
+    "git_blob": "875426d64aba0e8d78b80bc327f9716a10d7aaae"
+  },
+  {
+    "path": "specforge/algorithms/dspark/providers.py",
+    "mode": "100644",
+    "git_blob": "c48951cc02420a8eb8dd078b941d648bcf229252"
+  },
+  {
+    "path": "specforge/algorithms/eagle3/__init__.py",
+    "mode": "100644",
+    "git_blob": "5f4c0ce66258472f58ee272cc4b33866f7f12384"
+  },
+  {
+    "path": "specforge/algorithms/eagle3/data.py",
+    "mode": "100644",
+    "git_blob": "7521fcfeb66cacd7822341502cad7518d6610514"
+  },
+  {
+    "path": "specforge/algorithms/eagle3/model.py",
+    "mode": "100644",
+    "git_blob": "d89cf5d0c8a1248a8963d275e99bc14b39be7e59"
+  },
+  {
+    "path": "specforge/algorithms/eagle3/providers.py",
+    "mode": "100644",
+    "git_blob": "835be387cd3c506ea60c58f2a22bba0baf42a042"
+  },
+  {
+    "path": "specforge/algorithms/model_providers.py",
+    "mode": "100644",
+    "git_blob": "3e154e9486d817890cc683309e460100606902a7"
+  },
+  {
+    "path": "specforge/algorithms/mtp/__init__.py",
+    "mode": "100644",
+    "git_blob": "2b409daf005175d34ee1320bc5b8af3f50d3ed8f"
+  },
+  {
+    "path": "specforge/algorithms/mtp/providers.py",
+    "mode": "100644",
+    "git_blob": "23665bcdb99ad1efaf298192971d6fc2e962652e"
+  },
+  {
+    "path": "specforge/algorithms/peagle/__init__.py",
+    "mode": "100644",
+    "git_blob": "cff8d5b4b8be03b6c5b4c9036be8abb3908f6b6e"
+  },
+  {
+    "path": "specforge/algorithms/peagle/model.py",
+    "mode": "100644",
+    "git_blob": "31eb92e362efc50ac504dbf36af3caa710068c2a"
+  },
+  {
+    "path": "specforge/algorithms/peagle/providers.py",
+    "mode": "100644",
+    "git_blob": "c00488fbd3236d3f54cc492f6d906863e782f09d"
+  },
+  {
+    "path": "specforge/algorithms/registry.py",
+    "mode": "100644",
+    "git_blob": "48738156edafc31baafa387a0f14ed0ed74d9980"
+  },
+  {
+    "path": "specforge/algorithms/ubtree/__init__.py",
+    "mode": "100644",
+    "git_blob": "826feb94313213749ec04b072e24bdedc00ed433"
+  },
+  {
+    "path": "specforge/algorithms/ubtree/model.py",
+    "mode": "100644",
+    "git_blob": "aabe7f38ac6d2201a8c1bb192a6abf7b0b1d5167"
+  },
+  {
+    "path": "specforge/algorithms/ubtree/providers.py",
+    "mode": "100644",
+    "git_blob": "2b93fa894c03db616642e97536bab07677110381"
+  },
+  {
+    "path": "specforge/algorithms/ubtree/strategy.py",
+    "mode": "100644",
+    "git_blob": "b20d3560ed2aee4aee60bb1bd630af2f90825671"
+  },
+  {
+    "path": "specforge/application/__init__.py",
+    "mode": "100644",
+    "git_blob": "4fce78ead5424da1be94d810495824649a847ca3"
+  },
+  {
+    "path": "specforge/application/composition.py",
+    "mode": "100644",
+    "git_blob": "0eb271c1708ab77d05b6804ad8fecd66ac9178a4"
+  },
+  {
+    "path": "specforge/application/planning.py",
+    "mode": "100644",
+    "git_blob": "aee0597e632e3dc68186068f318b2069ee3466f4"
+  },
+  {
+    "path": "specforge/benchmarks/__init__.py",
+    "mode": "100644",
+    "git_blob": "821b93413ab2bbc9916469b84253e69d5a28b991"
+  },
+  {
+    "path": "specforge/benchmarks/benchmark_dflash2_conv.py",
+    "mode": "100644",
+    "git_blob": "f41d0f52eda01ae74447b46f745ccdeca39144b2"
+  },
+  {
+    "path": "specforge/benchmarks/benchmark_flex_attention.py",
+    "mode": "100644",
+    "git_blob": "2fe9bfbc53e1b4cb774a1ce7635e61b0216316c3"
+  },
+  {
+    "path": "specforge/benchmarks/benchmark_loss.py",
+    "mode": "100644",
+    "git_blob": "940787a860d98ee406bee6a29df9127bae675d92"
+  },
+  {
+    "path": "specforge/benchmarks/sglang.py",
+    "mode": "100644",
+    "git_blob": "de4725b8b747124f67d4a4498596b0c0af63e08e"
+  },
+  {
+    "path": "specforge/cli.py",
+    "mode": "100644",
+    "git_blob": "89677480ea534532bbd0aaf65d84e6bfa301b72b"
+  },
+  {
+    "path": "specforge/config/__init__.py",
+    "mode": "100644",
+    "git_blob": "70a885798c56c4ad99883001df7b92aa4e647d8d"
+  },
+  {
+    "path": "specforge/config/schema.py",
+    "mode": "100644",
+    "git_blob": "cb5bbbf506069740468b9ae4d7845c3a57984699"
+  },
+  {
+    "path": "specforge/core/__init__.py",
+    "mode": "100644",
+    "git_blob": "899a8b80359f585a7d81495bbaf8850cbefed835"
+  },
+  {
+    "path": "specforge/core/chunking.py",
+    "mode": "100644",
+    "git_blob": "6fb5d0704d3e507aced7c38b8806f6eff0ff21e1"
+  },
+  {
+    "path": "specforge/core/compact_teacher.py",
+    "mode": "100644",
+    "git_blob": "a6f0634d7ffea902e9e07c4ce5f1fce2efb35df2"
+  },
+  {
+    "path": "specforge/core/dflash_head_triton.py",
+    "mode": "100644",
+    "git_blob": "068f413e308907a4e5adb548acb4be217fb5a8f1"
+  },
+  {
+    "path": "specforge/core/domino_loss.py",
+    "mode": "100644",
+    "git_blob": "7c43bff220d766cb1103eb26d88922bac419ceab"
+  },
+  {
+    "path": "specforge/core/domino_loss_triton.py",
+    "mode": "100644",
+    "git_blob": "17a28c9e3700460c38c305d51c5a6648c4d8619a"
+  },
+  {
+    "path": "specforge/core/eagle3_adapters.py",
+    "mode": "100644",
+    "git_blob": "dfcac43ef7803f7ae9842ef4a3755aaa8aa05758"
+  },
+  {
+    "path": "specforge/core/lk_loss.py",
+    "mode": "100644",
+    "git_blob": "6446cccc0ccf2bef7c0b20d08beb130e311fb0c1"
+  },
+  {
+    "path": "specforge/core/loss.py",
+    "mode": "100644",
+    "git_blob": "977737846edce849276705b4d29f0f3e05f246f9"
+  },
+  {
+    "path": "specforge/core/mtp.py",
+    "mode": "100644",
+    "git_blob": "035f0977c53af7986d9a207ed3435e5218c33772"
+  },
+  {
+    "path": "specforge/core/ubtree.py",
+    "mode": "100644",
+    "git_blob": "43b520dc8447e61ebc102d20645970101dde8ddf"
+  },
+  {
+    "path": "specforge/data/__init__.py",
+    "mode": "100644",
+    "git_blob": "9d2b4f199df6484ab68ac60541a807d5e0f5fc05"
+  },
+  {
+    "path": "specforge/data/encoders/__init__.py",
+    "mode": "100644",
+    "git_blob": "e98b1aabc8ee17895e5392c47988d35a454ed22e"
+  },
+  {
+    "path": "specforge/data/encoders/deepseek_v4.py",
+    "mode": "100644",
+    "git_blob": "7eaf6efe59bd5e6a4fd9bd7423fa6314bc4f72f5"
+  },
+  {
+    "path": "specforge/data/loss_mask.py",
+    "mode": "100644",
+    "git_blob": "d52b30240ed4d80a025cbc063f3baea3040d9ab4"
+  },
+  {
+    "path": "specforge/data/parse.py",
+    "mode": "100644",
+    "git_blob": "5dc653afe02c6cafa926097738043bae1541812d"
+  },
+  {
+    "path": "specforge/data/preprocessing.py",
+    "mode": "100644",
+    "git_blob": "f769f1d1c9418b7ed0158f66bba0baab6622156f"
+  },
+  {
+    "path": "specforge/data/prompt_builder.py",
+    "mode": "100644",
+    "git_blob": "a3461d6c244faf26c43b0d0f3202ab3f46a375f2"
+  },
+  {
+    "path": "specforge/data/template.py",
+    "mode": "100644",
+    "git_blob": "6fdd0b6df16a4b04ecd928f3651c1bfa7dd8b25c"
+  },
+  {
+    "path": "specforge/data/utils.py",
+    "mode": "100644",
+    "git_blob": "dc6979808e74fe0a43c958b150d7b4117358af58"
+  },
+  {
+    "path": "specforge/distributed.py",
+    "mode": "100644",
+    "git_blob": "44acb80f6190cf55e918e4aa5376fd7fcf2857ae"
+  },
+  {
+    "path": "specforge/eval/__init__.py",
+    "mode": "100644",
+    "git_blob": "4cb2fe82353f8cd591dfb04d03a3ede89e06f171"
+  },
+  {
+    "path": "specforge/eval/evaluator.py",
+    "mode": "100644",
+    "git_blob": "0fc0052028ecffcacaba268274fbcbe61fb1ed11"
+  },
+  {
+    "path": "specforge/export/__init__.py",
+    "mode": "100644",
+    "git_blob": "0022ddc0a01b61b3426104661ef8f6ed9417e44c"
+  },
+  {
+    "path": "specforge/export/checkpoint_io.py",
+    "mode": "100644",
+    "git_blob": "87aad692979600b3a1464a4ab60a72f693618cfd"
+  },
+  {
+    "path": "specforge/export/mtp.py",
+    "mode": "100644",
+    "git_blob": "49a665066bb7171db94e12114830d8d59fb578a1"
+  },
+  {
+    "path": "specforge/export/to_hf.py",
+    "mode": "100644",
+    "git_blob": "928408b140ca06dae51ea836521fbc35ff169ebb"
+  },
+  {
+    "path": "specforge/export/to_sglang.py",
+    "mode": "100644",
+    "git_blob": "b08b856ec22fd3bc818b619e484261d6d7eb5a2a"
+  },
+  {
+    "path": "specforge/export/ubtree_init.py",
+    "mode": "100644",
+    "git_blob": "3eb2af203ddb1532162b1ccbcdacf9612e340d30"
+  },
+  {
+    "path": "specforge/inference/DESIGN.md",
+    "mode": "100644",
+    "git_blob": "3d8bc7b91ca80978489238ec3da45ac5b5db7ff9"
+  },
+  {
+    "path": "specforge/inference/__init__.py",
+    "mode": "100644",
+    "git_blob": "a3dd031daf8e0d21d7733e19faceee2012491395"
+  },
+  {
+    "path": "specforge/inference/adapters/__init__.py",
+    "mode": "100644",
+    "git_blob": "f62a766ebce5725c96d6574b3d8cae7854280828"
+  },
+  {
+    "path": "specforge/inference/adapters/server_capture.py",
+    "mode": "100644",
+    "git_blob": "d86ad89726cf52cf71f7015d5031c4823036c0cc"
+  },
+  {
+    "path": "specforge/inference/adapters/transformers_capture.py",
+    "mode": "100644",
+    "git_blob": "1553bca5ffb35196b00bea2ec73087e1c0cd7c45"
+  },
+  {
+    "path": "specforge/inference/batch_partition.py",
+    "mode": "100644",
+    "git_blob": "5acdce322add173ea7b0682142f73d7e5809f3c5"
+  },
+  {
+    "path": "specforge/inference/capture.py",
+    "mode": "100644",
+    "git_blob": "4e23a14233c22ceebda83afe1778427a6d4c4dd7"
+  },
+  {
+    "path": "specforge/inference/media.py",
+    "mode": "100644",
+    "git_blob": "1d2b289dcab20441e0d2e76e860af2d4d9179be0"
+  },
+  {
+    "path": "specforge/inference/rollout_worker.py",
+    "mode": "100644",
+    "git_blob": "eebf2a8035ca7319f4e58ba60ba171c79ec8ee16"
+  },
+  {
+    "path": "specforge/inference/sglang_patch_inventory.md",
+    "mode": "100644",
+    "git_blob": "14796d1e1355a9f25c25ab79e66b9e1a66feded9"
+  },
+  {
+    "path": "specforge/inference/ubtree/__init__.py",
+    "mode": "100644",
+    "git_blob": "d006ac20284a8e7d77c3051108a0dfb37b7fb848"
+  },
+  {
+    "path": "specforge/inference/ubtree/fused.py",
+    "mode": "100644",
+    "git_blob": "5a683efb94bb3931628593ea06ae2daf488073d8"
+  },
+  {
+    "path": "specforge/inference/ubtree/generate.py",
+    "mode": "100644",
+    "git_blob": "16665d808f4bfb55e2b583c03e0b68c02a230ea5"
+  },
+  {
+    "path": "specforge/inference/ubtree/tree.py",
+    "mode": "100644",
+    "git_blob": "753302bcdfb0323a4e5791b79ece845f8d11ba36"
+  },
+  {
+    "path": "specforge/launch.py",
+    "mode": "100644",
+    "git_blob": "030e5388ff2d7ab2ada2302d7d7806b4f1e8ed22"
+  },
+  {
+    "path": "specforge/launch_plan.py",
+    "mode": "100644",
+    "git_blob": "febf4b8f2e0e482d21bd884d122650136be3aacc"
+  },
+  {
+    "path": "specforge/layers/__init__.py",
+    "mode": "100644",
+    "git_blob": "b71718d39de7248cd0c33732c920f129ddd40001"
+  },
+  {
+    "path": "specforge/layers/embedding.py",
+    "mode": "100644",
+    "git_blob": "336d5776c5d1585a0a8ec0f3a24d2458d77703aa"
+  },
+  {
+    "path": "specforge/layers/linear.py",
+    "mode": "100644",
+    "git_blob": "f8c512d2139d32b233efa5795a234a1426d0e5e4"
+  },
+  {
+    "path": "specforge/layers/lm_head.py",
+    "mode": "100644",
+    "git_blob": "f1d50b089da761b2b85396fbf8b40aa1a5d65133"
+  },
+  {
+    "path": "specforge/layers/ring/__init__.py",
+    "mode": "100644",
+    "git_blob": "fa0a04a8f5eae08db74b9697dd8d1e2ae946edc9"
+  },
+  {
+    "path": "specforge/layers/ring/ring_flash_attn.py",
+    "mode": "100644",
+    "git_blob": "3c89b7e4a33431b83d4abe7bb64fd7b52a396523"
+  },
+  {
+    "path": "specforge/layers/ring/utils.py",
+    "mode": "100644",
+    "git_blob": "14d6a7817dc9358d64e4b93465e1b1f33d870923"
+  },
+  {
+    "path": "specforge/lr_scheduler.py",
+    "mode": "100644",
+    "git_blob": "c375842bd0953054857c0ebdc0799a8b057d98b1"
+  },
+  {
+    "path": "specforge/modeling/__init__.py",
+    "mode": "100644",
+    "git_blob": "26e17d848ee2bad889b5026942eee653997e0642"
+  },
+  {
+    "path": "specforge/modeling/_mask_utils.py",
+    "mode": "100644",
+    "git_blob": "b7a78fe974c82499bfbb010ada8dbf22dbe6fbc9"
+  },
+  {
+    "path": "specforge/modeling/auto.py",
+    "mode": "100644",
+    "git_blob": "de19dc5c752feee815373b3c6a048a28d3cbca58"
+  },
+  {
+    "path": "specforge/modeling/draft/__init__.py",
+    "mode": "100644",
+    "git_blob": "369a4d0ccc06bb92b0110f173428dda6a0eea635"
+  },
+  {
+    "path": "specforge/modeling/draft/base.py",
+    "mode": "100644",
+    "git_blob": "1558f211246a3d979ff48c29783eb5491814699e"
+  },
+  {
+    "path": "specforge/modeling/draft/dflash.py",
+    "mode": "100644",
+    "git_blob": "ea50ec122bfe74bf599bc8a7b317657f396dd5aa"
+  },
+  {
+    "path": "specforge/modeling/draft/dflash2.py",
+    "mode": "100644",
+    "git_blob": "01f5f2a46c74bc269d45f1dbc1a12dcfb42475d7"
+  },
+  {
+    "path": "specforge/modeling/draft/dflash2_conv_triton.py",
+    "mode": "100644",
+    "git_blob": "13f02b4f7e6ca1344c98dfdb7c607f80b60e989b"
+  },
+  {
+    "path": "specforge/modeling/draft/dflash_kernels.py",
+    "mode": "100644",
+    "git_blob": "79c3419b6676ed97a804312b18ca1aaa4117b98b"
+  },
+  {
+    "path": "specforge/modeling/draft/domino.py",
+    "mode": "100644",
+    "git_blob": "8c152e9694e16b4ad69492c9ebe42cdd32e01cdd"
+  },
+  {
+    "path": "specforge/modeling/draft/dspark.py",
+    "mode": "100644",
+    "git_blob": "aebdb43bb3d9b12f642b6c747144570943a63759"
+  },
+  {
+    "path": "specforge/modeling/draft/flex_attention.py",
+    "mode": "100644",
+    "git_blob": "50ca5f54dc658106c22d7a8a95553bf346b33525"
+  },
+  {
+    "path": "specforge/modeling/draft/flex_attention_backend.py",
+    "mode": "100644",
+    "git_blob": "80c127425442bcce33d609b99afdd3a7e322fa30"
+  },
+  {
+    "path": "specforge/modeling/draft/llama3_eagle.py",
+    "mode": "100644",
+    "git_blob": "67276ec5c1bb00558191215e66dbc6689c81625f"
+  },
+  {
+    "path": "specforge/modeling/draft/mtp/__init__.py",
+    "mode": "100644",
+    "git_blob": "77ee2881c281fe2edd045674144214c64f4ac844"
+  },
+  {
+    "path": "specforge/modeling/draft/mtp/base.py",
+    "mode": "100644",
+    "git_blob": "3eb3d7db061a673cb0f927496a870be59c88535d"
+  },
+  {
+    "path": "specforge/modeling/draft/mtp/qwen3_5.py",
+    "mode": "100644",
+    "git_blob": "6f21b9c06c6414b1f6a4c5124840677f9934bc26"
+  },
+  {
+    "path": "specforge/modeling/draft/peagle.py",
+    "mode": "100644",
+    "git_blob": "af936bdadeb248ace021e3b8fdcb122ca328b5a9"
+  },
+  {
+    "path": "specforge/modeling/draft/registry.py",
+    "mode": "100644",
+    "git_blob": "ba0f88a021202c53762c7f85f9b5ab79537ccde4"
+  },
+  {
+    "path": "specforge/modeling/draft/ubtree.py",
+    "mode": "100644",
+    "git_blob": "30a7d889b441e4ffd5a8216ac557d3d32af30ef9"
+  },
+  {
+    "path": "specforge/modeling/draft/ubtree_components.py",
+    "mode": "100644",
+    "git_blob": "bc62238fb9f7d7ed0374fb159c864f3a77aea395"
+  },
+  {
+    "path": "specforge/modeling/target/__init__.py",
+    "mode": "100644",
+    "git_blob": "35a866b5a24b30c02fe0d5dec3fe4a1a6e9eceeb"
+  },
+  {
+    "path": "specforge/modeling/target/checkpoint.py",
+    "mode": "100644",
+    "git_blob": "e27dfec6b1f99c74be10a3fe15dbde101f021987"
+  },
+  {
+    "path": "specforge/modeling/target/target_head.py",
+    "mode": "100644",
+    "git_blob": "69d457dc11d974ff793668d595f2a9efc105eac2"
+  },
+  {
+    "path": "specforge/modeling/target/target_utils.py",
+    "mode": "100644",
+    "git_blob": "c7c597f5855ebcc59185e06b03f7808017631390"
+  },
+  {
+    "path": "specforge/offline_capture/__init__.py",
+    "mode": "100644",
+    "git_blob": "fb7093946caeab1b4e269bf38c6f09db032a968b"
+  },
+  {
+    "path": "specforge/offline_capture/sglang.py",
+    "mode": "100644",
+    "git_blob": "d76a71652fd829b03f04154ab5a9fa76c216f468"
+  },
+  {
+    "path": "specforge/offline_capture/sglang_backend/__init__.py",
+    "mode": "100644",
+    "git_blob": "0088b62ec20cd20ad941cf70ee3e0ebc0906cc86"
+  },
+  {
+    "path": "specforge/offline_capture/sglang_backend/capture.py",
+    "mode": "100644",
+    "git_blob": "f7448326fe3f10bcd8849f6c3b7d87048db2e6e2"
+  },
+  {
+    "path": "specforge/offline_capture/sglang_backend/model_runner.py",
+    "mode": "100644",
+    "git_blob": "a3a88de7065ca6616ee80b4b052cb08cdcf61e85"
+  },
+  {
+    "path": "specforge/offline_capture/sglang_backend/patch.py",
+    "mode": "100644",
+    "git_blob": "77d85b1ff99bf9219cd70162618184e5599bfb77"
+  },
+  {
+    "path": "specforge/offline_capture/sglang_backend/utils.py",
+    "mode": "100644",
+    "git_blob": "8b2a73ac176f55f3437e63c1d325ad23441e1566"
+  },
+  {
+    "path": "specforge/optimizer.py",
+    "mode": "100644",
+    "git_blob": "9d71e444fad1fa19f7feea6c5043e8f6fe410b8f"
+  },
+  {
+    "path": "specforge/runtime/ARCHITECTURE.md",
+    "mode": "100644",
+    "git_blob": "25a3d238a9725a3fa9f4f5dc6f05ec496cf84aa6"
+  },
+  {
+    "path": "specforge/runtime/CONTRACTS.md",
+    "mode": "100644",
+    "git_blob": "549522f67ca033f890ebbbbd3ed03fddc7ccd210"
+  },
+  {
+    "path": "specforge/runtime/README.md",
+    "mode": "100644",
+    "git_blob": "0149b07a000502ce15d86f3fb1ea5cf2068f130e"
+  },
+  {
+    "path": "specforge/runtime/__init__.py",
+    "mode": "100644",
+    "git_blob": "8b074bb09a37cd03b82bdab3f13ff686aed9cfc3"
+  },
+  {
+    "path": "specforge/runtime/contracts.py",
+    "mode": "100644",
+    "git_blob": "5585dab37c9c2a3eec510aff1941458b8681212b"
+  },
+  {
+    "path": "specforge/runtime/control_plane/DESIGN.md",
+    "mode": "100644",
+    "git_blob": "30dec273ca3ff490db62dafcadca07bd137aa5f8"
+  },
+  {
+    "path": "specforge/runtime/control_plane/__init__.py",
+    "mode": "100644",
+    "git_blob": "95b96c6a01f9cd8c096af0bd7fe0d75b022b032f"
+  },
+  {
+    "path": "specforge/runtime/control_plane/controller.py",
+    "mode": "100644",
+    "git_blob": "53a577f50c8b412b1b11f3131dd45f1b0d9c55d2"
+  },
+  {
+    "path": "specforge/runtime/control_plane/dp_ack.py",
+    "mode": "100644",
+    "git_blob": "58d35385ac0dc4d6cfa4655acaddae0cf9fd0de8"
+  },
+  {
+    "path": "specforge/runtime/control_plane/flow_control.py",
+    "mode": "100644",
+    "git_blob": "50a2979eef0c27840de26d2210708dc49f961f99"
+  },
+  {
+    "path": "specforge/runtime/control_plane/metadata_store.py",
+    "mode": "100644",
+    "git_blob": "1e809f5912477d06931947b4ff45615c6bd0d34b"
+  },
+  {
+    "path": "specforge/runtime/data_plane/DESIGN.md",
+    "mode": "100644",
+    "git_blob": "3f91e504ab071a78d146fcb17d95b27583d516f2"
+  },
+  {
+    "path": "specforge/runtime/data_plane/__init__.py",
+    "mode": "100644",
+    "git_blob": "90eaf9b5ffc3727461b791977ee5f00ff6b747b8"
+  },
+  {
+    "path": "specforge/runtime/data_plane/disagg_ingest.py",
+    "mode": "100644",
+    "git_blob": "1a37de6e8fd4234079e9fa4dacfc11b2a91a8fb4"
+  },
+  {
+    "path": "specforge/runtime/data_plane/disaggregated.py",
+    "mode": "100644",
+    "git_blob": "39e642d11ae13c920dd5b1c885901133b9bc6df8"
+  },
+  {
+    "path": "specforge/runtime/data_plane/feature_dataloader.py",
+    "mode": "100644",
+    "git_blob": "a01186e9603730be1dc32cc9538eb2ff0b795721"
+  },
+  {
+    "path": "specforge/runtime/data_plane/feature_store.py",
+    "mode": "100644",
+    "git_blob": "372cc969db100cd851ee15b6f7418bc002b5e9ef"
+  },
+  {
+    "path": "specforge/runtime/data_plane/http_inbox.py",
+    "mode": "100644",
+    "git_blob": "2a70036449fc2c52a08cae058a8a11d5ce008852"
+  },
+  {
+    "path": "specforge/runtime/data_plane/mooncake_store.py",
+    "mode": "100644",
+    "git_blob": "88fc77f576f7223fea4ab876ff377425342e2681"
+  },
+  {
+    "path": "specforge/runtime/data_plane/offline_reader.py",
+    "mode": "100644",
+    "git_blob": "cb91104359a4d256f90d441b5e82d8033c246ba1"
+  },
+  {
+    "path": "specforge/runtime/data_plane/ref_distributor.py",
+    "mode": "100644",
+    "git_blob": "770716eeabb6de1dbb89083145dbf7ec8bf44216"
+  },
+  {
+    "path": "specforge/runtime/data_plane/ref_serialization.py",
+    "mode": "100644",
+    "git_blob": "9082d1b2a58260b13f03e618a1ce6cce93a84c03"
+  },
+  {
+    "path": "specforge/runtime/data_plane/sample_ref_queue.py",
+    "mode": "100644",
+    "git_blob": "9ba77fffe137c3b26fcc840c146668be8715b10b"
+  },
+  {
+    "path": "specforge/runtime/data_plane/streaming_ref_channel.py",
+    "mode": "100644",
+    "git_blob": "09848f929b7a16a83fef40e03e1b92975c7bc26b"
+  },
+  {
+    "path": "specforge/torch_compat.py",
+    "mode": "100644",
+    "git_blob": "2bf86885370695dacce7fd853a61f56a45906a8b"
+  },
+  {
+    "path": "specforge/tracker.py",
+    "mode": "100644",
+    "git_blob": "1189ed6cf2790ca1df96aa0da0802a32fba4d132"
+  },
+  {
+    "path": "specforge/training/DESIGN.md",
+    "mode": "100644",
+    "git_blob": "4a41b9433313d8b25fea6bc85c063936b437f925"
+  },
+  {
+    "path": "specforge/training/__init__.py",
+    "mode": "100644",
+    "git_blob": "bf67a0c54559ca91a606044d4aabc60da804cd72"
+  },
+  {
+    "path": "specforge/training/assembly.py",
+    "mode": "100644",
+    "git_blob": "a2027090281a6abf3dfc957ecb2dc06316fe1890"
+  },
+  {
+    "path": "specforge/training/backend.py",
+    "mode": "100644",
+    "git_blob": "f4d673bb4d539ec0383cb52994ddbb7e9b95c1b6"
+  },
+  {
+    "path": "specforge/training/capture_contract.py",
+    "mode": "100644",
+    "git_blob": "feca7d43e6c928f00aa6fd24e11afffde4912586"
+  },
+  {
+    "path": "specforge/training/checkpoint.py",
+    "mode": "100644",
+    "git_blob": "88e8396c604f44b29779402199f481fb89f71238"
+  },
+  {
+    "path": "specforge/training/colocated.py",
+    "mode": "100644",
+    "git_blob": "c80437cf0e8db50ab8b3019d9e42a5fb7834ba00"
+  },
+  {
+    "path": "specforge/training/controller.py",
+    "mode": "100644",
+    "git_blob": "d711bb9f92e5e51ee5d434c827484b70841b40d7"
+  },
+  {
+    "path": "specforge/training/disaggregated.py",
+    "mode": "100644",
+    "git_blob": "b30eb274c38b705bee0f828cd633854097b4f72a"
+  },
+  {
+    "path": "specforge/training/model_loading.py",
+    "mode": "100644",
+    "git_blob": "a4f8d8616bf6205e4b182ee2c10c6ea4b7413fcd"
+  },
+  {
+    "path": "specforge/training/model_utils.py",
+    "mode": "100644",
+    "git_blob": "52ac8e5afa03681e6ae0a26790f69e74c627ee2d"
+  },
+  {
+    "path": "specforge/training/profiling.py",
+    "mode": "100644",
+    "git_blob": "e404dadfe75236a66d9ed8ee0eae25eb590e4741"
+  },
+  {
+    "path": "specforge/training/provenance.py",
+    "mode": "100644",
+    "git_blob": "a60b82e3d67221ba06731b506942be84f7a31b35"
+  },
+  {
+    "path": "specforge/training/schedule.py",
+    "mode": "100644",
+    "git_blob": "9963da70099c942557a5fade096f23dcc45016c4"
+  },
+  {
+    "path": "specforge/training/strategies/__init__.py",
+    "mode": "100644",
+    "git_blob": "ddc85c967e30a5989a3deaa79273875b1f34bde4"
+  },
+  {
+    "path": "specforge/training/strategies/base.py",
+    "mode": "100644",
+    "git_blob": "f592ccdc041cebda313fe51ba82366d439312355"
+  },
+  {
+    "path": "specforge/training/tracking.py",
+    "mode": "100644",
+    "git_blob": "d1182541622bd19565487a6617f0d152990738d2"
+  },
+  {
+    "path": "specforge/training/trainer.py",
+    "mode": "100644",
+    "git_blob": "846bd3a7ea08189b5fde66dda7855ca60f72cd63"
+  },
+  {
+    "path": "specforge/training/vocab_mapping.py",
+    "mode": "100644",
+    "git_blob": "63dac6063065f916ba749cebf7875176bc5f47fb"
+  },
+  {
+    "path": "specforge/utils.py",
+    "mode": "100644",
+    "git_blob": "4158aa78f37ba458152106b43c1cf52ffa11dbfc"
+  },
+  {
+    "path": "tests/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/ci/gpu_lock_exec.py",
+    "mode": "100644",
+    "git_blob": "6ca44c6b66c73ad26be2eac0505626857aec64a4"
+  },
+  {
+    "path": "tests/test_algorithms/__init__.py",
+    "mode": "100644",
+    "git_blob": "43656c2b1d76011b7a0c1db85b77e35d6e9546bb"
+  },
+  {
+    "path": "tests/test_algorithms/test_builtin_parity.py",
+    "mode": "100644",
+    "git_blob": "c9ba903101c8a0879fe76fe743e204e9f17d3b18"
+  },
+  {
+    "path": "tests/test_algorithms/test_builtin_providers.py",
+    "mode": "100644",
+    "git_blob": "a081885867ab2e0bd76516534e46116c2521e8ae"
+  },
+  {
+    "path": "tests/test_algorithms/test_collation.py",
+    "mode": "100644",
+    "git_blob": "86569d4680c5b2c58bd9a15ca641a1c5b286111e"
+  },
+  {
+    "path": "tests/test_algorithms/test_contracts.py",
+    "mode": "100644",
+    "git_blob": "1d000a9c901c4e41550064029a53283d393e5c6a"
+  },
+  {
+    "path": "tests/test_algorithms/test_eagle3_position_ids.py",
+    "mode": "100644",
+    "git_blob": "581a1e0f30a076972bbd8515020fb99ca41914cc"
+  },
+  {
+    "path": "tests/test_algorithms/test_offline_capture_layout.py",
+    "mode": "100644",
+    "git_blob": "a7407f6ae32b2d59a3d0e1322ee881e4fe0f5e34"
+  },
+  {
+    "path": "tests/test_algorithms/test_registry.py",
+    "mode": "100644",
+    "git_blob": "d842182662c5a302d6fedc8ef63a4ee3c6291d7b"
+  },
+  {
+    "path": "tests/test_algorithms/test_ubtree.py",
+    "mode": "100644",
+    "git_blob": "98ec68434bc152ffb42557a996591e32330cd4eb"
+  },
+  {
+    "path": "tests/test_application/__init__.py",
+    "mode": "100644",
+    "git_blob": "5b8d23612f11149f6ed8d253b3ce8d30ff654911"
+  },
+  {
+    "path": "tests/test_application/test_composition.py",
+    "mode": "100644",
+    "git_blob": "1d967a1a0ba191dfa41d5ce1dac5be990ab4d6ba"
+  },
+  {
+    "path": "tests/test_benchmarks/__init__.py",
+    "mode": "100644",
+    "git_blob": "090aacf94d403ab4046fc085f60fa050d3b4f192"
+  },
+  {
+    "path": "tests/test_benchmarks/test_humaneval.py",
+    "mode": "100644",
+    "git_blob": "b09edb79218dbcc9d8ee9e92736655ed13f88524"
+  },
+  {
+    "path": "tests/test_benchmarks/test_sglang_benchmark.py",
+    "mode": "100644",
+    "git_blob": "618bbe8f407d1da2abf9fbdded73dcc35ad90658"
+  },
+  {
+    "path": "tests/test_benchmarks/test_ubtree.py",
+    "mode": "100644",
+    "git_blob": "75bfae038b218be421ad6a44bef4ac0f4ac0a364"
+  },
+  {
+    "path": "tests/test_config/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_config/test_example_draft_config_wiring.py",
+    "mode": "100644",
+    "git_blob": "e8fd059af9906428f745f3bbc386857f2cbec5b6"
+  },
+  {
+    "path": "tests/test_config/test_launch_topology.py",
+    "mode": "100644",
+    "git_blob": "3c431c21d70c8430694d4f6f8ef83ddd7670ec0d"
+  },
+  {
+    "path": "tests/test_config/test_model_loading_schema.py",
+    "mode": "100644",
+    "git_blob": "d160def9c66f3445ad11a1a99b52adbdde58e31d"
+  },
+  {
+    "path": "tests/test_config/test_recipe_readme.py",
+    "mode": "100644",
+    "git_blob": "97e1eac6c6725bb8ca51d1b1edc6806ff1ea202f"
+  },
+  {
+    "path": "tests/test_config/test_schema.py",
+    "mode": "100644",
+    "git_blob": "55b7ee280f3a4f9573d15670934a37b87a2d9601"
+  },
+  {
+    "path": "tests/test_config/test_server_only_online.py",
+    "mode": "100644",
+    "git_blob": "3e03cadae84943a713edc2f36466492e8553b5a0"
+  },
+  {
+    "path": "tests/test_config/test_unified_feature_reachability.py",
+    "mode": "100644",
+    "git_blob": "4f6a7a2ba6fda959fe8dacd39b49c157e817103a"
+  },
+  {
+    "path": "tests/test_data/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_data/data/tool_use_conversation.jsonl",
+    "mode": "100644",
+    "git_blob": "98145132ca1d9d2e0bae1aa375d7f46c0873fb28"
+  },
+  {
+    "path": "tests/test_data/test_build_eagle3_dataset.py",
+    "mode": "100644",
+    "git_blob": "023d896ac3a85257c76f18c3653113347e3de9aa"
+  },
+  {
+    "path": "tests/test_data/test_deepseek_v4_template.py",
+    "mode": "100644",
+    "git_blob": "bd9287ea93bbf5ed2d3ce9115a7cd4051e194727"
+  },
+  {
+    "path": "tests/test_data/test_kimi_k3_template.py",
+    "mode": "100644",
+    "git_blob": "de247e2dbe06059050e0b0434ba982549d26a812"
+  },
+  {
+    "path": "tests/test_data/test_ling3_template.py",
+    "mode": "100644",
+    "git_blob": "28d59cb7c17d8d43f075828a4451cafa8476dbe5"
+  },
+  {
+    "path": "tests/test_data/test_parser_normalization.py",
+    "mode": "100644",
+    "git_blob": "090398f2cb01cf8c317bdacc7b2f2d4400ac5d71"
+  },
+  {
+    "path": "tests/test_data/test_parsers.py",
+    "mode": "100644",
+    "git_blob": "bb1871f215b79704a854e7533521c0dc62e824c7"
+  },
+  {
+    "path": "tests/test_data/test_peagle_data_preprocessing.py",
+    "mode": "100644",
+    "git_blob": "3d1b2c1aeccb0e55f419de3af2b02754b830dbe9"
+  },
+  {
+    "path": "tests/test_data/test_position_ids_collator.py",
+    "mode": "100644",
+    "git_blob": "837cd4d7974b31edd89d258a80800d90be00fd00"
+  },
+  {
+    "path": "tests/test_data/test_preprocessing.py",
+    "mode": "100644",
+    "git_blob": "5301aaf9bd147b63f00b76148ac0009865f7f916"
+  },
+  {
+    "path": "tests/test_data/test_prompt_builder.py",
+    "mode": "100644",
+    "git_blob": "16a2274d3f00bb83a00066e41254dc222e65de1b"
+  },
+  {
+    "path": "tests/test_data/test_references/deepseek-v32_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "3aadda5a94d02c25626d394173a7d587400c57b7"
+  },
+  {
+    "path": "tests/test_data/test_references/deepseek-v3_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "1d759a83637eba8dab677fbe4773ed2277519076"
+  },
+  {
+    "path": "tests/test_data/test_references/gpt-oss_gpt-oss_ref.json",
+    "mode": "100644",
+    "git_blob": "88344bf001ebb7891ab9b437d4683fd913cadfbf"
+  },
+  {
+    "path": "tests/test_data/test_references/kimi-k2-instruct_reasoning-multi-turn_ref.json",
+    "mode": "100644",
+    "git_blob": "92a585cd022a8f74c4dc66206a4503669cb2b6ed"
+  },
+  {
+    "path": "tests/test_data/test_references/kimi-k2-instruct_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "932853d41e351337e961aff93256580cc95ae0a9"
+  },
+  {
+    "path": "tests/test_data/test_references/kimi-k2-thinking_reasoning-multi-turn_ref.json",
+    "mode": "100644",
+    "git_blob": "ce4c14d0db23c7afdad8f204df020fcb18468837"
+  },
+  {
+    "path": "tests/test_data/test_references/kimi-k2-thinking_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "1eee6f24d989cf24fd7e0f70fff8e165a7f40057"
+  },
+  {
+    "path": "tests/test_data/test_references/ling-3.0-thinking_reasoning-multi-turn_ref.json",
+    "mode": "100644",
+    "git_blob": "f036d8d0c9c35de56bef8902e6f03909b6aedfa8"
+  },
+  {
+    "path": "tests/test_data/test_references/ling-3.0_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "b3e6515b1a6cd1f20495fe3b5d8d889b27037d6e"
+  },
+  {
+    "path": "tests/test_data/test_references/ling-flash-2.0_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "b0b4a4e1988ec0666795f1cc113436bb97fb019e"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-instruct_multi-turn-tool-calls-with-reasoning_ref.json",
+    "mode": "100644",
+    "git_blob": "eaa725a62e39d15e2be14970df51306f659e894a"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-instruct_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "a552989f8f03b9fc47ae8c295b5f72cbe360aa55"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-instruct_tool-use-multi-turn_ref.json",
+    "mode": "100644",
+    "git_blob": "9062a28cbf3168e68aa1441224822e347113062f"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-instruct_tool-use_ref.json",
+    "mode": "100644",
+    "git_blob": "00e88bbe6df080543c50b50a938abf8b9d09431c"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-next-thinking_multi-turn-tool-calls-with-reasoning_ref.json",
+    "mode": "100644",
+    "git_blob": "d248b3b55876703ce571d14dfb945be1a4a55be9"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-next-thinking_reasoning-multi-turn_ref.json",
+    "mode": "100644",
+    "git_blob": "70fa3638a627ec1e08edbec909d2f978ae63cea0"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-next-thinking_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "ea370fee0e9a3c5bfe3d626180e89f36ba3c670c"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-thinking_reasoning-multi-turn_ref.json",
+    "mode": "100644",
+    "git_blob": "fa102af9caef2b2d18f0fd05b71e0d7779bda0c3"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3-thinking_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "687615d1c654bb76253e658f0b100a43d5717874"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3.5_multi-turn-tool-calls-with-reasoning_ref.json",
+    "mode": "100644",
+    "git_blob": "0c81895c78545063c3c8827ebac8f496f614ce6c"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3.5_multi-turn-tool-calls_ref.json",
+    "mode": "100644",
+    "git_blob": "82894f53837a49b9806da23510e3b0370d49ae38"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen3.5_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "5702f0ffb9f42b6d01efe8a08d5f8a6c0fd248ca"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "61885ced3006f2cdc6334656511caf373361bb0a"
+  },
+  {
+    "path": "tests/test_data/test_references/qwen_tool-use_ref.json",
+    "mode": "100644",
+    "git_blob": "b9b96e47476f270d9bbcfc42f93b40b5ec46aebe"
+  },
+  {
+    "path": "tests/test_data/test_references/repo-wiki_standard_ref.json",
+    "mode": "100644",
+    "git_blob": "a12f427fe74fbd1f9afb08e3b9bcbc7c7feeed85"
+  },
+  {
+    "path": "tests/test_data/test_template_registry.py",
+    "mode": "100644",
+    "git_blob": "27a68f8c66c47fd95d867993aa49a30707be9937"
+  },
+  {
+    "path": "tests/test_layers/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_layers/test_decoder.py",
+    "mode": "100644",
+    "git_blob": "579289d2c31005e3bd595f4286007ac7fac746d5"
+  },
+  {
+    "path": "tests/test_layers/test_embedding.py",
+    "mode": "100644",
+    "git_blob": "fc16cbcbbc95cda35d68be50797e12c5b3a4c9de"
+  },
+  {
+    "path": "tests/test_layers/test_linear.py",
+    "mode": "100644",
+    "git_blob": "324396ee19d8306dd706746ed8a1c87ea3128a14"
+  },
+  {
+    "path": "tests/test_layers/test_lm_head.py",
+    "mode": "100644",
+    "git_blob": "948ae5fdcc74108575c64a1a4393a330429dbb77"
+  },
+  {
+    "path": "tests/test_modeling/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_modeling/test_auto_model.py",
+    "mode": "100644",
+    "git_blob": "a9c59fabc1681b8a880abefbfbd752711d9ced88"
+  },
+  {
+    "path": "tests/test_modeling/test_dflash2.py",
+    "mode": "100644",
+    "git_blob": "e82860d767d9e6642631b2bd72e9f5f0c1b2a77a"
+  },
+  {
+    "path": "tests/test_modeling/test_dflash2_fused_conv.py",
+    "mode": "100644",
+    "git_blob": "e0b3d1b5e0c591cfccac79f22b046308289187ce"
+  },
+  {
+    "path": "tests/test_modeling/test_dflash_eager_attention.py",
+    "mode": "100644",
+    "git_blob": "ee1e8d60d30093c52d03501d9aac60840d7085c9"
+  },
+  {
+    "path": "tests/test_modeling/test_dflash_mla.py",
+    "mode": "100644",
+    "git_blob": "0468e115aa7faa16586b382e1c4e6fa0c1557d9d"
+  },
+  {
+    "path": "tests/test_modeling/test_dflash_sliding.py",
+    "mode": "100644",
+    "git_blob": "89698b85586b879f56c782eb62094be1ce8e0e45"
+  },
+  {
+    "path": "tests/test_modeling/test_domino_model.py",
+    "mode": "100644",
+    "git_blob": "05c9301118b4ab3c963c182cdc323d201aa683d2"
+  },
+  {
+    "path": "tests/test_modeling/test_draft/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_modeling/test_draft/test_llama3.py",
+    "mode": "100644",
+    "git_blob": "e50743019dda6b0da1a26631150a3f2d1d2bd1c1"
+  },
+  {
+    "path": "tests/test_modeling/test_draft/test_llama3_eagle_forward.py",
+    "mode": "100644",
+    "git_blob": "3d40f9b2cdc5cd7d9bbd7297953c44aa71422fbf"
+  },
+  {
+    "path": "tests/test_modeling/test_draft_registry.py",
+    "mode": "100644",
+    "git_blob": "57492af0bfcd9e7600e13a54d40e6c5bf8f208d6"
+  },
+  {
+    "path": "tests/test_modeling/test_flex_attention_backend.py",
+    "mode": "100644",
+    "git_blob": "e2cdff95be8db42d43b7423b25eb217d4539843f"
+  },
+  {
+    "path": "tests/test_modeling/test_target/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_modeling/test_target/test_target_head.py",
+    "mode": "100644",
+    "git_blob": "283ba36516c6e3649866ef72cadec356b983c6a3"
+  },
+  {
+    "path": "tests/test_modeling/test_target/test_target_utils_loading.py",
+    "mode": "100644",
+    "git_blob": "61dd1717cd067a20b7fd395ba25c98f8099dc1f1"
+  },
+  {
+    "path": "tests/test_modeling/test_ubtree.py",
+    "mode": "100644",
+    "git_blob": "2808473d5b9f93a6dab0be4dd3c12dd602ddb528"
+  },
+  {
+    "path": "tests/test_offline_capture/__init__.py",
+    "mode": "100644",
+    "git_blob": "b56d95cfce91397c4b065538747e861f7f3f0958"
+  },
+  {
+    "path": "tests/test_offline_capture/test_sglang_backend.py",
+    "mode": "100644",
+    "git_blob": "9bb64c65c6b9801b194ed50d23066011d659eed1"
+  },
+  {
+    "path": "tests/test_optimizer/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_optimizer/test_bf16_optimizer_clip_grad_norm.py",
+    "mode": "100644",
+    "git_blob": "62e941c05b66b61548d39c1f7c1b8b6aadb8cfe9"
+  },
+  {
+    "path": "tests/test_optimizer/test_lr_scheduler.py",
+    "mode": "100644",
+    "git_blob": "7f30dd146286b69a9a8128d31cf54d9617e53193"
+  },
+  {
+    "path": "tests/test_runtime/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_runtime/_fixtures.py",
+    "mode": "100644",
+    "git_blob": "6024685a8324fd9b8a0b9b19d00e4b2b48953035"
+  },
+  {
+    "path": "tests/test_runtime/test_async_durable_ack.py",
+    "mode": "100644",
+    "git_blob": "a02f5cc71d2441d1086185797e265aa4d7a95def"
+  },
+  {
+    "path": "tests/test_runtime/test_capture.py",
+    "mode": "100644",
+    "git_blob": "eaf479d119b6815790ea0ad14a2deb26e7ebd313"
+  },
+  {
+    "path": "tests/test_runtime/test_checkpoint_manager.py",
+    "mode": "100644",
+    "git_blob": "b05d00ab6a8fcfb8893b121dc539624ef96a8196"
+  },
+  {
+    "path": "tests/test_runtime/test_checkpoint_resume.py",
+    "mode": "100644",
+    "git_blob": "59789e055e116e144cd56395675c358e2dee18ba"
+  },
+  {
+    "path": "tests/test_runtime/test_cli_config_build.py",
+    "mode": "100644",
+    "git_blob": "9fc027fd5319696daa8b488b8127c6b126ac04ec"
+  },
+  {
+    "path": "tests/test_runtime/test_colocated_vs_disagg_equiv.py",
+    "mode": "100644",
+    "git_blob": "d144d5dd563f429dbc52709e4dc556317adfba4c"
+  },
+  {
+    "path": "tests/test_runtime/test_compact_teacher_strategy.py",
+    "mode": "100644",
+    "git_blob": "2960c86673f9faaa90cf9bd547876bb1f8082829"
+  },
+  {
+    "path": "tests/test_runtime/test_contracts.py",
+    "mode": "100644",
+    "git_blob": "6e7788177a821ea886d97ad7fefc03cab3cbdd40"
+  },
+  {
+    "path": "tests/test_runtime/test_controller_no_tensor.py",
+    "mode": "100644",
+    "git_blob": "cc08898bf4fe36f88edf6f02652fa76eb80c7386"
+  },
+  {
+    "path": "tests/test_runtime/test_dflash_host_syncs.py",
+    "mode": "100644",
+    "git_blob": "df2ed75a19eb85f97a40cde866251bd46cdf6c30"
+  },
+  {
+    "path": "tests/test_runtime/test_dflash_offline_launch.py",
+    "mode": "100644",
+    "git_blob": "2d1b7c536a8819bbbf2bef104b9ba96d6caed7b1"
+  },
+  {
+    "path": "tests/test_runtime/test_disagg_launch.py",
+    "mode": "100644",
+    "git_blob": "1a12f4b9b0b3fe5db08f5eccc5416414ea172253"
+  },
+  {
+    "path": "tests/test_runtime/test_disagg_multiserver.py",
+    "mode": "100644",
+    "git_blob": "883e1d5f9be9d617863b3121b4de4081e155870e"
+  },
+  {
+    "path": "tests/test_runtime/test_disagg_online_dp_protocol.py",
+    "mode": "100644",
+    "git_blob": "3e1ebc5ee3293ca1094c26bd620b741cb0849db3"
+  },
+  {
+    "path": "tests/test_runtime/test_disagg_online_shared_plane.py",
+    "mode": "100644",
+    "git_blob": "eac151a45a30fcdfc021788cd74ffed74de2ddba"
+  },
+  {
+    "path": "tests/test_runtime/test_disaggregated.py",
+    "mode": "100644",
+    "git_blob": "f00640104a6932c2d920ff53ebb360149cfd8736"
+  },
+  {
+    "path": "tests/test_runtime/test_disaggregated_defaults.py",
+    "mode": "100644",
+    "git_blob": "2323b65252712ca4e4e9684162c4eb9abe2d4867"
+  },
+  {
+    "path": "tests/test_runtime/test_disaggregated_model_loading.py",
+    "mode": "100644",
+    "git_blob": "2593fcb025d912d6719cf0da5c561f52117b2fdb"
+  },
+  {
+    "path": "tests/test_runtime/test_disaggregated_timeouts.py",
+    "mode": "100644",
+    "git_blob": "87cc3f6e7d7dea39d697d73210f63f15fe1f2e27"
+  },
+  {
+    "path": "tests/test_runtime/test_domain_trainer.py",
+    "mode": "100644",
+    "git_blob": "d9df397d05a60ed23bcf6d1b8d48c85df29c24ac"
+  },
+  {
+    "path": "tests/test_runtime/test_domino_launch.py",
+    "mode": "100644",
+    "git_blob": "52ff16650557241415f911529496b669c3b94c75"
+  },
+  {
+    "path": "tests/test_runtime/test_dspark_disagg_launch.py",
+    "mode": "100644",
+    "git_blob": "016998598cd429153eca49ad0cf1e6e3274beb8f"
+  },
+  {
+    "path": "tests/test_runtime/test_dspark_offline_launch.py",
+    "mode": "100644",
+    "git_blob": "3b008ccae44dba97cbed63c20e3eeb1e88ee5eff"
+  },
+  {
+    "path": "tests/test_runtime/test_equiv_4rank.py",
+    "mode": "100644",
+    "git_blob": "04a8640e05921d984326a3d41b205395ee3e3c90"
+  },
+  {
+    "path": "tests/test_runtime/test_equiv_offline_eagle3.py",
+    "mode": "100644",
+    "git_blob": "497209d12d69997d089edd38ffc24ef683867842"
+  },
+  {
+    "path": "tests/test_runtime/test_equiv_trainer_split.py",
+    "mode": "100644",
+    "git_blob": "b1edc38245bc446e4d65d429a62f9ad5d34d644b"
+  },
+  {
+    "path": "tests/test_runtime/test_equiv_trim_loss_positions.py",
+    "mode": "100644",
+    "git_blob": "e45b434e8cc775645cd47cd10c836c4167ff9ae7"
+  },
+  {
+    "path": "tests/test_runtime/test_equiv_trim_usp.py",
+    "mode": "100644",
+    "git_blob": "c8a831afc0c9e49d0dd80dcfeb7f38e88c4c68bb"
+  },
+  {
+    "path": "tests/test_runtime/test_eval_entry_wiring.py",
+    "mode": "100644",
+    "git_blob": "3d282915b6c9648d5f8b4ac4587883622c287846"
+  },
+  {
+    "path": "tests/test_runtime/test_evaluator_aggregation.py",
+    "mode": "100644",
+    "git_blob": "f8d79bb7b167c8a691becba4e22838e635f173f5"
+  },
+  {
+    "path": "tests/test_runtime/test_export.py",
+    "mode": "100644",
+    "git_blob": "0f9d5083da3d665bbb645f230291ff55a775dc1e"
+  },
+  {
+    "path": "tests/test_runtime/test_fault_injection.py",
+    "mode": "100644",
+    "git_blob": "92055659168b5bd72c5bfc51972652be70344a1e"
+  },
+  {
+    "path": "tests/test_runtime/test_feature_dataloader.py",
+    "mode": "100644",
+    "git_blob": "03ea33914805461f6c11c45e37b7e7094d785f0f"
+  },
+  {
+    "path": "tests/test_runtime/test_feature_store.py",
+    "mode": "100644",
+    "git_blob": "91737ee0c2060228dcecfc279237b4806820e823"
+  },
+  {
+    "path": "tests/test_runtime/test_flow_control.py",
+    "mode": "100644",
+    "git_blob": "1a8f1ac9671e7bd917c826ddaae036ae89e0b31f"
+  },
+  {
+    "path": "tests/test_runtime/test_http_inbox.py",
+    "mode": "100644",
+    "git_blob": "ea84bc77c62c42d93446f8041d942c41d6243cf1"
+  },
+  {
+    "path": "tests/test_runtime/test_launch_plan.py",
+    "mode": "100644",
+    "git_blob": "9a14df3601f9ecf3083c8dbd17f9dbaf6641e016"
+  },
+  {
+    "path": "tests/test_runtime/test_model_assembly_utils.py",
+    "mode": "100644",
+    "git_blob": "1ae776d66cb6ccbc2f6b4f3245a40c2c3b3c4b75"
+  },
+  {
+    "path": "tests/test_runtime/test_model_loading.py",
+    "mode": "100644",
+    "git_blob": "b6e1c8ae93bfe292827bf89f85522e98a06cf7ed"
+  },
+  {
+    "path": "tests/test_runtime/test_model_provenance.py",
+    "mode": "100644",
+    "git_blob": "160d7f2cb74a11b0ababc5aad8b0192b17126f07"
+  },
+  {
+    "path": "tests/test_runtime/test_mooncake_architecture.py",
+    "mode": "100644",
+    "git_blob": "5d6de19d0682e8a5bf62c496d210d02b597dc45f"
+  },
+  {
+    "path": "tests/test_runtime/test_mooncake_receive_cuda.py",
+    "mode": "100644",
+    "git_blob": "c6953eac3c5f8d7688668c7f2f72eba3e97e8e21"
+  },
+  {
+    "path": "tests/test_runtime/test_mooncake_store.py",
+    "mode": "100644",
+    "git_blob": "d135a83dede6e4200cf204d19c19994f27335573"
+  },
+  {
+    "path": "tests/test_runtime/test_no_sync_equiv.py",
+    "mode": "100644",
+    "git_blob": "9ca9f301d11aacacd35440a5519f34738fab8a9d"
+  },
+  {
+    "path": "tests/test_runtime/test_noop_metadata_store.py",
+    "mode": "100644",
+    "git_blob": "bf8a44f82388d7c5444c111b1f41c7ad61855f96"
+  },
+  {
+    "path": "tests/test_runtime/test_npu_portability.py",
+    "mode": "100644",
+    "git_blob": "2777f4e677fde24344d96d9791d6f4dc3bcb6c38"
+  },
+  {
+    "path": "tests/test_runtime/test_offline_launch_fsdp.py",
+    "mode": "100644",
+    "git_blob": "5bb22bc0069c73ed39c3489f2acc8f48c27c12c2"
+  },
+  {
+    "path": "tests/test_runtime/test_offline_mooncake_cleanup.py",
+    "mode": "100644",
+    "git_blob": "476a8ecb98e9ec2e5a2d44a584cfb8a2802cdff9"
+  },
+  {
+    "path": "tests/test_runtime/test_offline_reader_lazy.py",
+    "mode": "100644",
+    "git_blob": "bafb0333aa5e83875ec2798e9d6712686d2a68f9"
+  },
+  {
+    "path": "tests/test_runtime/test_offline_vocab_mapping.py",
+    "mode": "100644",
+    "git_blob": "3985f45e36a0c913eaaadaed42be1d57f95de94c"
+  },
+  {
+    "path": "tests/test_runtime/test_package_architecture.py",
+    "mode": "100644",
+    "git_blob": "9ede76de690418cb804f1955aaf5982019d678a5"
+  },
+  {
+    "path": "tests/test_runtime/test_parallel_topology.py",
+    "mode": "100644",
+    "git_blob": "f1fcd46314248328c0b81d2debb49b9761b212f0"
+  },
+  {
+    "path": "tests/test_runtime/test_peagle_gpu_smoke.py",
+    "mode": "100644",
+    "git_blob": "56d9ea74088438a646da72f939190dbc343781e7"
+  },
+  {
+    "path": "tests/test_runtime/test_peagle_strategy.py",
+    "mode": "100644",
+    "git_blob": "ec13048dfe54ad29f79b0bfbda2f9a42bb52f35b"
+  },
+  {
+    "path": "tests/test_runtime/test_profiling.py",
+    "mode": "100644",
+    "git_blob": "df8d88ccd61e9d0dc4917f793bf205ce8c55df32"
+  },
+  {
+    "path": "tests/test_runtime/test_prompt_cache_key.py",
+    "mode": "100644",
+    "git_blob": "eacc36b57bd3afbc44d1f10831f2a734233b0394"
+  },
+  {
+    "path": "tests/test_runtime/test_recovery.py",
+    "mode": "100644",
+    "git_blob": "560dec404fe4b974926e254730f4a24a239ac3a7"
+  },
+  {
+    "path": "tests/test_runtime/test_ref_distributor.py",
+    "mode": "100644",
+    "git_blob": "1039fda04242845610a4d1ebd05f521ae873ac89"
+  },
+  {
+    "path": "tests/test_runtime/test_rollout_worker.py",
+    "mode": "100644",
+    "git_blob": "3d578a404d27bc114412841af0728d8912e46aff"
+  },
+  {
+    "path": "tests/test_runtime/test_sample_ref_queue.py",
+    "mode": "100644",
+    "git_blob": "835dd19cdb002a7fe982defe7f74fb94a30f1630"
+  },
+  {
+    "path": "tests/test_runtime/test_schedule.py",
+    "mode": "100644",
+    "git_blob": "cd0e826d507a77e6b6ea86bae92dbb59cdfe4b33"
+  },
+  {
+    "path": "tests/test_runtime/test_seam_fixes.py",
+    "mode": "100644",
+    "git_blob": "c665a8c2143821631a932f37257498eb3484acb4"
+  },
+  {
+    "path": "tests/test_runtime/test_server_capture.py",
+    "mode": "100644",
+    "git_blob": "5c031bf73959f4a7024ae754c9f9f9041056ecb6"
+  },
+  {
+    "path": "tests/test_runtime/test_server_capture_gate.py",
+    "mode": "100644",
+    "git_blob": "ff6cf51febc517ab73a43a2b9f537443a97daef4"
+  },
+  {
+    "path": "tests/test_runtime/test_service_readiness.py",
+    "mode": "100644",
+    "git_blob": "371121e3296bb97a1e84e4279944fed22cd40f4d"
+  },
+  {
+    "path": "tests/test_runtime/test_sglang_0518_compat.py",
+    "mode": "100644",
+    "git_blob": "aecf54e89b6bcacbee93cd2d68572a616965ae60"
+  },
+  {
+    "path": "tests/test_runtime/test_sglang_capture_backend.py",
+    "mode": "100644",
+    "git_blob": "c8503f921514ee68cbf28901d3505d6b53c5f57a"
+  },
+  {
+    "path": "tests/test_runtime/test_sglang_capture_hooks.py",
+    "mode": "100644",
+    "git_blob": "a47e84dcfcfa5130b20f95e059896226dc019214"
+  },
+  {
+    "path": "tests/test_runtime/test_single_entry.py",
+    "mode": "100644",
+    "git_blob": "8d00bc8510e8407115080c65bab545d8ea13f8c8"
+  },
+  {
+    "path": "tests/test_runtime/test_spec_capture_sink.py",
+    "mode": "100644",
+    "git_blob": "7b8265c05dcc5821dd5d809b3ead46bd98a86c58"
+  },
+  {
+    "path": "tests/test_runtime/test_streaming_ref_channel.py",
+    "mode": "100644",
+    "git_blob": "04524018f5fcc22027e03b7b71f004ccb1b3b302"
+  },
+  {
+    "path": "tests/test_runtime/test_tracking_logger.py",
+    "mode": "100644",
+    "git_blob": "6d9d0387415c80a6cec024db860ddd1b532dc0f9"
+  },
+  {
+    "path": "tests/test_runtime/test_trainer.py",
+    "mode": "100644",
+    "git_blob": "83a79834d6d5cb3bd3a9db704003065ecce1285b"
+  },
+  {
+    "path": "tests/test_runtime/test_transformers_colocated.py",
+    "mode": "100644",
+    "git_blob": "4efad97ba007aa374d499fa1459adde0f132d5d6"
+  },
+  {
+    "path": "tests/test_scripts/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_scripts/test_apply_sglang_spec_capture_patch.py",
+    "mode": "100644",
+    "git_blob": "2cafc0c1497be3dbd22fb20096004053b5d10f55"
+  },
+  {
+    "path": "tests/test_scripts/test_dflash_serving_gate.py",
+    "mode": "100644",
+    "git_blob": "e10fb50daed97de90c199102e0e866a503570e1e"
+  },
+  {
+    "path": "tests/test_scripts/test_disagg_launchers.py",
+    "mode": "100644",
+    "git_blob": "bf8bea7f47d78f11515190c984a5eb5d16db540c"
+  },
+  {
+    "path": "tests/test_scripts/test_expand_reasoning_conversations.py",
+    "mode": "100644",
+    "git_blob": "247ff044073740496a8654a69d5653526edf7198"
+  },
+  {
+    "path": "tests/test_scripts/test_gate_orchestration.py",
+    "mode": "100644",
+    "git_blob": "f49d2338fee895ddb8db2fd7b3942d493e16e086"
+  },
+  {
+    "path": "tests/test_scripts/test_prepare_data.py",
+    "mode": "100644",
+    "git_blob": "8b3ac6f5dc128d8723ee1a45eec125659b037dec"
+  },
+  {
+    "path": "tests/test_scripts/test_prepare_hidden_states.py",
+    "mode": "100644",
+    "git_blob": "13257f77a9d2e8109bd9537c9f59c889a2534df6"
+  },
+  {
+    "path": "tests/test_scripts/test_regenerate_train_data.py",
+    "mode": "100644",
+    "git_blob": "7101b04ba32f879bdd8f25c107cc8e02c051926c"
+  },
+  {
+    "path": "tests/test_scripts/test_sync_distributed_checkpoints.py",
+    "mode": "100644",
+    "git_blob": "b6a5b067faa20d4e3e046c228d206daa01852fd1"
+  },
+  {
+    "path": "tests/test_scripts/test_validate_regenerated_data.py",
+    "mode": "100644",
+    "git_blob": "0366bcf51ecb6dd8293274dcbe4744c47f634b7f"
+  },
+  {
+    "path": "tests/test_training/test_dflash_strategy_ddp.py",
+    "mode": "100644",
+    "git_blob": "09e37fe066eee0a44e6bc74199bd6a64798d8f15"
+  },
+  {
+    "path": "tests/test_training/test_liger_kernel.py",
+    "mode": "100644",
+    "git_blob": "efa2c679912b9ad83e632f28fb6999034faaa1e3"
+  },
+  {
+    "path": "tests/test_utils/__init__.py",
+    "mode": "100644",
+    "git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "tests/test_utils/test_chunking.py",
+    "mode": "100644",
+    "git_blob": "f072b18a34dd5efdde039c633df587e9e8e9d6f6"
+  },
+  {
+    "path": "tests/test_utils/test_dflash2_fused_head.py",
+    "mode": "100644",
+    "git_blob": "edf878ac6df30a105093d0957c0c77aabf3b64eb"
+  },
+  {
+    "path": "tests/test_utils/test_dflash_losses.py",
+    "mode": "100644",
+    "git_blob": "9e4d22d999befdd8523f22f3ca681459778acba1"
+  },
+  {
+    "path": "tests/test_utils/test_dflash_mask.py",
+    "mode": "100644",
+    "git_blob": "d4f71f0690b911b4e170c834aa914cc276119f3b"
+  },
+  {
+    "path": "tests/test_utils/test_dflash_metrics.py",
+    "mode": "100644",
+    "git_blob": "18de973548f23a6833b2945140e7fd0666946b08"
+  },
+  {
+    "path": "tests/test_utils/test_dflash_walk.py",
+    "mode": "100644",
+    "git_blob": "e4cb9509d89f21f88b0321418384603d54f77bbd"
+  },
+  {
+    "path": "tests/test_utils/test_domino_cross_entropy.py",
+    "mode": "100644",
+    "git_blob": "079ae1769817da5f4479dca2c3ec7e8243233d54"
+  },
+  {
+    "path": "tests/test_utils/test_flash_attention.py",
+    "mode": "100644",
+    "git_blob": "6595e86023d109099b698c55c63dadf915893fa5"
+  },
+  {
+    "path": "tests/test_utils/test_flex_attention.py",
+    "mode": "100644",
+    "git_blob": "398b17b0ebaf501ecb9fbc41bf0724958ccfe0bf"
+  },
+  {
+    "path": "tests/test_utils/test_lk_loss_utils.py",
+    "mode": "100644",
+    "git_blob": "347a5c7349bac8c8b958af48d40a79c724f8aee1"
+  },
+  {
+    "path": "tests/test_utils/test_load_tokenizer.py",
+    "mode": "100644",
+    "git_blob": "d7d51f9b8e8d2fa59e87ae7e444351a19a477d8f"
+  },
+  {
+    "path": "tests/test_utils/test_loss.py",
+    "mode": "100644",
+    "git_blob": "89be885bde11417e443656f570fa86c108fff033"
+  },
+  {
+    "path": "tests/test_utils/test_mtp.py",
+    "mode": "100644",
+    "git_blob": "30135a8d50d7a4fea1397867aa58a50c2e802b23"
+  },
+  {
+    "path": "tests/test_utils/test_peagle.py",
+    "mode": "100644",
+    "git_blob": "797a14d15778cf23ca42897ec7e414681148c11c"
+  },
+  {
+    "path": "tests/test_utils/test_process_cleanup.py",
+    "mode": "100644",
+    "git_blob": "bc5bef7a673d210aaea49b8cc5ee16c9b68cd7ee"
+  },
+  {
+    "path": "tests/test_utils/utils.py",
+    "mode": "100644",
+    "git_blob": "5688218f5ac82961ede231262ab642f30ceaf5a5"
+  },
+  {
+    "path": "tests/utils.py",
+    "mode": "100644",
+    "git_blob": "b72f1492111455b6adf6066d5a7c3efe75a1c841"
+  },
+  {
+    "path": "version.txt",
+    "mode": "100644",
+    "git_blob": "0ea3a944b399d25f7e1b8fe684d754eb8da9fe7f"
+  }
+]

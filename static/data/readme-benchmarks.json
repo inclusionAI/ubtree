@@ -1,0 +1,67 @@
+{
+  "metric": "Mean end-to-end throughput",
+  "unit": "tokens/s",
+  "aggregation": "Arithmetic mean over GSM8K, MATH-500, AIME 2025, HumanEval, MBPP and LiveCodeBench. Values are the model-card Avg. entries.",
+  "common_settings": "BF16, greedy decoding, concurrency 1. Each model uses its own recorded runtime and serving configuration.",
+  "models": [
+    {
+      "id": "ling3-tiny",
+      "label": "Ling3 Tiny",
+      "setup": "TP1 · no thinking · UBTree 49 nodes",
+      "source": "https://huggingface.co/inclusionAI/Ling-3.0-tiny-UBTree/blob/b66e47ee6a91f13ee5c884d07fb50580a22a1efb/README.md#benchmark-results",
+      "measurement": "Per-dataset TPS is the median of three runs. Published Avg. uses unrounded values.",
+      "methods": [
+        {
+          "name": "DFlash",
+          "mean_tps": 1138.9
+        },
+        {
+          "name": "DSpark",
+          "mean_tps": 1190.4
+        },
+        {
+          "name": "UBTree",
+          "mean_tps": 1467.4
+        }
+      ]
+    },
+    {
+      "id": "ling3-flash",
+      "label": "Ling3 Flash",
+      "setup": "TP4 · no thinking · UBTree 32 nodes",
+      "source": "https://huggingface.co/inclusionAI/Ling-3.0-flash-UBTree/blob/8e4f4b110839cb73e0b670b2f3fcae388475b114/README.md#benchmark-results",
+      "measurement": "Per-dataset TPS is the median of three runs. Published Avg. uses unrounded values.",
+      "methods": [
+        {
+          "name": "DFlash",
+          "mean_tps": 870.5
+        },
+        {
+          "name": "DSpark",
+          "mean_tps": 846.6
+        },
+        {
+          "name": "UBTree",
+          "mean_tps": 1009.6
+        }
+      ]
+    },
+    {
+      "id": "qwen38-27b",
+      "label": "Qwen3.8-27B",
+      "setup": "TP8 · xhigh thinking · UBTree 32 nodes",
+      "source": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree#benchmark-results",
+      "measurement": "One measured pass per dataset. Avg. is computed from the six reported dataset TPS values.",
+      "methods": [
+        {
+          "name": "DFlash2",
+          "mean_tps": 660.99
+        },
+        {
+          "name": "UBTree",
+          "mean_tps": 845.18
+        }
+      ]
+    }
+  ]
+}

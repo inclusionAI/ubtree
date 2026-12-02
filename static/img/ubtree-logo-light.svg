@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="96" viewBox="0 0 432 96" role="img" aria-labelledby="title">
+  <title id="title">UBTree</title>
+  <!-- Tree mark and wordmark colors from the UBTree project website. -->
+  <g transform="translate(4 10) scale(2.375)">
+    <rect width="32" height="32" rx="8" fill="#0f6e50"/>
+    <g stroke="#f5f2ea" stroke-width="2.2" fill="none" stroke-linecap="round">
+      <path d="M7 16 L15 9 M7 16 L15 23 M15 9 L24 6 M15 9 L24 13 M15 23 L24 23"/>
+    </g>
+    <g fill="#f5f2ea">
+      <circle cx="7" cy="16" r="2.6"/>
+      <circle cx="15" cy="9" r="2.3"/>
+      <circle cx="15" cy="23" r="2.3"/>
+      <circle cx="24" cy="6" r="2"/>
+      <circle cx="24" cy="13" r="2"/>
+      <circle cx="24" cy="23" r="2"/>
+    </g>
+  </g>
+  <text x="102" y="72" font-family="IBM Plex Sans, Arial, sans-serif" font-size="72" font-weight="700" letter-spacing="-2"><tspan fill="#0f6e50">UB</tspan><tspan fill="#18211d">Tree</tspan></text>
+</svg>

@@ -1,0 +1,79 @@
+{
+  "models": {
+    "ling3-tiny": {
+      "target": "inclusionAI/Ling-3.0-tiny",
+      "architecture": "Ling3UBTreeModel",
+      "hf_repo": "inclusionAI/Ling-3.0-tiny-UBTree",
+      "revision": "b66e47ee6a91f13ee5c884d07fb50580a22a1efb",
+      "release_state": "public",
+      "directory": "Ling-3.0-tiny-UBTree",
+      "checkpoint": {
+        "weights": "raw",
+        "stored_parameters": 183127326,
+        "dtype": "bfloat16",
+        "block_size": 16
+      },
+      "serving_profile": "configs/serving/ling3-tiny.json",
+      "files": {
+        "config.json": {
+          "size_bytes": 2359,
+          "sha256": "f646b678e93ef88fb92179977c884ab7c88487e2770804f01486cf2f9eaa35e9"
+        },
+        "model.safetensors": {
+          "size_bytes": 366261868,
+          "sha256": "c0820dfec7492fd6543dc170be8db2de076bc88524cf7d3dce1de37fe3173dca"
+        }
+      }
+    },
+    "ling3-flash": {
+      "target": "inclusionAI/Ling-3.0-flash",
+      "architecture": "Ling3UBTreeModel",
+      "hf_repo": "inclusionAI/Ling-3.0-flash-UBTree",
+      "revision": "8e4f4b110839cb73e0b670b2f3fcae388475b114",
+      "release_state": "public",
+      "directory": "Ling-3.0-flash-UBTree",
+      "checkpoint": {
+        "weights": "raw",
+        "stored_parameters": 481983774,
+        "dtype": "bfloat16",
+        "block_size": 16
+      },
+      "serving_profile": "configs/serving/ling3-flash.json",
+      "files": {
+        "config.json": {
+          "size_bytes": 2359,
+          "sha256": "eecd3a20bc12db87cb4005bc92d6c3ed516ca43966aa815e85268ae4c06436dd"
+        },
+        "model.safetensors": {
+          "size_bytes": 963974788,
+          "sha256": "8e13ffdf1c48b77a0e60ef44a7f91980e1cec171f63991545cced098dc4501bd"
+        }
+      }
+    },
+    "qwen38-27b": {
+      "target": "Qwen/Qwen3.8-27B",
+      "architecture": "Qwen3UBTreeModel",
+      "hf_repo": "inclusionAI/Qwen3.8-27B-UBTree",
+      "revision": "57a986e798cca8475581ebbb9e6e667c753b8776",
+      "release_state": "public",
+      "directory": "Qwen3.8-27B-UBTree",
+      "checkpoint": {
+        "weights": "raw",
+        "stored_parameters": 1841887774,
+        "dtype": "bfloat16",
+        "block_size": 16
+      },
+      "serving_profile": "configs/serving/qwen38-27b.json",
+      "files": {
+        "config.json": {
+          "size_bytes": 2447,
+          "sha256": "1c07a3396d494b3ce899dda9835e29e270dec93c1c9a2345ea1f275604e008f9"
+        },
+        "model.safetensors": {
+          "size_bytes": 3683782908,
+          "sha256": "e99c84ca72249032ab608029cecb3b1b5366a9566a522453cf058cbf84fb6d3d"
+        }
+      }
+    }
+  }
+}

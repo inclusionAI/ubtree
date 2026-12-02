@@ -1,13 +1,13 @@
 # Checkpoints
 
-[models.json](../models.json) pins the target/draft pairs, original raw steps,
-weight identities, config hashes, and published draft revisions.
+[models.json](../models.json) pins the target/draft pairs, weight identities,
+config hashes, and published draft revisions.
 
-| Draft | Raw step | Stored parameters | Weight size | Distribution |
-| --- | --- | ---: | ---: | --- |
-| Ling-3.0-tiny-UBTree | 18490 | 183,127,326 | 366,261,868 bytes | [HF](https://huggingface.co/inclusionAI/Ling-3.0-tiny-UBTree) |
-| Ling-3.0-flash-UBTree | 18978 | 481,983,774 | 963,974,788 bytes | [HF](https://huggingface.co/inclusionAI/Ling-3.0-flash-UBTree) |
-| Qwen3.8-27B-UBTree-B16 | 12314 | 1,841,887,774 | 3,683,782,908 bytes | [HF](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree) |
+| Draft | Stored parameters | Weight size | Distribution |
+| --- | ---: | ---: | --- |
+| Ling-3.0-tiny-UBTree | 183,127,326 | 366,261,868 bytes | [HF](https://huggingface.co/inclusionAI/Ling-3.0-tiny-UBTree) |
+| Ling-3.0-flash-UBTree | 481,983,774 | 963,974,788 bytes | [HF](https://huggingface.co/inclusionAI/Ling-3.0-flash-UBTree) |
+| Qwen3.8-27B-UBTree-B16 | 1,841,887,774 | 3,683,782,908 bytes | [HF](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree) |
 
 All three contain BF16 draft weights. Target weights, optimizer states, and
 training datasets are distributed separately. Embeddings and the LM head
@@ -31,8 +31,8 @@ are provided under `models/` for inspection.
 ## Qwen38-27B
 
 The draft is published as [inclusionAI/Qwen3.8-27B-UBTree](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree). The project pins
-[revision `488782b33f0a`](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree/tree/488782b33f0a46e028277241dadb9534cbf9bfb6) in `models.json`.
-The HF weight SHA256 and config bytes match the original step-12,314 release.
+[revision `0b94cfe78974`](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree/tree/0b94cfe78974cc98887592ef4c007fa3d208dfc8) in `models.json`.
+The HF weight SHA256 and config bytes match the original release.
 The code repository contains only small checkpoint metadata files.
 
 ```bash
@@ -40,12 +40,8 @@ python scripts/download_checkpoints.py qwen38-27b
 CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7 python scripts/serve.py qwen38-27b
 ```
 
-This is the full-SFT native DFlash-v1 → UBTree mainline, raw final
-`step_12314`: five DFlash epochs initialized the joint model from
-`step_30785`, followed by two joint epochs. The draft is
-`Qwen3UBTreeModel`, B16/K64/W12, with 65 BF16 tensors including seven selector
-tensors. It is distinct from the separate DFlash2-based run with the same
-step number.
+The draft uses `Qwen3UBTreeModel`, a B16 DFlash backbone with a learned
+UBTree selector. The matching serving profile uses a 32-node verification tree.
 
 Weight SHA256:
 
@@ -67,10 +63,8 @@ Qwen3.8-27B-UBTree/
 ```
 
 Inference requires only `config.json` and `model.safetensors`; the other files
-support the model card, licensing, and Git LFS. Benchmark JSON, release
-metadata, and launch helpers stay in the code project's
-[models/qwen38-27b](../models/qwen38-27b/) directory. The serving profile lives
-in [configs/serving/qwen38-27b.json](../configs/serving/qwen38-27b.json).
+support the model card, licensing, and Git LFS. The serving profile lives in
+[configs/serving/qwen38-27b.json](../configs/serving/qwen38-27b.json).
 
 Verify the unchanged weights and config against the project catalog:
 

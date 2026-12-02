@@ -4,12 +4,15 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import re
 import subprocess
 from collections.abc import Iterable
+from functools import lru_cache
 from pathlib import Path
+from urllib.parse import urlparse
 
 from _common import ROOT
 from build_source_archive import release_files
@@ -44,13 +47,17 @@ RULES = {
         r"[A-Za-z0-9+/=\r\n]{32,}"
     ),
 }
-# Project-owned release material contains aggregate results only. Vendored
-# benchmark tooling retains its original public hardware support and fixtures.
+# Secrets and private infrastructure references are never exempted. Public
+# upstream fixtures may exempt specific rules below, at an exact content hash.
 INTERNAL_ARTIFACT = re.compile(
     r"\b(?:benchmark_results(?:_[\w-]+)?|release_info)\.(?:jsonl?|csv|tsv)\b",
     re.IGNORECASE,
 )
 RELEASE_RULES = {
+    "personal-mount-path": re.compile(
+        r"/(?:disk\d+|data\d+|ssd\d+|scratch|gpfs|nfs|nas)/[\w.-]+/"
+    ),
+    "root-workspace-path": re.compile(r"/root/[A-Za-z][\w.-]+/"),
     "internal-benchmark-reference": INTERNAL_ARTIFACT,
     "benchmark-hardware-model": re.compile(
         r"\b(?:NVIDIA|AMD\s+Instinct)\s+"
@@ -62,6 +69,8 @@ RELEASE_RULES = {
         re.IGNORECASE,
     ),
 }
+EXCEPTIONS_FILE = "manifests/public_content_exceptions.json"
+PUBLIC_REPOSITORIES = {"sgl-project/SpecForge", "sgl-project/sglang", "AsaHIXx/sglang"}
 PRIVATE_NAMES = {".env", ".netrc", ".pypirc", "id_rsa", "id_ed25519", "credentials"}
 LOCAL_DIRECTORIES = {
     ".git",
@@ -92,14 +101,66 @@ def local_file(name: str) -> bool:
     )
 
 
-def scan_content(name: str, data: bytes) -> list[dict]:
+def parse_exceptions(data: bytes) -> dict:
+    """Accept only reviewed upstream paths and rule-specific content pins."""
+    exceptions = {}
+    for entry in json.loads(data)["files"]:
+        name = entry["path"]
+        path = Path(name)
+        source = urlparse(entry["source"])
+        parts = source.path.strip("/").split("/")
+        if (
+            path.is_absolute()
+            or ".." in path.parts
+            or not name.startswith(("training/", "inference/sglang/"))
+            or name in exceptions
+            or not re.fullmatch(r"[0-9a-f]{40}", entry["git_blob"])
+            or not entry["rules"]
+            or not set(entry["rules"]) <= RELEASE_RULES.keys()
+            or source.scheme != "https"
+            or source.netloc != "github.com"
+            or source.query
+            or source.fragment
+            or len(parts) < 5
+            or "/".join(parts[:2]) not in PUBLIC_REPOSITORIES
+            or parts[2] != "blob"
+            or not re.fullmatch(r"[0-9a-f]{40}", parts[3])
+            or "/".join(parts[4:])
+            != name.removeprefix("training/").removeprefix("inference/sglang/")
+            or not entry["reason"].strip()
+        ):
+            raise ValueError("Invalid public-content exception policy")
+        exceptions[name] = entry
+    return exceptions
+
+
+@lru_cache(maxsize=8)
+def public_exceptions(root: Path) -> dict:
+    path = root / EXCEPTIONS_FILE
+    return parse_exceptions(path.read_bytes()) if path.is_file() else {}
+
+
+def scan_content(
+    name: str, data: bytes, *, exceptions: dict | None = None
+) -> list[dict]:
     """Inspect text and embedded binary strings without disclosing their values."""
     findings = []
-    rules = RULES
-    if Path(name).parts[0] not in {"training", "inference"}:
-        rules = RULES | RELEASE_RULES
-        if INTERNAL_ARTIFACT.fullmatch(Path(name).name):
-            findings.append({"file": name, "rule": "internal-benchmark-artifact"})
+    rules = RULES | RELEASE_RULES
+    if INTERNAL_ARTIFACT.fullmatch(Path(name).name):
+        findings.append({"file": name, "rule": "internal-benchmark-artifact"})
+    if exceptions is None:
+        exceptions = public_exceptions(ROOT)
+    exception = exceptions.get(name)
+    if exception:
+        blob = hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data)
+        if blob.hexdigest() == exception["git_blob"]:
+            rules = {
+                key: value
+                for key, value in rules.items()
+                if key not in exception["rules"]
+            }
+        else:
+            findings.append({"file": name, "rule": "public-exception-content-changed"})
     text = data.decode("utf-8", errors="replace")
     for rule, pattern in rules.items():
         for match in pattern.finditer(text):
@@ -116,6 +177,7 @@ def scan_content(name: str, data: bytes) -> list[dict]:
 def scan_paths(paths: Iterable[Path], *, root: Path = ROOT) -> dict:
     findings = []
     checked = 0
+    exceptions = public_exceptions(root)
     for path in sorted(set(paths)):
         name = path.relative_to(root).as_posix()
         if local_file(name):
@@ -140,7 +202,7 @@ def scan_paths(paths: Iterable[Path], *, root: Path = ROOT) -> dict:
         else:
             data = path.read_bytes()
         checked += 1
-        findings.extend(scan_content(name, data))
+        findings.extend(scan_content(name, data, exceptions=exceptions))
     return {
         "status": "PASS" if not findings else "FAIL",
         "checked_files": checked,
@@ -217,6 +279,10 @@ def scan_index() -> dict:
                 start = end + 1
                 data[blob] = content[start : start + int(size)]
                 offset = start + int(size) + 1
+    policy = next(
+        (data.get(blob) for name, _, blob in entries if name == EXCEPTIONS_FILE), None
+    )
+    exceptions = parse_exceptions(policy) if policy is not None else {}
     for name, mode, blob in entries:
         if blob not in data:
             findings.append({"file": name, "rule": "large-local-artifact"})
@@ -227,7 +293,7 @@ def scan_index() -> dict:
             )
             if not target.is_relative_to(ROOT):
                 findings.append({"file": name, "rule": "external-or-broken-symlink"})
-        for finding in scan_content(name, data[blob]):
+        for finding in scan_content(name, data[blob], exceptions=exceptions):
             findings.append({**finding, "source": "index"})
     return {
         "status": "PASS" if not findings else "FAIL",
@@ -236,12 +302,38 @@ def scan_index() -> dict:
     }
 
 
+def scan_head_identity() -> list[dict]:
+    """Check new commit identities without printing private contact values."""
+    result = subprocess.run(
+        ["git", "show", "-s", "--format=%ae%x00%ce", "HEAD"],
+        cwd=ROOT,
+        capture_output=True,
+        check=True,
+        text=True,
+    )
+    private = re.compile(
+        r"@(?:antgroup|alipay|alibaba-inc)\.com$|\.local$|@[^.@\s]+$", re.IGNORECASE
+    )
+    return [
+        {"file": "HEAD", "rule": "private-" + role + "-email"}
+        for role, email in zip(
+            ("author", "committer"), result.stdout.strip().split("\0"), strict=True
+        )
+        if private.search(email)
+    ]
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
         "--tracked-only",
         action="store_true",
         help="Check the local Git index instead of the complete release file set",
+    )
+    parser.add_argument(
+        "--check-head",
+        action="store_true",
+        help="Also check the current Git commit's author and committer metadata",
     )
     args = parser.parse_args()
     index = scan_index()
@@ -253,6 +345,9 @@ def main() -> int:
         report = scan_paths(git_files() + release_files())
         report["checked_index_files"] = index["checked_files"]
         report["findings"].extend(index["findings"])
+        report["status"] = "PASS" if not report["findings"] else "FAIL"
+    if args.check_head:
+        report["findings"].extend(scan_head_identity())
         report["status"] = "PASS" if not report["findings"] else "FAIL"
     print(json.dumps(report, indent=2))
     return 0 if report["status"] == "PASS" else 1

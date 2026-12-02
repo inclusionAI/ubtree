@@ -41,6 +41,13 @@ def main():
                     repo_id=metadata["hf_repo"],
                     revision=metadata["revision"],
                     local_dir=temporary,
+                    allow_patterns=[
+                        *metadata["files"],
+                        "README.md",
+                        "LICENSE",
+                        ".gitattributes",
+                        "assets/ubtree_pipeline.png",
+                    ],
                 )
                 checked = verify_weights(temporary, name)
                 temporary.rename(destination)

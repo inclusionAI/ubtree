@@ -1,0 +1,1476 @@
+{
+  "policy": "Only listed rules are exempted for these exact public-source files. Credentials and private infrastructure rules always apply. Any content change requires renewed review.",
+  "files": [
+    {
+      "path": "inference/sglang/.agents/skills/sglang-bisect-ci-regression/SKILL.md",
+      "git_blob": "0afd159721a05d565fc7ac4da32a387feb46b201",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/.agents/skills/sglang-bisect-ci-regression/SKILL.md",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/.github/workflows/release-whl-kernel-xpu.yml",
+      "git_blob": "f47192dac267d5d28c639ba8e1ec33f6a43479d8",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/.github/workflows/release-whl-kernel-xpu.yml",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/benchmark/blog_v0_2/README.md",
+      "git_blob": "d2f7e4238ae12baafaef66e3bc58bf2525c1f293",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/benchmark/blog_v0_2/README.md",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Cloudflare/clef.mdx",
+      "git_blob": "cb783020bf5aa7b6a206b9e583ecad2655810310",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Cloudflare/clef.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/DeepReinforce/Ornith-1.5.mdx",
+      "git_blob": "254644c4839920cf712227a496d903cd14820a8d",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/DeepReinforce/Ornith-1.5.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/DeepSeek/DeepSeek-Math-V2.mdx",
+      "git_blob": "39d878824f93a8ded3589eb4fe40328fa84ae45d",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/DeepSeek/DeepSeek-Math-V2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/DeepSeek/DeepSeek-OCR-2.mdx",
+      "git_blob": "d92844e3fb5ec7a5dba2bc0fc6e869929dbc4d59",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/DeepSeek/DeepSeek-OCR-2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx",
+      "git_blob": "0cca230067747627d57a16cf3ed0c6dd7f70db4b",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/DeepSeek/DeepSeek-R1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx",
+      "git_blob": "5018b2a2b25de26648a22b473cb063be3f8f37c4",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/DeepSeek/DeepSeek-V3_2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/GLM/GLM-4.5V.mdx",
+      "git_blob": "83a4b6c380200d117562967f5ec9d7c0366b14bb",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/GLM/GLM-4.5V.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/GLM/GLM-4.6.mdx",
+      "git_blob": "a898ab4447b2edf09a7d66a61a10559719dab36c",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/GLM/GLM-4.6.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/GLM/GLM-4.7-Flash.mdx",
+      "git_blob": "275865ff28e84ef20a25a2e4227d39214fac85a3",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/GLM/GLM-4.7-Flash.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/GLM/GLM-4.7.mdx",
+      "git_blob": "e98bd132658d4bb793fa4130fa1fca88260f836c",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/GLM/GLM-4.7.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/GLM/GLM-5.1.mdx",
+      "git_blob": "2aa5d8da0d43e88b64441a2db215b5d0c41cc496",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/GLM/GLM-5.1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/GLM/GLM-5.mdx",
+      "git_blob": "db1acb664433bf5fa22afadd4914241db81f1b53",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/GLM/GLM-5.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/GLM/GLM-Glyph.mdx",
+      "git_blob": "1400cdf0ee3d71887f0e7627f23ea0b5820882f9",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/GLM/GLM-Glyph.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/GLM/GLM-OCR.mdx",
+      "git_blob": "4aafb211aa5c0bc5ed6e7785d2885e64d806da92",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/GLM/GLM-OCR.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/IBM/Granite-4.2.mdx",
+      "git_blob": "d1875c52a50370a9e2b5c9640e0a888d9dc224fd",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/IBM/Granite-4.2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/IFM/Jais-3.mdx",
+      "git_blob": "4878d72b51cb3004bb8c31d4c206d81d3cdb7670",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/IFM/Jais-3.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/IFM/K2-Horizon.mdx",
+      "git_blob": "2a360d03a0d3a8a61acfdb0c6297566e65487178",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/IFM/K2-Horizon.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx",
+      "git_blob": "8ed4a8107feb5d5f15ce303349d9eaf1cfd24cd2",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/IQuestLab/IQuest-Q1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx",
+      "git_blob": "47987356c4e69bd074010a28091657de7bfe6dfa",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/InclusionAI/LLaDA-2.1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/InclusionAI/Ring-2.6-1T.mdx",
+      "git_blob": "1f8785c961e3a0fa0a3ea320b70d126a3b56863a",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/InclusionAI/Ring-2.6-1T.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/InternLM/Intern-S1.mdx",
+      "git_blob": "5d9e81b1b8da554e2a0117576e187c3f7f758239",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/InternLM/Intern-S1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx",
+      "git_blob": "e6a22fdebdc510899b08cc41cbca3680a086e970",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/InternLM/Intern-S2-Mobius.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Kev/kev.mdx",
+      "git_blob": "89727763851171d52c9ae7d7221c828b704f5ce3",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Kev/kev.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Meta/Llama3.1.mdx",
+      "git_blob": "0448b3639415a1d3976bc6cabe4df7c11359844d",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Meta/Llama3.1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx",
+      "git_blob": "d1f12eebb19eab6106a835df2ff3211b2cf9de14",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Meta/MuseSparkOpen.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx",
+      "git_blob": "a773120bcde4c86fcb777e766b0fba3e0cea4db4",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/MiniMax/MiniMax-M2.5.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/MiniMax/MiniMax-M2.7.mdx",
+      "git_blob": "45ba32b0962fbfdd3f58ac87d655ebc14c87e130",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/MiniMax/MiniMax-M2.7.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx",
+      "git_blob": "c0ed36610578ec1abdf83c4f28baf6d206698b97",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/MiniMax/MiniMax-M3.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Mistral/Mistral-Large-4.mdx",
+      "git_blob": "2fa60a704b1ff09ed0a5c2f2cde000e2f07eb285",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Mistral/Mistral-Large-4.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Moonshotai/Kimi-K2.5.mdx",
+      "git_blob": "0bd45cf6168fdaac647ede41896dfc560a5cc494",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Moonshotai/Kimi-K2.5.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Moonshotai/Kimi-K2.6.mdx",
+      "git_blob": "fafba50c3de2df98a0ed34392ed0c4ec401ddfef",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Moonshotai/Kimi-K2.6.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Moonshotai/Kimi-K2.mdx",
+      "git_blob": "8624120d2652197493d51b658660526ecbe926f6",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Moonshotai/Kimi-K2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx",
+      "git_blob": "9c4e2c7333c9d629981e5940bf916c2719a20db4",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano-Omni.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano.mdx",
+      "git_blob": "a9373f10d832d6a5ae617b8bee71c073a3d7630a",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/NVIDIA/Nemotron3-Nano.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/NVIDIA/Nemotron3-Super.mdx",
+      "git_blob": "44a73e95b4aed5beb3bf2e6ef221082c537a150d",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/NVIDIA/Nemotron3-Super.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/NVIDIA/Nemotron3-Ultra.mdx",
+      "git_blob": "9002da9df06c4c746562e1f6b0f7046883938357",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/NVIDIA/Nemotron3-Ultra.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/OpenAI/GPT-OSS.mdx",
+      "git_blob": "83d85846d688f3c068975dd288956d9b86fec8cd",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/OpenAI/GPT-OSS.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx",
+      "git_blob": "973b844274398d700942a682ae484f89bcbf1b77",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/OpenBMB/MiniCPM-V-4_6.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Perplexity/PPLX-Decider-v1-27B.mdx",
+      "git_blob": "ac5b8122d978d4ceefcbb0d602682c75ca72c5e2",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Perplexity/PPLX-Decider-v1-27B.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Perplexity/PPLX-Decider-v1.1-27B.mdx",
+      "git_blob": "82cf373d44983b81f6a92651e0eab48a1241b468",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Perplexity/PPLX-Decider-v1.1-27B.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Poolside/Laguna-M.1.mdx",
+      "git_blob": "ad710058b9dbe32587a13a5126d45babce559d0b",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Poolside/Laguna-M.1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Poolside/Laguna-S-2.1.mdx",
+      "git_blob": "70abbba2368548c8242418741ca21ae22c9fd0c4",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Poolside/Laguna-S-2.1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Poolside/Laguna-XS-2.1.mdx",
+      "git_blob": "a0bfc837fa8c49be4f0c9dd21b86301599fb368c",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Poolside/Laguna-XS-2.1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Poolside/Laguna-XS.2.mdx",
+      "git_blob": "da4d31fc3012df2c70afff671e2b25d7b57cf010",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Poolside/Laguna-XS.2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx",
+      "git_blob": "1a92cccde1b5ff47747b069dfb8ff1e38f6cc58d",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Qwen/Qwen3-Coder-Next.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx",
+      "git_blob": "b149611ac8ea9e2b8cae51f97f2655753c5b06d9",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Qwen/Qwen3-Coder.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Qwen/Qwen3-Next.mdx",
+      "git_blob": "99d0642b4004dc44861dd04af7219ca04f453ac4",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Qwen/Qwen3-Next.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Qwen/Qwen3-VL.mdx",
+      "git_blob": "056aa2a79d9d646df6c829d4b4ade70e15bca10f",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Qwen/Qwen3-VL.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx",
+      "git_blob": "693c8909413017f04ae58fdc28d55c2f760640b2",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Qwen/Qwen3.5.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx",
+      "git_blob": "c628baaf209b4d7b4178221d7447d12cc98057cb",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Qwen/Qwen3.6.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Qwen/Qwen3.mdx",
+      "git_blob": "52410ec43a4c615912367ec3041c2a933db1275f",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Qwen/Qwen3.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Recursive/Flint.mdx",
+      "git_blob": "bf13ff8de64878ed98151b32f60670b144184ade",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Recursive/Flint.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/StepFun/Step3-VL-10B.mdx",
+      "git_blob": "7073f9c7ce4f59e28b1ba14887856236c9e8a8c5",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/StepFun/Step3-VL-10B.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/StepFun/Step3.5.mdx",
+      "git_blob": "c849dab4b9fefbb856f8f779e41b7498fbebe3a2",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/StepFun/Step3.5.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx",
+      "git_blob": "d15b18d5323b3e571333ca2ddcd7fe54b3d3165a",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Tencent/Hunyuan3-Preview.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx",
+      "git_blob": "eae65eee606edd774f52b01965779bd17812cac5",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Xiaomi/MiMo-V2.5.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/autoregressive/Xiaomi/MiMo-V2.6.mdx",
+      "git_blob": "2ae5966dde993d9d4d467a33728c7118f1b3c7c4",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/autoregressive/Xiaomi/MiMo-V2.6.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/Cosmos/Cosmos3.mdx",
+      "git_blob": "2a733808f8deb6d754fa8f59c5fba81bce90f988",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/Cosmos/Cosmos3.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/FLUX/FLUX.mdx",
+      "git_blob": "4cb69fd80a7b584ff919ca3b7ce91528ea4bf4ee",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/FLUX/FLUX.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/Krea/Krea-2.mdx",
+      "git_blob": "52d146b005435e5b379121aa49eff070a1174675",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/Krea/Krea-2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/MOVA/MOVA.mdx",
+      "git_blob": "92227367e69d96ef8538ed9265d7496eb6b44a3e",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/MOVA/MOVA.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/MiniMax/MiniMax-H3.mdx",
+      "git_blob": "6bcf1787db60bfe9abb99a0b32cdb05f807e9683",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/MiniMax/MiniMax-H3.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/Qwen-Image/Qwen-Image-Edit.mdx",
+      "git_blob": "2d4e3f0fb5683543c6ffbcf4847368893bc32625",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/Qwen-Image/Qwen-Image-Edit.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/Qwen-Image/Qwen-Image.mdx",
+      "git_blob": "1f7fb31dae24b16d0edbd4a9740fa17c24dea72b",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/Qwen-Image/Qwen-Image.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/SenseNova/SenseNova-U1.5-8B-MoT.mdx",
+      "git_blob": "4d9d915fd1f63a25e90577ea1115ce44cdc4b9af",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/SenseNova/SenseNova-U1.5-8B-MoT.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/Wan/Wan-Animate-2.mdx",
+      "git_blob": "51c3bd9fcfa308e4b0e2b811abd740ef6b03e7ce",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/Wan/Wan-Animate-2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/Wan/Wan2.1.mdx",
+      "git_blob": "cbb983ecfaf200bf0f1d403d0e70659d24538efc",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/Wan/Wan2.1.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/Wan/Wan2.2.mdx",
+      "git_blob": "d3b8e29bdf5c137294e83ac3af3688de0505950d",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/Wan/Wan2.2.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/cookbook/diffusion/Z-Image/Z-Image-Turbo.mdx",
+      "git_blob": "011bbd85e7e0282eca20c1349c425c64ba3d9988",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/cookbook/diffusion/Z-Image/Z-Image-Turbo.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/demo/deepseek_v4_flash.ipynb",
+      "git_blob": "8ffde4076a84be13c18c23ad05f73d8dbc0072e3",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/demo/deepseek_v4_flash.ipynb",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/advanced_features/pipeline_parallelism.mdx",
+      "git_blob": "77c88c2c4f7ec7ee69003f387216cbc54793c0ff",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/advanced_features/pipeline_parallelism.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/advanced_features/quantization.mdx",
+      "git_blob": "512065328382757ede11f8fb1b2734d164a99cfc",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/advanced_features/quantization.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/advanced_features/quantized_kv_cache.mdx",
+      "git_blob": "b4fc132b2c8c9345c178037c05bfc5a6412812e5",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/advanced_features/quantized_kv_cache.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/developer_guide/benchmark_and_profiling.mdx",
+      "git_blob": "cc8abc2870cfd67bb106fcb67e3331c132b8ec21",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/developer_guide/benchmark_and_profiling.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/get-started/examples.mdx",
+      "git_blob": "62cb0f97f018a25836f68fc9c6d7533b5d8af41d",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/get-started/examples.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/hardware-platforms/amd_gpu.mdx",
+      "git_blob": "356826d577c6cf526ee3bedeb5a809181bb4d0f6",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/hardware-platforms/amd_gpu.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/hardware-platforms/ascend-npus/faq.mdx",
+      "git_blob": "5bbd11f48f351b2a8ae431853fcde41fb4f3162f",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/hardware-platforms/ascend-npus/faq.mdx",
+      "upstream_git_blob": "f5fc6a0319b02bec087162ae9c134d888864c26f",
+      "reason": "Matching lines verified unchanged in public upstream; the release file is pinned separately to retain publication edits."
+    },
+    {
+      "path": "inference/sglang/docs/docs/hardware-platforms/ascend-npus/optimization/ring_sp_performance.mdx",
+      "git_blob": "3a693c644b86af402c7622ad61e938a83ca3e21f",
+      "rules": [
+        "personal-mount-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/hardware-platforms/ascend-npus/optimization/ring_sp_performance.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/references/environment_variables.mdx",
+      "git_blob": "060c702280e51a46deabd8dd3cee20a8cc6fc67b",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/references/environment_variables.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/references/multi_node_deployment/deploy_on_k8s.mdx",
+      "git_blob": "2dc940376bee1cebfb8f160be67015790b25bce8",
+      "rules": [
+        "personal-mount-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/references/multi_node_deployment/deploy_on_k8s.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/references/multi_node_deployment/lws_pd/lws_pd_deploy.mdx",
+      "git_blob": "16296e5d7793ba7e8214df6a756da08747ad2f22",
+      "rules": [
+        "personal-mount-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/references/multi_node_deployment/lws_pd/lws_pd_deploy.mdx",
+      "upstream_git_blob": "5d4135dcce215bda8bb44a81726d04f0867c534a",
+      "reason": "Matching lines verified unchanged in public upstream; the release file is pinned separately to retain publication edits."
+    },
+    {
+      "path": "inference/sglang/docs/docs/sglang-diffusion/performance-optimization.mdx",
+      "git_blob": "33047a7f46be48c7f5a5cb1c0c10de8713f352df",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/sglang-diffusion/performance-optimization.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/sglang-diffusion/quantization.mdx",
+      "git_blob": "44d1a860b3839c984419f5204445e49d368e43ba",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/sglang-diffusion/quantization.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/sglang-diffusion/ring_sp_performance.mdx",
+      "git_blob": "a8dbce0d57ecf3ee041e41e0b1aad9a1318d529e",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/sglang-diffusion/ring_sp_performance.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/docs/supported-models/multimodal_language_models.mdx",
+      "git_blob": "8680ed087b64094cf939b1dc02b306a5b51c3b45",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/docs/supported-models/multimodal_language_models.mdx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx",
+      "git_blob": "d367be0dfc77027187d2db67ae48b45b5aa9a566",
+      "rules": [
+        "benchmark-hardware-metadata"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/autoregressive/deepseek-r1-advanced-deployment.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/autoregressive/deepseek-v32-deployment.jsx",
+      "git_blob": "a7617130c77ae86bd1ae9ef564c6637e415bef66",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/autoregressive/deepseek-v32-deployment.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx",
+      "git_blob": "6aa6e8e0288b5e0bcde98dc1bffdf1016e24e6f9",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/autoregressive/qwen3-coder-deployment.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/autoregressive/qwen35-deployment.jsx",
+      "git_blob": "3578fa94aaf202c03aa7edb4551aa012cab1468f",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/autoregressive/qwen35-deployment.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/configs/IFM/jais-3-benchmarks.jsx",
+      "git_blob": "130d36a8d76a97b47f647727b25e351714b74b05",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/configs/IFM/jais-3-benchmarks.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/configs/IFM/jais-3.jsx",
+      "git_blob": "1a8f4dcb9860c5a09c0f6c5904ad727792cd30f6",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/configs/IFM/jais-3.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/configs/IFM/k2-horizon-benchmarks.jsx",
+      "git_blob": "dd468c734c737cf3e60a4bb8a1403644848f45c6",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/configs/IFM/k2-horizon-benchmarks.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/configs/Qwen/qwen3.8-27b.jsx",
+      "git_blob": "c1900d8d6e33f8351a7ac355097757454f8d1d26",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/configs/Qwen/qwen3.8-27b.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx",
+      "git_blob": "6c268a875478ac845a4bd4e91c8109f2f9c5f140",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/configs/Qwen/qwen3.8-flash-next.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/configs/nvidia/nemotron-3.5-lightning.jsx",
+      "git_blob": "28cc9d966f6a9de19a0ccbdce20e639040cf110b",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/configs/nvidia/nemotron-3.5-lightning.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/configs/zai-org/glm-5.3-benchmarks.jsx",
+      "git_blob": "6245690772f5b92a27ee47e6078acc999e941c57",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/configs/zai-org/glm-5.3-benchmarks.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx",
+      "git_blob": "1508f3c3f435d75d10d109db1b23e288ca4103da",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/docs/src/snippets/configs/zai-org/glm-5.3-flash.jsx",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/benchmark/one_batch.py",
+      "git_blob": "04d611c3fb12b37e57d359666aebf49b90e0bfd9",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/benchmark/one_batch.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/aot/csrc/expert_specialization/es_fp8_blockwise.cu",
+      "git_blob": "f985226d796d35aaf958999d957ed57e29699017",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/aot/csrc/expert_specialization/es_fp8_blockwise.cu",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/aot/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu",
+      "git_blob": "9ecc22f12209827a55db6f2a180d42decfd204ce",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/aot/csrc/moe/cutlass_moe/w4a8/w4a8_grouped_mm_c3x.cu",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/aot/csrc/moe/fp8_blockwise_moe_kernel.cu",
+      "git_blob": "8bad67e4299b4bc36944e780ab0e16e0b3a1e6db",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/aot/csrc/moe/fp8_blockwise_moe_kernel.cu",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md",
+      "git_blob": "08f15a85ed014e9ab74f9f8f68bf4fda81277ebe",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/kda_kernels/qwen38_qsa_sm121/README.md",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/ops/attention/flash_mla_sm120.py",
+      "git_blob": "c57194d3c5bad15dd76c908860a715021add1fcd",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/ops/attention/flash_mla_sm120.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/ops/communication/configs/sp_collective/world=16,H=7168,device_name=NVIDIA_GB200.json",
+      "git_blob": "90c74e29b211f1a80ea837ff5ecc6afd93d77003",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/ops/communication/configs/sp_collective/world=16,H=7168,device_name=NVIDIA_GB200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/ops/communication/configs/sp_collective/world=16,H=7168,device_name=NVIDIA_GB300.json",
+      "git_blob": "84c31e373e82aad986b7eb1e421833fde5c75a27",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/ops/communication/configs/sp_collective/world=16,H=7168,device_name=NVIDIA_GB300.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/ops/communication/configs/sp_collective/world=4,H=7168,device_name=NVIDIA_GB300.json",
+      "git_blob": "8317a03a04baada9b2bfaf9e2c9ab9fddc7e5d95",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/ops/communication/configs/sp_collective/world=4,H=7168,device_name=NVIDIA_GB300.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/ops/communication/configs/sp_collective/world=8,H=7168,device_name=NVIDIA_GB300.json",
+      "git_blob": "e1d923823f5a448b2a904ca0ec2b45902771fc96",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/ops/communication/configs/sp_collective/world=8,H=7168,device_name=NVIDIA_GB300.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/ops/diffusion/quantization/swiglu_fp8_rowwise_triton.py",
+      "git_blob": "27791f8e81b5b4c8eaf1eaa3e45bb004b4359e28",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/ops/diffusion/quantization/swiglu_fp8_rowwise_triton.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/ops/moe/configs/moe_front/epilogue,E=896,topk=16,device_name=NVIDIA_GB300.json",
+      "git_blob": "e4633354430046d82355730dae5acadb15ba2e23",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/ops/moe/configs/moe_front/epilogue,E=896,topk=16,device_name=NVIDIA_GB300.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/kernels/ops/moe/configs/moe_front/strategy,E=896,topk=16,device_name=NVIDIA_GB300.json",
+      "git_blob": "e21a56d65bf0f187c5ee8e90f04105e65dae4df7",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/kernels/ops/moe/configs/moe_front/strategy,E=896,topk=16,device_name=NVIDIA_GB300.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/configs/pipeline_configs/minimax_h3.py",
+      "git_blob": "f1880eb1d115a34789b03077e08e5727e872db86",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/configs/pipeline_configs/minimax_h3.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/test/server/ascend/perf_baselines_npu.json",
+      "git_blob": "e7f2f28f6c30ea906b91de7128026dd037724c07",
+      "rules": [
+        "benchmark-hardware-metadata"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/test/server/ascend/perf_baselines_npu.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/test/server/musa/perf_baselines_musa.json",
+      "git_blob": "e71766e3731c0572e8567f60de2054aba0eb6f92",
+      "rules": [
+        "benchmark-hardware-metadata"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/test/server/musa/perf_baselines_musa.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/test/server/perf_baselines/5090.json",
+      "git_blob": "acae51a60d2ae7aadec4b7b187bf328abd49c952",
+      "rules": [
+        "benchmark-hardware-metadata"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/test/server/perf_baselines/5090.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/test/server/perf_baselines/b200.json",
+      "git_blob": "46afb666f2bb5a6611b177211b4a1790a713fde7",
+      "rules": [
+        "benchmark-hardware-metadata"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/test/server/perf_baselines/b200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/test/server/perf_baselines/h100.json",
+      "git_blob": "7c0ea306f4982e4fee88f032570c803cc79b12a9",
+      "rules": [
+        "benchmark-hardware-metadata"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/test/server/perf_baselines/h100.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/test/server/perf_baselines/xpu_b60.json",
+      "git_blob": "88fd9372e8d9936d17a11a62a3b09d02c2a51f1c",
+      "rules": [
+        "benchmark-hardware-metadata"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/test/server/perf_baselines/xpu_b60.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/test/unit/test_minimax_h3_admission.py",
+      "git_blob": "5258eb2ad94dd5e975c59b7e1c88b283c6b3055c",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/test/unit/test_minimax_h3_admission.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/test/unit/test_server_args.py",
+      "git_blob": "9ab500f7052b48b18fc6841840d40d5d7e626210",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/test/unit/test_server_args.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/multimodal_gen/third_party/pynvml.py",
+      "git_blob": "52467b0259319a28b96c20d21f12833b415d3e09",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/multimodal_gen/third_party/pynvml.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/entrypoints/v1_loads.py",
+      "git_blob": "c105f310d34b7553a6ef18370256bb809f931723",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/entrypoints/v1_loads.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/layers/moe/moe_runner/triton.py",
+      "git_blob": "30fd8c7c9b4748469e636954624414b4242500b9",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/layers/moe/moe_runner/triton.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=256,N1=1024,N2=2048,K=2048,device_name=NVIDIA_H200.json",
+      "git_blob": "7523359c61c6124f445847b2ff2da1c8ca669617",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=256,N1=1024,N2=2048,K=2048,device_name=NVIDIA_H200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_B200.json",
+      "git_blob": "562beb4140732a53179c13d4602fdef17c44f0af",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_B200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_H200.json",
+      "git_blob": "0cb5861f31ac4c57d58eb3c0f0342134a93aa1e5",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_H200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=512,N1=256,N2=4096,K=4096,device_name=NVIDIA_B200.json",
+      "git_blob": "cff75547dd2957cf6fab1711dba443a4a28e5d82",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=512,N1=256,N2=4096,K=4096,device_name=NVIDIA_B200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=512,N1=256,N2=4096,K=4096,device_name=NVIDIA_H200.json",
+      "git_blob": "0cb5861f31ac4c57d58eb3c0f0342134a93aa1e5",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=512,N1=256,N2=4096,K=4096,device_name=NVIDIA_H200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=512,N1=512,N2=4096,K=4096,device_name=NVIDIA_B200.json",
+      "git_blob": "4fd05d75027bae467f4344a2a35f4e069786c9fe",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=512,N1=512,N2=4096,K=4096,device_name=NVIDIA_B200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=512,N1=512,N2=4096,K=4096,device_name=NVIDIA_GB300.json",
+      "git_blob": "a235a2fae5612477d56d777d21e9ab8304cc8ab5",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_contiguous,E=512,N1=512,N2=4096,K=4096,device_name=NVIDIA_GB300.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_B200.json",
+      "git_blob": "b4b1676c049be431b5f70ae91236ab4db25b14ae",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_B200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_GB300.json",
+      "git_blob": "7bba1683d42e24602a490035c21fa0b1c851869c",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_GB300.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_H200.json",
+      "git_blob": "53e3874491c20b80b609f97716645a3396b428e4",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=256,N1=256,N2=2048,K=2048,device_name=NVIDIA_H200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=512,N1=256,N2=4096,K=4096,device_name=NVIDIA_B200.json",
+      "git_blob": "e45ff5d16d9b6a2432eee947aa8266a4c8fb230a",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=512,N1=256,N2=4096,K=4096,device_name=NVIDIA_B200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=512,N1=256,N2=4096,K=4096,device_name=NVIDIA_H200.json",
+      "git_blob": "53e3874491c20b80b609f97716645a3396b428e4",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=512,N1=256,N2=4096,K=4096,device_name=NVIDIA_H200.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=512,N1=512,N2=4096,K=4096,device_name=NVIDIA_GB300.json",
+      "git_blob": "ee4eae0a7514e907f8605a17c8c2abde1fe4ba5d",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/lora/moe/configs/base_gemm/provider=cutedsl_fp8_masked,E=512,N1=512,N2=4096,K=4096,device_name=NVIDIA_GB300.json",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/srt/model_executor/pool_configurator.py",
+      "git_blob": "2274c8d6e535fdae9be06f0d78219a5f6198e613",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/srt/model_executor/pool_configurator.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/test/ascend/e2e/k8s_multi_pd_mix.yaml.jinja2",
+      "git_blob": "3b21be13f73661430b8974eee270ec629404b133",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/test/ascend/e2e/k8s_multi_pd_mix.yaml.jinja2",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/test/ascend/e2e/k8s_multi_pd_mix_green.yaml.jinja2",
+      "git_blob": "7218e2da6908ebba0311a908a24c668250b1a3df",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/test/ascend/e2e/k8s_multi_pd_mix_green.yaml.jinja2",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/test/ascend/e2e/k8s_multi_pd_separation.yaml.jinja2",
+      "git_blob": "afdecf028af58deae1451f264c36c3f210174c12",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/test/ascend/e2e/k8s_multi_pd_separation.yaml.jinja2",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/test/ascend/e2e/k8s_multi_pd_separation_green.yaml.jinja2",
+      "git_blob": "c01290b3a40742933f3961aec5f5b7345a719dc1",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/test/ascend/e2e/k8s_multi_pd_separation_green.yaml.jinja2",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/test/ascend/e2e/k8s_single.yaml.jinja2",
+      "git_blob": "500f786a172523b79de69fa00e599bf7fea4df0d",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/test/ascend/e2e/k8s_single.yaml.jinja2",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/test/ascend/e2e/run_npu_testcase.sh",
+      "git_blob": "2fd65935eb259478993f652a7b2c97d2a898b8da",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/test/ascend/e2e/run_npu_testcase.sh",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/test/ascend/e2e/test_npu_accuracy_utils.py",
+      "git_blob": "531dadc3b3062cfdb85ce1bd32f57812d7c17c98",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/test/ascend/e2e/test_npu_accuracy_utils.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/python/sglang/test/ascend/e2e/test_npu_performance_utils.py",
+      "git_blob": "20f4c9d08f356c3d06eee345d4f1cbb9411be39e",
+      "rules": [
+        "root-workspace-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/python/sglang/test/ascend/e2e/test_npu_performance_utils.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/scripts/ci/slurm/summarize.py",
+      "git_blob": "67d0a7d8b3b27773ab017766a40471d36cb47174",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/scripts/ci/slurm/summarize.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/manual/lora/check_spec_baseline_divergence.py",
+      "git_blob": "a7a2c7986ee0ee055d1ee6c6299b476b99799f33",
+      "rules": [
+        "personal-mount-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/manual/lora/check_spec_baseline_divergence.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/manual/lora/test_lora_tuning_config.py",
+      "git_blob": "e7057f49ca8f367ffeefd12c8831c42e682d06f8",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/manual/lora/test_lora_tuning_config.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/manual/quant/test_cutlass_moe.py",
+      "git_blob": "d57d9d63cf1927ad49adb5e42d3144b4e3710e95",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/manual/quant/test_cutlass_moe.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/registered/amd/accuracy/mi35x/test_gpt_oss_w4a8_mxfp4_eval_mi35x.py",
+      "git_blob": "0461281f6c8931b0900c69d01a67d3bd09c1c23a",
+      "rules": [
+        "personal-mount-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/registered/amd/accuracy/mi35x/test_gpt_oss_w4a8_mxfp4_eval_mi35x.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/registered/kernels/ops/attention/test_deepseek_v4_compress_state_runtime_shapes.py",
+      "git_blob": "1d1328e4abdb7d76aaba5505355db8e967d3deff",
+      "rules": [
+        "personal-mount-path"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/registered/kernels/ops/attention/test_deepseek_v4_compress_state_runtime_shapes.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/registered/kernels/ops/diffusion/test_fp8_rowwise.py",
+      "git_blob": "75f3038c5d52eb8433f42453d6870ab39ec5ef1c",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/registered/kernels/ops/diffusion/test_fp8_rowwise.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/registered/kernels/ops/gemm/test_cutedsl_dual_gemm.py",
+      "git_blob": "5f27f904ea14093d399ba9eb6b6769f609e5a6da",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/registered/kernels/ops/gemm/test_cutedsl_dual_gemm.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/registered/unit/entrypoints/test_v1_loads_aggregate.py",
+      "git_blob": "5f9be76017fb282ff5529775847111cb9c2a63d1",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/registered/unit/entrypoints/test_v1_loads_aggregate.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/registered/unit/layers/test_dual_gemm.py",
+      "git_blob": "c894841b0656be02a14a850ceab7e713c4e021f9",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/registered/unit/layers/test_dual_gemm.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/registered/unit/model_executor/runner/test_flashinfer_autotune_sync.py",
+      "git_blob": "c94c0adc2e264859c93dca75eb7396b96bc7aba3",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/registered/unit/model_executor/runner/test_flashinfer_autotune_sync.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/test/registered/unit/multimodal_gen/test_flux3_swiglu_fp8.py",
+      "git_blob": "d18d53fe493e21d3dd78bb707556bf7777919dc7",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/test/registered/unit/multimodal_gen/test_flux3_swiglu_fp8.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "inference/sglang/tools/sglang-simulator/src/sglang_simulator/spec/accelerator/info.py",
+      "git_blob": "f6582546bc8efa112dac33b3da976fd88ce754ed",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/AsaHIXx/sglang/blob/329c30b65946a51c46c60bb197419cbf3c44ecf6/tools/sglang-simulator/src/sglang_simulator/spec/accelerator/info.py",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    },
+    {
+      "path": "training/docs/README.md",
+      "git_blob": "6d170fd0b573462d0a51eae6ae0b1e67da03b062",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/sgl-project/SpecForge/blob/62b4026511e0d7873f8340386814fdcb744198a1/docs/README.md",
+      "upstream_git_blob": "33f027d5e87d25dca2a68e1a6545664f8ac9bf49",
+      "reason": "Matching lines verified unchanged in public upstream; the release file is pinned separately to retain publication edits."
+    },
+    {
+      "path": "training/docs/sections/basic_usage/AMD/amd_rocm.md",
+      "git_blob": "c2139a3c0bfb6cbaacc7f80715b5e9de04dd9b2a",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/sgl-project/SpecForge/blob/62b4026511e0d7873f8340386814fdcb744198a1/docs/sections/basic_usage/AMD/amd_rocm.md",
+      "upstream_git_blob": "a70749dc9c728e68d174914a425dfd8239e565e3",
+      "reason": "Matching lines verified unchanged in public upstream; the release file is pinned separately to retain publication edits."
+    },
+    {
+      "path": "training/docs/web/.vitepress/theme/components/dashboard/BenchmarkChart.vue",
+      "git_blob": "7d7c766138fb83e17dae70eed182f771579b53f0",
+      "rules": [
+        "benchmark-hardware-model"
+      ],
+      "source": "https://github.com/sgl-project/SpecForge/blob/62b4026511e0d7873f8340386814fdcb744198a1/docs/web/.vitepress/theme/components/dashboard/BenchmarkChart.vue",
+      "reason": "Public upstream hardware support, CI configuration, documentation, or synthetic test fixture; reviewed at this exact content hash."
+    }
+  ]
+}

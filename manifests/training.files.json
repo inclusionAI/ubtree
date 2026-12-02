@@ -1207,7 +1207,7 @@
   {
     "path": "examples/configs/online/disaggregated/managed-local/qwen3.6-27b-dflash2-disaggregated.yaml",
     "mode": "100644",
-    "git_blob": "e8e5fd611cf6be9a6acae8be4ae47d00634335d0"
+    "git_blob": "d120c26d0da00541e79ccf725a4c57f889f41040"
   },
   {
     "path": "examples/configs/online/disaggregated/managed-local/qwen3.6-27b-dspark-disaggregated.yaml",
@@ -1367,7 +1367,7 @@
   {
     "path": "scripts/regenerate_train_data.py",
     "mode": "100644",
-    "git_blob": "f2f737fd2871e386fcb541cbfd82e6230f915158"
+    "git_blob": "78bef20682308ba15dde0df2ccfcfdb895abbaad"
   },
   {
     "path": "scripts/validate_regenerated_data.py",

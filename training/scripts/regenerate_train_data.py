@@ -24,7 +24,7 @@ python scripts/regenerate_train_data.py \
     --max-tokens 4096 \
     --server-address localhost:30000 localhost:30010 localhost:30020 localhost:30030 localhost:30040 localhost:30050 localhost:30060 localhost:30070 \
     --temperature 0.8 \
-    --input-file-path /data/jiapingW/pr/SpecForge/cache/dataset/opc_train_first_turn.jsonl \
+    --input-file-path /path/to/input.jsonl \
     --output-file-path ./cache/dataset/opc_train_regen_first_turn.jsonl \
     --resume \
     --reasoning save

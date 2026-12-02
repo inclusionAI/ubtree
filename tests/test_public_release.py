@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import shutil
 import subprocess
@@ -45,15 +46,106 @@ class PublicContentTests(unittest.TestCase):
             self.assertEqual(findings[0]["rule"], rule)
             self.assertNotIn(value, json.dumps(findings))
 
-    def test_public_vendor_hardware_support_and_benchmark_tools_are_preserved(self):
+    def test_new_vendor_files_are_checked_without_a_directory_exemption(self):
         record = "benchmark_" + "results.json"
         hardware = "NVIDIA " + "T9000"
         for component in ["training", "inference/sglang"]:
-            self.assertEqual(
-                scan_content(f"{component}/benchmarks/{record}", hardware.encode()),
-                [],
+            findings = scan_content(
+                f"{component}/benchmarks/{record}", hardware.encode()
             )
+            self.assertIn("internal-benchmark-artifact", {r["rule"] for r in findings})
+            self.assertIn("benchmark-hardware-model", {r["rule"] for r in findings})
         self.assertEqual(scan_content("README.md", b"Use an NVIDIA GPU."), [])
+
+    def test_personal_mount_and_root_paths_are_rejected_in_configs(self):
+        values = ["/" + "disk7/person/models/target", "/" + "root/person/project/data"]
+        for value in values:
+            findings = scan_content("training/examples/config.yaml", value.encode())
+            self.assertTrue(findings)
+            self.assertNotIn(value, json.dumps(findings))
+
+    def test_public_exception_is_rule_specific_and_invalidated_by_content_changes(self):
+        name = "inference/sglang/test/example.py"
+        data = ("NVIDIA " + "T9000").encode()
+        entry = {
+            "path": name,
+            "git_blob": hashlib.sha1(
+                b"blob " + str(len(data)).encode() + b"\0" + data
+            ).hexdigest(),
+            "rules": ["benchmark-hardware-model"],
+            "source": "https://github.com/sgl-project/sglang/blob/"
+            + "1" * 40
+            + "/test/example.py",
+            "reason": "Synthetic upstream provenance fixture.",
+        }
+        exceptions = check_public_release.parse_exceptions(
+            json.dumps({"files": [entry]}).encode()
+        )
+        self.assertEqual(scan_content(name, data, exceptions=exceptions), [])
+        changed = data + ("\n/" + "disk7/person/data").encode()
+        rules = {r["rule"] for r in scan_content(name, changed, exceptions=exceptions)}
+        self.assertIn("public-exception-content-changed", rules)
+        self.assertIn("personal-mount-path", rules)
+        entry["rules"] = ["model-hub-token"]
+        with self.assertRaises(ValueError):
+            check_public_release.parse_exceptions(
+                json.dumps({"files": [entry]}).encode()
+            )
+
+    def test_new_commit_private_contact_metadata_is_reported_without_values(self):
+        email = "author" + "@" + "antgroup.com"
+        device = "author" + "@workstation.local"
+        with patch(
+            "check_public_release.subprocess.run",
+            return_value=SimpleNamespace(stdout=email + "\0" + device + "\n"),
+        ):
+            findings = check_public_release.scan_head_identity()
+        self.assertEqual(len(findings), 2)
+        self.assertNotIn(email, json.dumps(findings))
+        self.assertNotIn(device, json.dumps(findings))
+        public = "author@users.noreply.github.com"
+        with patch(
+            "check_public_release.subprocess.run",
+            return_value=SimpleNamespace(stdout=public + "\0" + public + "\n"),
+        ):
+            self.assertEqual(check_public_release.scan_head_identity(), [])
+
+    @unittest.skipUnless(shutil.which("git"), "Git is needed for index checks")
+    def test_index_check_uses_staged_exception_policy(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            subprocess.run(
+                ["git", "init", "--quiet", str(root)], check=True, capture_output=True
+            )
+            name = "inference/sglang/test/example.py"
+            data = ("NVIDIA " + "T9000").encode()
+            path = root / name
+            path.parent.mkdir(parents=True)
+            path.write_bytes(data)
+            policy = root / check_public_release.EXCEPTIONS_FILE
+            policy.parent.mkdir()
+            policy.write_text('{"files": []}')
+            subprocess.run(["git", "-C", str(root), "add", "."], check=True)
+            entry = {
+                "path": name,
+                "git_blob": hashlib.sha1(
+                    b"blob " + str(len(data)).encode() + b"\0" + data
+                ).hexdigest(),
+                "rules": ["benchmark-hardware-model"],
+                "source": "https://github.com/sgl-project/sglang/blob/"
+                + "1" * 40
+                + "/test/example.py",
+                "reason": "Synthetic upstream fixture.",
+            }
+            policy.write_text(json.dumps({"files": [entry]}))
+            with patch.object(check_public_release, "ROOT", root):
+                report = check_public_release.scan_index()
+            self.assertEqual(report["status"], "FAIL")
+            subprocess.run(["git", "-C", str(root), "add", str(policy)], check=True)
+            policy.write_text('{"files": []}')
+            with patch.object(check_public_release, "ROOT", root):
+                report = check_public_release.scan_index()
+            self.assertEqual(report["status"], "PASS")
 
     def test_synthetic_internal_values_are_reported_without_echoing(self):
         host = "code." + "alipay.com"

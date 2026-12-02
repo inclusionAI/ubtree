@@ -1,5 +1,5 @@
 model:
-  target_model_path: /disk3/wjp/pretrained_models/Qwen3.6-27B
+  target_model_path: Qwen/Qwen3.6-27B
   draft_model_config: configs/qwen3.6-27b-dflash2.json
   target_backend: sglang
   trust_remote_code: true
@@ -9,7 +9,7 @@ model:
   sglang_context_length: 8250
 
 data:
-  train_data_path: /disk3/wjp/datasets/perfectblend/qwen3.6-27b/data/sharegpt/full-1.jsonl
+  train_data_path: /path/to/training-data.jsonl
   max_length: 8192
   chat_template: qwen3.5
   cache_dir: cache/qwen3.6-27b-pbe-1

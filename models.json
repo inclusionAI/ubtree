@@ -8,7 +8,6 @@
       "release_state": "public",
       "directory": "Ling-3.0-tiny-UBTree",
       "checkpoint": {
-        "step": 18490,
         "weights": "raw",
         "stored_parameters": 183127326,
         "dtype": "bfloat16",
@@ -34,7 +33,6 @@
       "release_state": "public",
       "directory": "Ling-3.0-flash-UBTree",
       "checkpoint": {
-        "step": 18978,
         "weights": "raw",
         "stored_parameters": 481983774,
         "dtype": "bfloat16",
@@ -56,11 +54,10 @@
       "target": "Qwen/Qwen3.8-27B",
       "architecture": "Qwen3UBTreeModel",
       "hf_repo": "inclusionAI/Qwen3.8-27B-UBTree",
-      "revision": "488782b33f0a46e028277241dadb9534cbf9bfb6",
+      "revision": "0b94cfe78974cc98887592ef4c007fa3d208dfc8",
       "release_state": "public",
       "directory": "Qwen3.8-27B-UBTree",
       "checkpoint": {
-        "step": 12314,
         "weights": "raw",
         "stored_parameters": 1841887774,
         "dtype": "bfloat16",

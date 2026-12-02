@@ -44,6 +44,24 @@ RULES = {
         r"[A-Za-z0-9+/=\r\n]{32,}"
     ),
 }
+# Project-owned release material contains aggregate results only. Vendored
+# benchmark tooling retains its original public hardware support and fixtures.
+INTERNAL_ARTIFACT = re.compile(
+    r"\b(?:benchmark_results(?:_[\w-]+)?|release_info)\.(?:jsonl?|csv|tsv)\b",
+    re.IGNORECASE,
+)
+RELEASE_RULES = {
+    "internal-benchmark-reference": INTERNAL_ARTIFACT,
+    "benchmark-hardware-model": re.compile(
+        r"\b(?:NVIDIA|AMD\s+Instinct)\s+"
+        r"(?:[A-Za-z]+\d[\w.-]*|Tesla|GeForce|Quadro|RTX)\b",
+        re.IGNORECASE,
+    ),
+    "benchmark-hardware-metadata": re.compile(
+        r"""["'](?:gpu_(?:name|model|type)|hardware)["']\s*:\s*["'{]""",
+        re.IGNORECASE,
+    ),
+}
 PRIVATE_NAMES = {".env", ".netrc", ".pypirc", "id_rsa", "id_ed25519", "credentials"}
 LOCAL_DIRECTORIES = {
     ".git",
@@ -77,8 +95,13 @@ def local_file(name: str) -> bool:
 def scan_content(name: str, data: bytes) -> list[dict]:
     """Inspect text and embedded binary strings without disclosing their values."""
     findings = []
+    rules = RULES
+    if Path(name).parts[0] not in {"training", "inference"}:
+        rules = RULES | RELEASE_RULES
+        if INTERNAL_ARTIFACT.fullmatch(Path(name).name):
+            findings.append({"file": name, "rule": "internal-benchmark-artifact"})
     text = data.decode("utf-8", errors="replace")
-    for rule, pattern in RULES.items():
+    for rule, pattern in rules.items():
         for match in pattern.finditer(text):
             findings.append(
                 {

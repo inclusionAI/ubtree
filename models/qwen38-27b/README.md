@@ -19,7 +19,7 @@ language:
 
 # Qwen3.8-27B-UBTree-B16
 
-[Website](https://www.inclusion-ai.org/ubtree) · [Paper](https://www.inclusion-ai.org/ubtree/UBTree.pdf) · [Code](https://github.com/inclusionAI/ubtree) · [Model](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree) · [Target model](https://huggingface.co/Qwen/Qwen3.8-27B)
+[Website](https://www.inclusion-ai.org/ubtree) · [Paper](https://www.inclusion-ai.org/ubtree/UBTree.pdf) · [Code](https://github.com/inclusionAI/ubtree) · [Target model](https://huggingface.co/Qwen/Qwen3.8-27B)
 
 **Qwen3.8-27B-UBTree-B16** accelerates [Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
 with a five-layer parallel draft network and a trainable bigram selector.
@@ -66,8 +66,8 @@ selector. Method details and tree-native supervision are described in the
 | Serving tree budget below | 32 nodes, including the anchor |
 | Training | DFlash warm start, followed by joint backbone and selector training |
 
-The distributed weights are the **raw step 12,314** checkpoint. Its parameter
-count excludes the embeddings and output head loaded from the target.
+The parameter count excludes the embeddings and output head loaded from the
+target.
 **B16** specifies the draft block size; the serving tree budget is configured
 separately. The serving profile overrides the checkpoint's 65-node default
 with a 32-node tree.
@@ -92,16 +92,14 @@ Use the bundled SGLang source, pinned to commit
 The [installation guide](https://github.com/inclusionAI/ubtree/blob/main/docs/installation.md)
 lists CUDA, build-tool, and dependency requirements.
 
-Download [inclusionAI/Qwen3.8-27B-UBTree](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree) and start the server. The launcher loads the
-matching target from HF if it is not already cached:
+Point the launcher at your downloaded target and draft folders:
 
 ```bash
-python scripts/download_checkpoints.py qwen38-27b
-CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7 python scripts/serve.py qwen38-27b
+CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7 \
+python scripts/serve.py qwen38-27b \
+  --target-model-path /path/to/Qwen3.8-27B \
+  --draft-model-path /path/to/Qwen3.8-27B-UBTree-B16-release
 ```
-
-To use existing local folders, pass `--target-model-path /path/to/Qwen3.8-27B`
-and `--draft-model-path /path/to/Qwen3.8-27B-UBTree`.
 
 This profile uses **TP8, concurrency 1, B16, and 32 verification nodes**, with
 BF16 weights, FP32 SSM states, FA3, full decode CUDA Graphs, and a 16K context.
@@ -112,12 +110,13 @@ From another terminal in the same environment, send an xhigh-thinking request:
 
 ```bash
 python examples/chat.py qwen38-27b \
+  --target-model-path /path/to/Qwen3.8-27B \
   --prompt "What is 17 times 23?" --max-new-tokens 8192
 ```
 
 ## Benchmark results
 
-Both methods use **TP8 on 8 × NVIDIA L20X**, concurrency 1, BF16,
+Both methods use **TP8**, concurrency 1, BF16,
 and greedy **xhigh-thinking** decoding. UBTree uses **B16 / 32 nodes**;
 DFlash2 uses **B8 / 8 nodes**.
 
@@ -137,8 +136,6 @@ TPS includes prefill, thinking, and answer generation. Acceptance length is
 averaged over decoding rounds and includes the root/bonus token. Each Avg.
 value is the arithmetic mean of the six reported per-dataset values.
 Results are from one measured run per dataset, with an 8,192-token output cap.
-See the [evaluation details](https://github.com/inclusionAI/ubtree/blob/main/models/qwen38-27b/benchmark_results_tp8.json)
-for the full protocol, recorded with SGLang commit `389ee80ca4`.
 
 ## Citation
 

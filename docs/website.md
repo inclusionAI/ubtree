@@ -19,7 +19,7 @@ Open `http://localhost:8000`.
 | `static/js/main.js` | Tabs, charts, walkthrough, and copy buttons |
 | `static/img/` | Paper figures, project logos, and README benchmark charts |
 | `static/video/` | Original Tiny/Flash MP4s and README GIF versions |
-| `static/data/readme-benchmarks.json` | README chart values and immutable source links |
+| `static/data/readme-benchmarks.json` | README chart values and model-card source links |
 
 The README reuses the website's tree mark, green U/B wordmark, Inclusion AI
 logo, and method figure. Its standalone wordmarks are
@@ -41,7 +41,8 @@ respective configurations.
 
 The README displays the Tiny/Flash demo GIFs. Benchmark chart assets are
 retained for future use. The optional three-panel chart uses mean end-to-end
-TPS from the released model cards. The source values, fixed HF revisions, and aggregation details are in
+TPS from the released model cards. Source values, model-card links, and
+aggregation details are in
 `static/data/readme-benchmarks.json`. Tiny/Flash use the published Avg. entries;
 Qwen uses the six-dataset average from its recorded TP8 comparison. Each panel
 labels its own TP, thinking mode, and UBTree verification budget.

@@ -2,17 +2,21 @@
 
 from __future__ import annotations
 
+import io
 import json
 import os
 import subprocess
 import sys
 import tempfile
 import unittest
+from contextlib import redirect_stdout
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import download_checkpoints
 from _common import catalog
 from build_source_archive import release_files
 from install import install_plan
@@ -112,6 +116,45 @@ class ReleaseIntegrationTests(unittest.TestCase):
                     option(command, "--speculative-draft-model-revision"),
                     metadata["revision"],
                 )
+
+    def test_download_limits_hub_files_to_inference_and_model_card_assets(self):
+        calls = []
+
+        def download(**kwargs):
+            calls.append(kwargs)
+            Path(kwargs["local_dir"]).mkdir(parents=True)
+
+        with tempfile.TemporaryDirectory() as folder:
+            with (
+                patch.object(
+                    sys,
+                    "argv",
+                    ["download_checkpoints.py", "qwen38-27b", "--output-dir", folder],
+                ),
+                patch.dict(
+                    sys.modules,
+                    {"huggingface_hub": SimpleNamespace(snapshot_download=download)},
+                ),
+                patch(
+                    "download_checkpoints.verify_weights",
+                    return_value=["config.json", "model.safetensors"],
+                ),
+                redirect_stdout(io.StringIO()),
+            ):
+                download_checkpoints.main()
+        self.assertEqual(len(calls), 1)
+        self.assertEqual(calls[0]["revision"], catalog()["qwen38-27b"]["revision"])
+        self.assertEqual(
+            set(calls[0]["allow_patterns"]),
+            {
+                "config.json",
+                "model.safetensors",
+                "README.md",
+                "LICENSE",
+                ".gitattributes",
+                "assets/ubtree_pipeline.png",
+            },
+        )
 
     def test_downloaded_qwen_is_preferred_to_hub(self):
         local = ROOT / "checkpoints" / catalog()["qwen38-27b"]["directory"]

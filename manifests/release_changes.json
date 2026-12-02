@@ -204,6 +204,22 @@
       "upstream_git_blob": "62f454037626605d7822a064e6bb6dbdfa457039",
       "release_git_blob": "9965fb56b0da9d2538e461b9b4470fd3c2e7a219",
       "reason": "Portable paths in upstream examples, manual tests, or documentation; runtime code unchanged."
+    },
+    {
+      "component": "training",
+      "path": "examples/configs/online/disaggregated/managed-local/qwen3.6-27b-dflash2-disaggregated.yaml",
+      "action": "edit",
+      "upstream_git_blob": "e8e5fd611cf6be9a6acae8be4ae47d00634335d0",
+      "release_git_blob": "d120c26d0da00541e79ccf725a4c57f889f41040",
+      "reason": "Use portable public model and dataset paths in release examples."
+    },
+    {
+      "component": "training",
+      "path": "scripts/regenerate_train_data.py",
+      "action": "edit",
+      "upstream_git_blob": "f2f737fd2871e386fcb541cbfd82e6230f915158",
+      "release_git_blob": "78bef20682308ba15dde0df2ccfcfdb895abbaad",
+      "reason": "Use portable public model and dataset paths in release examples."
     }
   ]
 }

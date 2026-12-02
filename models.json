@@ -54,7 +54,7 @@
       "target": "Qwen/Qwen3.8-27B",
       "architecture": "Qwen3UBTreeModel",
       "hf_repo": "inclusionAI/Qwen3.8-27B-UBTree",
-      "revision": "0b94cfe78974cc98887592ef4c007fa3d208dfc8",
+      "revision": "57a986e798cca8475581ebbb9e6e667c753b8776",
       "release_state": "public",
       "directory": "Qwen3.8-27B-UBTree",
       "checkpoint": {

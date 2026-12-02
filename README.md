@@ -13,6 +13,7 @@
   <a href="https://arxiv.org/abs/2609.39972">Paper</a> ·
   <a href="#models">Models</a> ·
   <a href="#quick-start">Quick start</a> ·
+  <a href="#benchmark-results">Benchmarks</a> ·
   <a href="#generation-demos">Demos</a> ·
   <a href="docs/training.md">Training</a> ·
   <a href="docs/installation.md">Installation guide</a>
@@ -140,6 +141,72 @@ TP8 comparison with DFlash2 and its measurement conditions.
 Ling3 request examples disable thinking; Qwen3.8 uses xhigh thinking.
 Inspect a launch command without starting a server with
 `python scripts/serve.py qwen38-27b --dry-run`.
+
+## Benchmark results
+
+Published results from the HF model cards, using **BF16, greedy decoding,
+and concurrency 1**. For Tiny/Flash, E2E speedup is relative to the matched
+target-only **autoregressive (AR)** baseline.
+
+### Ling3 Tiny (TP1)
+
+All methods use **B16** and no-thinking decoding; UBTree uses **49 tree nodes**.
+Each cell shows **acceptance length / E2E speedup / TPS (tok/s)**.
+[HF model card](https://huggingface.co/inclusionAI/Ling-3.0-tiny-UBTree/blob/b66e47ee6a91f13ee5c884d07fb50580a22a1efb/README.md#benchmark-results).
+
+| Dataset | UBTree | DFlash | DSpark |
+|---|---:|---:|---:|
+| GSM8K | **9.53 / 3.055× / 1376.4** | 6.57 / 2.665× / 1200.7 | 7.53 / 2.718× / 1224.7 |
+| MATH-500 | **9.86 / 3.518× / 1648.2** | 5.74 / 2.643× / 1238.2 | 6.96 / 2.826× / 1323.7 |
+| AIME 2025 | **8.44 / 3.152× / 1495.4** | 4.76 / 2.261× / 1072.5 | 5.37 / 2.263× / 1073.7 |
+| HumanEval | **10.04 / 3.411× / 1572.9** | 6.39 / 2.770× / 1277.5 | 7.59 / 2.914× / 1344.0 |
+| MBPP | **9.35 / 3.062× / 1390.8** | 5.87 / 2.473× / 1123.3 | 7.16 / 2.678× / 1216.5 |
+| LiveCodeBench | **7.46 / 2.794× / 1321.0** | 4.11 / 1.948× / 921.2 | 4.84 / 2.030× / 959.8 |
+| **Avg. (6 datasets)** | **9.11 / 3.165× / 1467.4** | 5.57 / 2.460× / 1138.9 | 6.57 / 2.572× / 1190.4 |
+
+### Ling3 Flash (TP4)
+
+All methods use **B16** and no-thinking decoding; UBTree uses **32 tree nodes**.
+Each cell shows **acceptance length / E2E speedup / TPS (tok/s)**.
+[HF model card](https://huggingface.co/inclusionAI/Ling-3.0-flash-UBTree/blob/8e4f4b110839cb73e0b670b2f3fcae388475b114/README.md#benchmark-results).
+
+| Dataset | UBTree | DFlash | DSpark |
+|---|---:|---:|---:|
+| GSM8K | **9.70 / 3.227× / 903.3** | 7.44 / 2.927× / 819.2 | 8.00 / 2.899× / 811.4 |
+| MATH-500 | **9.58 / 3.761× / 1127.3** | 7.07 / 3.284× / 984.4 | 7.69 / 3.252× / 974.8 |
+| AIME 2025 | **8.18 / 3.497× / 1065.6** | 5.75 / 2.864× / 872.9 | 6.39 / 2.883× / 878.8 |
+| HumanEval | **10.40 / 3.479× / 1004.3** | 7.79 / 3.128× / 903.1 | 8.03 / 3.014× / 870.1 |
+| MBPP | **9.55 / 3.415× / 989.5** | 7.01 / 3.011× / 872.6 | 6.89 / 2.730× / 791.1 |
+| LiveCodeBench | **7.53 / 3.191× / 967.4** | 5.13 / 2.543× / 771.0 | 5.53 / 2.484× / 753.2 |
+| **Avg. (6 datasets)** | **9.16 / 3.428× / 1009.6** | 6.70 / 2.960× / 870.5 | 7.09 / 2.877× / 846.6 |
+
+For Tiny/Flash, TPS includes prefill and generation;
+acceptance length includes the anchor. Speculative acceptance length and TPS
+are independent medians over three runs; AR uses one run per dataset.
+Avg. values are arithmetic means across the six datasets before display
+rounding, including the mean of per-dataset E2E speedups.
+
+### Qwen3.8-27B (TP8)
+
+Both methods use **TP8** and **xhigh thinking**. UBTree uses
+**B16 / 32 nodes**; DFlash2 uses **B8 / 8 nodes**.
+Each cell shows **acceptance length / TPS (tok/s)**.
+[HF model card](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree#benchmark-results).
+
+| Dataset | UBTree | DFlash2 |
+|---|---:|---:|
+| GSM8K | **7.562 / 890.98** | 4.994 / 677.64 |
+| MATH-500 | **7.133 / 926.78** | 4.599 / 676.14 |
+| AIME 2025 | **6.230 / 830.40** | 4.318 / 650.52 |
+| HumanEval | **6.666 / 882.16** | 4.580 / 683.21 |
+| MBPP | **6.175 / 804.58** | 4.760 / 695.92 |
+| LiveCodeBench | **5.523 / 736.15** | 3.866 / 582.52 |
+| **Avg. (6 datasets)** | **6.548 / 845.18** | 4.520 / 660.99 |
+
+One measured run per dataset, with an 8,192-token output cap. TPS includes
+prefill, thinking, and answer generation; acceptance length includes the
+root/bonus token. Avg. values are arithmetic means of the six reported
+per-dataset values.
 
 ## Generation demos
 

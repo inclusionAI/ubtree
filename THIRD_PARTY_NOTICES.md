@@ -23,5 +23,5 @@ The README wordmarks reuse the website's UBTree tree mark and colors;
 the Inclusion AI logo is the existing website asset.
 
 The optional throughput charts redraw the published model-card results; source
-revisions are listed in `static/data/readme-benchmarks.json`. Its demo GIFs
+model cards are linked in `static/data/readme-benchmarks.json`. Its demo GIFs
 are converted from the existing Tiny/Flash website videos in `static/video/`.

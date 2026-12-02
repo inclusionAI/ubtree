@@ -31,7 +31,7 @@ are provided under `models/` for inspection.
 ## Qwen38-27B
 
 The draft is published as [inclusionAI/Qwen3.8-27B-UBTree](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree). The project pins
-[revision `0b94cfe78974`](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree/tree/0b94cfe78974cc98887592ef4c007fa3d208dfc8) in `models.json`.
+[revision `57a986e798cc`](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree/tree/57a986e798cca8475581ebbb9e6e667c753b8776) in `models.json`.
 The HF weight SHA256 and config bytes match the original release.
 The code repository contains only small checkpoint metadata files.
 

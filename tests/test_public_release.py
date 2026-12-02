@@ -22,6 +22,39 @@ from serve import build_launch
 
 
 class PublicContentTests(unittest.TestCase):
+    def test_internal_measurement_artifacts_and_references_are_rejected(self):
+        record = "benchmark_" + "results_tp99.json"
+        metadata = "release_" + "info.json"
+        for filename in [record, metadata]:
+            with self.subTest(filename=filename):
+                findings = scan_content("models/example/" + filename, b"{}")
+                self.assertEqual(findings[0]["rule"], "internal-benchmark-artifact")
+                findings = scan_content(
+                    "README.md", f"[details](models/example/{filename})".encode()
+                )
+                self.assertEqual(findings[0]["rule"], "internal-benchmark-reference")
+
+    def test_hardware_details_are_rejected_without_echoing_the_value(self):
+        hardware = "NVIDIA " + "T9000"
+        metadata = '"gpu_' + 'model": "example accelerator"'
+        for value, rule in [
+            (hardware, "benchmark-hardware-model"),
+            (metadata, "benchmark-hardware-metadata"),
+        ]:
+            findings = scan_content("models/example/README.md", value.encode())
+            self.assertEqual(findings[0]["rule"], rule)
+            self.assertNotIn(value, json.dumps(findings))
+
+    def test_public_vendor_hardware_support_and_benchmark_tools_are_preserved(self):
+        record = "benchmark_" + "results.json"
+        hardware = "NVIDIA " + "T9000"
+        for component in ["training", "inference/sglang"]:
+            self.assertEqual(
+                scan_content(f"{component}/benchmarks/{record}", hardware.encode()),
+                [],
+            )
+        self.assertEqual(scan_content("README.md", b"Use an NVIDIA GPU."), [])
+
     def test_synthetic_internal_values_are_reported_without_echoing(self):
         host = "code." + "alipay.com"
         location = "/" + "dllab/share/user/example"

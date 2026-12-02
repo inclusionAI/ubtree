@@ -50,8 +50,7 @@
       "id": "qwen38-27b",
       "label": "Qwen3.8-27B",
       "setup": "TP8 · xhigh thinking · UBTree 32 nodes",
-      "source": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree/blob/488782b33f0a46e028277241dadb9534cbf9bfb6/README.md#benchmark-results",
-      "source_record": "models/qwen38-27b/benchmark_results_tp8.json",
+      "source": "https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree#benchmark-results",
       "measurement": "One measured pass per dataset. Avg. is computed from the six reported dataset TPS values.",
       "methods": [
         {

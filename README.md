@@ -188,10 +188,10 @@ rounding, including the mean of per-dataset E2E speedups.
 
 ### Qwen3.8-27B (TP8)
 
-Both methods use **8 × NVIDIA L20X** and **xhigh thinking**. UBTree uses
+Both methods use **TP8** and **xhigh thinking**. UBTree uses
 **B16 / 32 nodes**; DFlash2 uses **B8 / 8 nodes**.
 Each cell shows **acceptance length / TPS (tok/s)**.
-[HF model card](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree/blob/488782b33f0a46e028277241dadb9534cbf9bfb6/README.md#benchmark-results).
+[HF model card](https://huggingface.co/inclusionAI/Qwen3.8-27B-UBTree#benchmark-results).
 
 | Dataset | UBTree | DFlash2 |
 |---|---:|---:|
@@ -206,8 +206,7 @@ Each cell shows **acceptance length / TPS (tok/s)**.
 One measured run per dataset, with an 8,192-token output cap. TPS includes
 prefill, thinking, and answer generation; acceptance length includes the
 root/bonus token. Avg. values are arithmetic means of the six reported
-per-dataset values. The recorded SGLang runtime is `389ee80ca4`;
-see the [evaluation details](models/qwen38-27b/benchmark_results_tp8.json).
+per-dataset values.
 
 ## Generation demos
 
